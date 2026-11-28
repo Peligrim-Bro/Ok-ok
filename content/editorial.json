@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-11-28",
+  "verifiedAt": "2026-11-29",
   "news": [
     {
       "category": "world",
-      "when": "27.11 · Мир",
-      "href": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
-      "publishedAt": "2026-11-27",
-      "ru": "Экспорт Южной Кореи в ноябре, по медианной оценке восьми экономистов Reuters, может вырасти на 96,8% год к году — максимальными темпами с января 1974 года. Рост поддерживает спрос на микросхемы памяти для систем ИИ; официальные данные ожидаются 1 декабря.",
-      "en": "South Korean exports may rise 96.8% year on year in November, according to the median estimate of eight economists polled by Reuters—the fastest pace since January 1974. Demand for memory chips used in AI systems is driving the increase; official data are due on 1 December.",
-      "th": "ผลสำรวจนักเศรษฐศาสตร์ 8 คนของ Reuters มีค่ากลางคาดว่าการส่งออกเกาหลีใต้เดือนพฤศจิกายนอาจเพิ่มขึ้น 96.8% จากปีก่อน ซึ่งจะเป็นอัตราสูงสุดนับตั้งแต่มกราคม 2517 โดยแรงหนุนมาจากความต้องการชิปหน่วยความจำสำหรับระบบ AI และตัวเลขทางการจะประกาศวันที่ 1 ธันวาคม",
+      "when": "28.11 · Мир",
+      "href": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+      "publishedAt": "2026-11-28",
+      "ru": "College Board сообщил о кибератаке на системы создания аккаунтов и подачи заявок на финансовую помощь. У небольшой части пользователей раскрылись базовые данные, а злоумышленники могли запускать сброс пароля; признаков доступа к хранилищу экзаменационных результатов организация пока не обнаружила.",
+      "en": "The College Board reported a cyberattack on systems used to create accounts and submit financial-aid applications. Basic data for a small subset of users was exposed and attackers could initiate password resets; the organization said it had found no evidence of access to its test-score repository.",
+      "th": "College Board รายงานเหตุโจมตีระบบที่ใช้สร้างบัญชีและยื่นคำขอความช่วยเหลือทางการเงิน ข้อมูลพื้นฐานของผู้ใช้บางส่วนรั่วไหลและผู้โจมตีสามารถเริ่มกระบวนการรีเซ็ตรหัสผ่านได้ ขณะนี้องค์กรระบุว่ายังไม่พบหลักฐานการเข้าถึงคลังคะแนนสอบ",
       "sources": [
-        "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/"
+        "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-11-28T06:30:00+07:00",
-        "sourceUrl": "https://www.reuters.com/world/asia-pacific/south-korea-november-exports-seen-posting-fastest-growth-over-50-years-ai-chip-2026-11-27/",
-        "summary": "Reuters exposed no public view, share or comment totals, and the single review batch provided no directly comparable cross-outlet engagement metric. Selection reflects the story’s relevance to global AI demand and trade, and does not claim a global popularity ranking."
+        "observedAt": "2026-11-29T06:29:19+07:00",
+        "sourceUrl": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+        "summary": "Reuters exposed no public view, share or comment totals, and the single review batch provided no directly comparable cross-outlet engagement metric. Selection reflects the incident’s relevance to millions of students and does not claim a global popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "27.11 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/southern-thailand-faces-severe-rain-threat-with-flash-floods-forecast-through-november-30-573159",
-      "publishedAt": "2026-11-27",
-      "ru": "Правительство Таиланда предупредило о сильных и очень сильных дождях на юге страны до 30 ноября. В низинах, предгорьях и у водоёмов возможны внезапные паводки и быстрый сток, а волны у обоих побережий могут превышать три метра.",
-      "en": "Thailand’s government warned of heavy to very heavy rain across the south through 30 November. Flash floods and rapid runoff are possible in low-lying, foothill and waterside areas, while waves off both coasts may exceed three metres.",
-      "th": "รัฐบาลไทยเตือนภาคใต้อาจมีฝนตกหนักถึงหนักมากต่อเนื่องถึงวันที่ 30 พฤศจิกายน พื้นที่ลุ่ม เชิงเขา และใกล้ทางน้ำเสี่ยงน้ำท่วมฉับพลันและน้ำป่าไหลหลาก ส่วนคลื่นทั้งสองฝั่งอาจสูงเกิน 3 เมตร",
+      "when": "28.11 · Таиланд",
+      "href": "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-11/",
+      "publishedAt": "2026-11-28",
+      "ru": "ThaiCERT предупредил об активно эксплуатируемой критической уязвимости Drupal Core, которая может позволить захватить сайт без учётной записи. Администраторам рекомендуют срочно обновиться до исправленной версии, закрыть внешний доступ к установщику и проверить журналы на признаки вторжения.",
+      "en": "ThaiCERT warned that a highly critical Drupal Core vulnerability is being actively exploited and may allow an unauthenticated attacker to take over a site. Administrators should update to a fixed release, block external access to the installer and review logs for signs of intrusion.",
+      "th": "ThaiCERT เตือนว่าช่องโหว่ระดับวิกฤตสูงสุดใน Drupal Core ถูกนำไปใช้โจมตีจริง และอาจเปิดทางให้ผู้โจมตีที่ไม่มีบัญชียึดเว็บไซต์ได้ ผู้ดูแลควรอัปเดตเป็นเวอร์ชันที่แก้ไขแล้ว ปิดการเข้าถึงตัวติดตั้งจากภายนอก และตรวจสอบ Log เพื่อหาร่องรอยการบุกรุก",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/southern-thailand-faces-severe-rain-threat-with-flash-floods-forecast-through-november-30-573159"
+        "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-11/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-28T06:30:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/southern-thailand-faces-severe-rain-threat-with-flash-floods-forecast-through-november-30-573159",
-        "summary": "The publisher page displayed 436 views and 0 comments, compared with 396 views and 0 comments for the selected northern river-contamination report. These same-site counters are locally comparable only and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-11-29T06:29:19+07:00",
+        "sourceUrl": "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-11/",
+        "summary": "The official ThaiCERT page displayed 363 views. The selected national tourism report displayed 1,571 views and 0 comments on another publisher; these counters are not directly comparable and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "27.11 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/northern-villagers-serve-river-fish-outside-parliament-demand-action-on-toxic-contamination-573162",
-      "publishedAt": "2026-11-27",
-      "ru": "Жители бассейнов шести северных рек провели акцию у парламента и потребовали сделать трансграничное загрязнение воды национальной повесткой. Они просят обеспечить чистую воду, обозначить безопасные зоны и добиваться совместного контроля качества воды с соседними странами.",
-      "en": "Residents from six northern river basins rallied outside parliament, asking the government to make cross-border water contamination a national priority. They called for clean water, clearly marked safe zones and joint water-quality oversight with neighbouring countries.",
-      "th": "ชาวบ้านจากลุ่มน้ำ 6 สายในภาคเหนือจัดกิจกรรมนอกอาคารรัฐสภา เรียกร้องให้รัฐบาลยกระดับปัญหามลพิษทางน้ำข้ามพรมแดนเป็นวาระแห่งชาติ พร้อมขอน้ำสะอาด การระบุพื้นที่ปลอดภัยให้ชัดเจน และความร่วมมือกับประเทศเพื่อนบ้านในการตรวจคุณภาพน้ำ",
+      "when": "28.11 · Таиланд",
+      "href": "https://www.pattayamail.com/latestnews/news/foreign-tourists-fly-into-thailand-despite-rising-high-season-holiday-costs-573325",
+      "publishedAt": "2026-11-28",
+      "ru": "К началу высокого сезона пляжные направления Таиланда, включая Пхукет и Паттайю, принимают больше иностранных туристов, несмотря на сезонный рост цен на перелёты, отели и экскурсии. Репортаж с пляжа Банг Тао фиксирует оживление 27 ноября, но не приводит общенациональную статистику прибытий.",
+      "en": "Thailand’s beach destinations, including Phuket and Pattaya, are welcoming more foreign visitors as the high season begins despite seasonal increases in airfares, hotels and tours. The report observed busier conditions at Bang Tao Beach on 27 November but did not provide nationwide arrival statistics.",
+      "th": "แหล่งท่องเที่ยวชายทะเลของไทย รวมถึงภูเก็ตและพัทยา เริ่มคึกคักขึ้นเมื่อเข้าสู่ฤดูท่องเที่ยว แม้ค่าตั๋วเครื่องบิน โรงแรม และทัวร์จะสูงขึ้นตามฤดูกาล รายงานพบว่าหาดบางเทาคึกคักในวันที่ 27 พฤศจิกายน แต่ไม่ได้ระบุตัวเลขนักท่องเที่ยวทั้งประเทศ",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/northern-villagers-serve-river-fish-outside-parliament-demand-action-on-toxic-contamination-573162"
+        "https://www.pattayamail.com/latestnews/news/foreign-tourists-fly-into-thailand-despite-rising-high-season-holiday-costs-573325"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-28T06:30:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/northern-villagers-serve-river-fish-outside-parliament-demand-action-on-toxic-contamination-573162",
-        "summary": "The publisher page displayed 396 views and 0 comments, compared with 436 views and 0 comments for the selected southern weather warning. These same-site counters are locally comparable only and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-11-29T06:29:19+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/foreign-tourists-fly-into-thailand-despite-rising-high-season-holiday-costs-573325",
+        "summary": "The publisher page displayed 1,571 views and 0 comments. The official ThaiCERT report displayed 363 views on another site; the figures are not directly comparable and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "27.11 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/five-countries-confirm-readiness-for-pattaya-fireworks-festival-on-november-27-28-573237",
-      "publishedAt": "2026-11-27",
-      "ru": "Команды из Японии, Финляндии, Малайзии, Италии и Филиппин подтвердили готовность к международному фестивалю фейерверков 27–28 ноября на Центральном пляже Паттайи. На оба вечера Beach Road закрывают для транспорта с 15:00 из-за ожидаемого наплыва зрителей.",
-      "en": "Teams from Japan, Finland, Malaysia, Italy and the Philippines confirmed their readiness for Pattaya’s international fireworks festival on 27–28 November at Central Pattaya Beach. Beach Road will close to traffic from 3 p.m. on both days because large crowds are expected.",
-      "th": "ทีมจากญี่ปุ่น ฟินแลนด์ มาเลเซีย อิตาลี และฟิลิปปินส์ยืนยันความพร้อมสำหรับเทศกาลพลุนานาชาติพัทยา วันที่ 27–28 พฤศจิกายน ที่ชายหาดพัทยากลาง โดยถนนเลียบชายหาดจะปิดการจราจรตั้งแต่ 15.00 น. ทั้งสองวันเพื่อรองรับผู้ชมจำนวนมาก",
+      "when": "28.11 · Паттайя",
+      "href": "https://www.pattayamail.com/pattayamail/pattaya-bay-lights-up-five-nations-launch-international-fireworks-spectacular-573341",
+      "publishedAt": "2026-11-28",
+      "ru": "Первый вечер международного фестиваля фейерверков собрал зрителей вдоль более чем трёх километров пляжа Паттайи. В программе выступили команды пяти стран, около 800 торговых точек и концерты; для порядка на суше и море привлекли более 800 сотрудников служб.",
+      "en": "The opening night of Pattaya’s international fireworks festival drew spectators along more than three kilometres of beachfront. Teams from five countries performed, about 800 vendor stalls and concerts operated, and more than 800 personnel were deployed for safety and traffic management.",
+      "th": "คืนเปิดงานเทศกาลพลุนานาชาติพัทยามีผู้ชมตลอดแนวชายหาดยาวกว่า 3 กิโลเมตร ทีมจาก 5 ประเทศร่วมแสดง พร้อมร้านค้าราว 800 จุดและคอนเสิร์ต โดยมีเจ้าหน้าที่กว่า 800 นายดูแลความปลอดภัยและการจราจรทั้งทางบกและทางทะเล",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/five-countries-confirm-readiness-for-pattaya-fireworks-festival-on-november-27-28-573237"
+        "https://www.pattayamail.com/pattayamail/pattaya-bay-lights-up-five-nations-launch-international-fireworks-spectacular-573341"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-28T06:30:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/five-countries-confirm-readiness-for-pattaya-fireworks-festival-on-november-27-28-573237",
-        "summary": "The publisher page displayed 1,587 views and 0 comments, compared with 561 views and 0 comments for the selected Nong Prue helmet handover. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-11-29T06:29:19+07:00",
+        "sourceUrl": "https://www.pattayamail.com/pattayamail/pattaya-bay-lights-up-five-nations-launch-international-fireworks-spectacular-573341",
+        "summary": "The publisher page displayed 2,037 views and 0 comments, compared with 1,117 views and 0 comments for the selected Pattaya tourism-range report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "27.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/rotary-global-pattaya-and-ladies-circle-give-100-helmets-to-nong-prue-pupils-573289",
-      "publishedAt": "2026-11-27",
-      "ru": "Rotary Club Global Pattaya и Rayong–Pattaya Ladies Circle передали 100 мотошлемов ученикам школы Chumchon Ban Nong Prue. Раздачу дополнили практическим уроком безопасности на дороге для детей и их семей.",
-      "en": "Rotary Club Global Pattaya and the Rayong–Pattaya Ladies Circle gave 100 motorcycle helmets to pupils at Chumchon Ban Nong Prue School. The handover included a practical road-safety lesson for children and their families.",
-      "th": "Rotary Club Global Pattaya และ Rayong–Pattaya Ladies Circle มอบหมวกกันน็อก 100 ใบให้แก่นักเรียนโรงเรียนชุมชนบ้านหนองปรือ พร้อมจัดกิจกรรมสาธิตความปลอดภัยทางถนนให้เด็กและครอบครัวนำไปใช้จริง",
+      "when": "28.11 · Паттайя",
+      "href": "https://www.pattayamail.com/news/from-backpack-to-penthouse-everyone-finds-their-place-in-pattaya-573302",
+      "publishedAt": "2026-11-28",
+      "ru": "Свежий городской обзор отмечает, что Паттайя сохраняет широкий диапазон отдыха: от хостелов и недорогих кафе до вилл и пятизвёздочных отелей. Главными задачами для города названы честные цены, чистота, безопасность и стабильное качество сервиса во всех сегментах.",
+      "en": "A new city report notes that Pattaya continues to serve a wide range of travellers, from hostel guests and budget diners to villa and five-star hotel customers. It identifies fair prices, cleanliness, safety and consistent service across all segments as key challenges.",
+      "th": "รายงานเมืองฉบับใหม่ระบุว่าพัทยายังคงรองรับนักท่องเที่ยวหลายระดับ ตั้งแต่ผู้พักโฮสเทลและร้านอาหารราคาประหยัดไปจนถึงวิลลาและโรงแรมห้าดาว โดยความท้าทายสำคัญคือราคาที่เป็นธรรม ความสะอาด ความปลอดภัย และมาตรฐานบริการที่สม่ำเสมอในทุกระดับ",
       "sources": [
-        "https://www.pattayamail.com/news/rotary-global-pattaya-and-ladies-circle-give-100-helmets-to-nong-prue-pupils-573289"
+        "https://www.pattayamail.com/news/from-backpack-to-penthouse-everyone-finds-their-place-in-pattaya-573302"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-28T06:30:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/rotary-global-pattaya-and-ladies-circle-give-100-helmets-to-nong-prue-pupils-573289",
-        "summary": "The publisher page displayed 561 views and 0 comments, compared with 1,587 views and 0 comments for the selected fireworks-festival report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-11-29T06:29:19+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/from-backpack-to-penthouse-everyone-finds-their-place-in-pattaya-573302",
+        "summary": "The publisher page displayed 1,117 views and 0 comments, compared with 2,037 views and 0 comments for the selected fireworks-festival report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "exposed-credentials-session-tokens-thailand-2026-11",
+      "title": {
+        "ru": "Утечка паролей, cookie и токенов сессий",
+        "en": "Exposed passwords, cookies and session tokens",
+        "th": "ข้อมูลรหัสผ่าน Cookie และ Session Token รั่วไหล"
+      },
+      "text": {
+        "ru": "28 ноября ThaiCERT предупредил об открытой базе с большим объёмом учётных данных, включая пароли, cookie и токены сессий. Владелец и назначение базы не установлены; доступ уже ограничен, но ранее скопированные данные всё ещё могут использоваться для захвата аккаунтов.",
+        "en": "On 28 November, ThaiCERT warned about an exposed database containing a large volume of credentials, including passwords, cookies and session tokens. The database owner and purpose remain unknown; access has been restricted, but previously copied data may still be used for account takeover.",
+        "th": "วันที่ 28 พฤศจิกายน ThaiCERT เตือนพบฐานข้อมูลที่เปิดเผยข้อมูลรับรองจำนวนมาก รวมถึงรหัสผ่าน Cookie และ Session Token โดยยังไม่ทราบเจ้าของหรือวัตถุประสงค์ของฐานข้อมูล แม้จะจำกัดการเข้าถึงแล้ว แต่ข้อมูลที่อาจถูกคัดลอกก่อนหน้านี้ยังเสี่ยงถูกใช้ยึดบัญชี"
+      },
+      "do": {
+        "ru": "При уведомлении об утечке или подозрительном входе смените пароль с доверенного устройства, завершите все активные сессии, включите MFA и проверьте устройство на инфостилер. Не вводите пароль или OTP по ссылке из сообщения об «утечке».",
+        "en": "If alerted to a leak or suspicious login, change the password from a trusted device, revoke all active sessions, enable MFA and scan the device for infostealers. Do not enter a password or OTP through a link in a “breach” message.",
+        "th": "หากได้รับแจ้งข้อมูลรั่วไหลหรือพบการเข้าสู่ระบบผิดปกติ ให้เปลี่ยนรหัสผ่านจากอุปกรณ์ที่เชื่อถือได้ ออกจากระบบทุก Session เปิด MFA และตรวจหา Infostealer อย่ากรอกรหัสผ่านหรือ OTP ผ่านลิงก์ในข้อความที่อ้างว่าแจ้งข้อมูลรั่วไหล"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%9B/"
+      ],
+      "verifiedAt": "2026-11-28"
+    },
     {
       "id": "fake-hospital-police-gold-inspection-thailand-2026-11",
       "title": {
@@ -111,29 +134,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "face-scan-for-cash-thailand-2026-10",
-      "title": {
-        "ru": "Деньги за скан лица и данные удостоверения",
-        "en": "Cash for a face scan and ID data",
-        "th": "เงินแลกสแกนใบหน้าและข้อมูลบัตร"
-      },
-      "text": {
-        "ru": "17 октября киберполиция предупредила: деньги за скан лица и данные удостоверения могут быть приманкой для открытия подставных счетов или кредита.",
-        "en": "On 17 October, Cyber Police warned that cash for face scans and ID data may feed mule accounts or loan applications.",
-        "th": "17 ตุลาคม ตำรวจไซเบอร์เตือนว่าเงินแลกสแกนหน้าและข้อมูลบัตรอาจถูกใช้เปิดบัญชีม้าหรือขอสินเชื่อ"
-      },
-      "do": {
-        "ru": "Не отдавайте биометрию и документы за деньги; проверяйте льготу у госоргана.",
-        "en": "Do not trade biometrics or ID for cash; verify benefits with the agency.",
-        "th": "อย่าแลกข้อมูลชีวมิติหรือบัตรกับเงิน ตรวจสอบสิทธิ์กับหน่วยงานรัฐ"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.police9.go.th/%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-2/"
-      ],
-      "verifiedAt": "2026-10-19"
     },
     {
       "id": "fake-scholarship-fees-thailand-2026-10",
