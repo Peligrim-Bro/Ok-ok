@@ -11,6 +11,8 @@ mission, not a guarantee that a business or trip is safe. Keep the owner's name
 out of public copy without separate approval. Use first person only for the
 owner's confirmed experiences; keep other material attributed to its sources.
 
+Для новых авторских текстов и подписей используй [«Голос Хана»](EDITORIAL_VOICE.md).
+
 ## Contextual calls
 
 | Topic | RU | EN |
