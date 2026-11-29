@@ -268,7 +268,7 @@
         "content",
         "threads"
       ],
-      "next": "Use actual live feature/threads-auto-replies source, not older main. Daily lightweight media-status:stop at>=7 full future days;below7 append missing slots to14 full future days with unique reviewed IMAGE/GIPHY.27Nov refill in progress; original author campaign texts unrecovered, separate verified-text book discussions queued. No site/runtime/schedule changes.",
+      "next": "NOMADARO: three question cards with the approved editorial voice and reviewed images added to free 16:00 Bangkok slots on 30 Nov, 2 Dec and 4 Dec. Check exact deployment, live media schedule and publication receipts when due. Earlier checks are documented in THREADS_BUFFER_20261113.md.",
       "sources": [
         "docs/THREADS_BUFFER_20261106.md",
         "workers/threads-auth/queue.json",

@@ -2,6 +2,10 @@
 
 Current rules consolidated on 2026-10-20. Later explicit owner decisions supersede earlier decisions on the same subject only; preserve unrelated constraints and existing authorizations. Historical text remains available in Git.
 
+## Редакционный голос
+
+Перед подготовкой новых текстов для личного блога, Threads, NOMADARO, OK‑OK и Telegram прочитай [«Голос Хана»](docs/EDITORIAL_VOICE.md). Правила также описывают тон рабочего общения с Ханом.
+
 ## Owner lock — 2026-11-22
 
 - The advertising invitation/button «Заяви о себе» / «Get noticed» / «บอกให้โลกรู้» is removed. Do not restore it, the three-ad board, or the event board until the owner explicitly requests restoration. Older editorial instructions to preserve that invitation are superseded.
