@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-11-29",
+  "verifiedAt": "2026-11-30",
   "news": [
     {
       "category": "world",
-      "when": "28.11 · Мир",
-      "href": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
-      "publishedAt": "2026-11-28",
-      "ru": "College Board сообщил о кибератаке на системы создания аккаунтов и подачи заявок на финансовую помощь. У небольшой части пользователей раскрылись базовые данные, а злоумышленники могли запускать сброс пароля; признаков доступа к хранилищу экзаменационных результатов организация пока не обнаружила.",
-      "en": "The College Board reported a cyberattack on systems used to create accounts and submit financial-aid applications. Basic data for a small subset of users was exposed and attackers could initiate password resets; the organization said it had found no evidence of access to its test-score repository.",
-      "th": "College Board รายงานเหตุโจมตีระบบที่ใช้สร้างบัญชีและยื่นคำขอความช่วยเหลือทางการเงิน ข้อมูลพื้นฐานของผู้ใช้บางส่วนรั่วไหลและผู้โจมตีสามารถเริ่มกระบวนการรีเซ็ตรหัสผ่านได้ ขณะนี้องค์กรระบุว่ายังไม่พบหลักฐานการเข้าถึงคลังคะแนนสอบ",
+      "when": "29.11 · Мир",
+      "href": "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "publishedAt": "2026-11-29",
+      "ru": "Samsung Electronics готовит дебют своего первого человекоподобного робота: прототип показали совету директоров компании. Публичных характеристик и даты запуска пока нет, поэтому речь идёт о подготовке проекта, а не о начале продаж.",
+      "en": "Samsung Electronics is preparing to debut its first humanoid robot after presenting a prototype to the company’s board. No public specifications or launch date were reported, so this remains a project in preparation rather than a commercial release.",
+      "th": "Samsung Electronics กำลังเตรียมเปิดตัวหุ่นยนต์ฮิวแมนนอยด์ตัวแรก หลังนำต้นแบบเสนอต่อคณะกรรมการบริษัท ขณะนี้ยังไม่มีการเปิดเผยสเปกหรือวันเปิดตัว จึงเป็นโครงการที่อยู่ระหว่างเตรียมการ ไม่ใช่การวางขายแล้ว",
       "sources": [
-        "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"
+        "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-11-29T06:29:19+07:00",
-        "sourceUrl": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
-        "summary": "Reuters exposed no public view, share or comment totals, and the single review batch provided no directly comparable cross-outlet engagement metric. Selection reflects the incident’s relevance to millions of students and does not claim a global popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+        "summary": "Reuters exposed no public view, share or comment totals, and the single review batch produced no directly comparable cross-outlet engagement metric. Selection reflects broad international interest in humanoid robotics and does not claim a global popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "28.11 · Таиланд",
-      "href": "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-11/",
-      "publishedAt": "2026-11-28",
-      "ru": "ThaiCERT предупредил об активно эксплуатируемой критической уязвимости Drupal Core, которая может позволить захватить сайт без учётной записи. Администраторам рекомендуют срочно обновиться до исправленной версии, закрыть внешний доступ к установщику и проверить журналы на признаки вторжения.",
-      "en": "ThaiCERT warned that a highly critical Drupal Core vulnerability is being actively exploited and may allow an unauthenticated attacker to take over a site. Administrators should update to a fixed release, block external access to the installer and review logs for signs of intrusion.",
-      "th": "ThaiCERT เตือนว่าช่องโหว่ระดับวิกฤตสูงสุดใน Drupal Core ถูกนำไปใช้โจมตีจริง และอาจเปิดทางให้ผู้โจมตีที่ไม่มีบัญชียึดเว็บไซต์ได้ ผู้ดูแลควรอัปเดตเป็นเวอร์ชันที่แก้ไขแล้ว ปิดการเข้าถึงตัวติดตั้งจากภายนอก และตรวจสอบ Log เพื่อหาร่องรอยการบุกรุก",
+      "when": "29.11 · Таиланд",
+      "href": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570",
+      "publishedAt": "2026-11-29",
+      "ru": "Метеодепартамент Таиланда продлил до 30 ноября предупреждение о сильных и очень сильных дождях на юге. Возможны внезапные паводки, выход воды из берегов и оползни; волны в Сиамском заливе достигают 2–3 метров и выше в грозах, малым судам предписано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department extended its warning for heavy to very heavy rain in the South through 30 November. Flash floods, overflows and landslides are possible; Gulf waves may reach 2–3 metres and higher in thunderstorms, with small boats told to remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาขยายคำเตือนฝนตกหนักถึงหนักมากในภาคใต้ถึงวันที่ 30 พฤศจิกายน โดยอาจเกิดน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม คลื่นในอ่าวไทยสูง 2–3 เมตร และมากกว่า 3 เมตรในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
       "sources": [
-        "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-11/"
+        "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-29T06:29:19+07:00",
-        "sourceUrl": "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1-11/",
-        "summary": "The official ThaiCERT page displayed 363 views. The selected national tourism report displayed 1,571 views and 0 comments on another publisher; these counters are not directly comparable and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570",
+        "summary": "The official TMD advisory exposed no public view, share or comment counter. ThaiCERT showed 321 views for the other selected Thailand item, but the two publishers’ signals are not directly comparable and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "28.11 · Таиланд",
-      "href": "https://www.pattayamail.com/latestnews/news/foreign-tourists-fly-into-thailand-despite-rising-high-season-holiday-costs-573325",
-      "publishedAt": "2026-11-28",
-      "ru": "К началу высокого сезона пляжные направления Таиланда, включая Пхукет и Паттайю, принимают больше иностранных туристов, несмотря на сезонный рост цен на перелёты, отели и экскурсии. Репортаж с пляжа Банг Тао фиксирует оживление 27 ноября, но не приводит общенациональную статистику прибытий.",
-      "en": "Thailand’s beach destinations, including Phuket and Pattaya, are welcoming more foreign visitors as the high season begins despite seasonal increases in airfares, hotels and tours. The report observed busier conditions at Bang Tao Beach on 27 November but did not provide nationwide arrival statistics.",
-      "th": "แหล่งท่องเที่ยวชายทะเลของไทย รวมถึงภูเก็ตและพัทยา เริ่มคึกคักขึ้นเมื่อเข้าสู่ฤดูท่องเที่ยว แม้ค่าตั๋วเครื่องบิน โรงแรม และทัวร์จะสูงขึ้นตามฤดูกาล รายงานพบว่าหาดบางเทาคึกคักในวันที่ 27 พฤศจิกายน แต่ไม่ได้ระบุตัวเลขนักท่องเที่ยวทั้งประเทศ",
+      "when": "29.11 · Таиланд",
+      "href": "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/",
+      "publishedAt": "2026-11-29",
+      "ru": "ThaiCERT предупредил о zero-day в Cacti Core 1.2.31 при включённой гостевой учётной записи: уязвимость может позволить выполнить команды без входа в систему. Официального патча пока нет; администраторам советуют отключить Guest, закрыть Cacti от прямого доступа из интернета и проверить журналы.",
+      "en": "ThaiCERT warned of a zero-day affecting Cacti Core 1.2.31 when the Guest account is enabled, potentially allowing commands to run without authentication. No official patch is available yet; administrators should disable Guest, restrict direct internet access and review logs.",
+      "th": "ThaiCERT เตือนช่องโหว่ Zero-Day ใน Cacti Core 1.2.31 เมื่อเปิดบัญชี Guest ซึ่งอาจทำให้สั่งรันคำสั่งได้โดยไม่ต้องยืนยันตัวตน ขณะนี้ยังไม่มีแพตช์ทางการ ผู้ดูแลควรปิด Guest จำกัดการเข้าถึงจากอินเทอร์เน็ตโดยตรง และตรวจสอบ Log",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/foreign-tourists-fly-into-thailand-despite-rising-high-season-holiday-costs-573325"
+        "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-29T06:29:19+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/foreign-tourists-fly-into-thailand-despite-rising-high-season-holiday-costs-573325",
-        "summary": "The publisher page displayed 1,571 views and 0 comments. The official ThaiCERT report displayed 363 views on another site; the figures are not directly comparable and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/",
+        "summary": "The official ThaiCERT page displayed 321 views at observation time. The TMD advisory exposed no public engagement counter, so a like-for-like comparison is unavailable and no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "28.11 · Паттайя",
-      "href": "https://www.pattayamail.com/pattayamail/pattaya-bay-lights-up-five-nations-launch-international-fireworks-spectacular-573341",
-      "publishedAt": "2026-11-28",
-      "ru": "Первый вечер международного фестиваля фейерверков собрал зрителей вдоль более чем трёх километров пляжа Паттайи. В программе выступили команды пяти стран, около 800 торговых точек и концерты; для порядка на суше и море привлекли более 800 сотрудников служб.",
-      "en": "The opening night of Pattaya’s international fireworks festival drew spectators along more than three kilometres of beachfront. Teams from five countries performed, about 800 vendor stalls and concerts operated, and more than 800 personnel were deployed for safety and traffic management.",
-      "th": "คืนเปิดงานเทศกาลพลุนานาชาติพัทยามีผู้ชมตลอดแนวชายหาดยาวกว่า 3 กิโลเมตร ทีมจาก 5 ประเทศร่วมแสดง พร้อมร้านค้าราว 800 จุดและคอนเสิร์ต โดยมีเจ้าหน้าที่กว่า 800 นายดูแลความปลอดภัยและการจราจรทั้งทางบกและทางทะเล",
+      "when": "29.11 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397",
+      "publishedAt": "2026-11-29",
+      "ru": "После наплыва зрителей на фестиваль фейерверков движение в центре Паттайи оказалось перегружено: заторы охватили улицы вокруг Beach Road, а местами не могли проехать даже мотоциклы. Beach Road закрывали для транспорта с 15:00, и поток сместился на соседние улицы.",
+      "en": "The influx of visitors for Pattaya’s fireworks festival overwhelmed central traffic, with congestion spreading around Beach Road and even motorcycles unable to move in places. Beach Road was closed to vehicles from 3 p.m., shifting traffic onto surrounding streets.",
+      "th": "ผู้ชมจำนวนมากที่เดินทางมางานเทศกาลพลุทำให้การจราจรใจกลางพัทยาติดขัดหนัก รอบถนนเลียบชายหาดบางช่วงแม้แต่มอเตอร์ไซค์ก็เคลื่อนตัวไม่ได้ หลังปิดถนนเลียบชายหาดตั้งแต่ 15.00 น. รถจึงไหลไปสะสมบนถนนโดยรอบ",
       "sources": [
-        "https://www.pattayamail.com/pattayamail/pattaya-bay-lights-up-five-nations-launch-international-fireworks-spectacular-573341"
+        "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-29T06:29:19+07:00",
-        "sourceUrl": "https://www.pattayamail.com/pattayamail/pattaya-bay-lights-up-five-nations-launch-international-fireworks-spectacular-573341",
-        "summary": "The publisher page displayed 2,037 views and 0 comments, compared with 1,117 views and 0 comments for the selected Pattaya tourism-range report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397",
+        "summary": "The publisher pages were publicly indexed but their view and comment counters were unavailable to the review client at observation time. No directly comparable public engagement metric was accessible for the two Pattaya reports, so no citywide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "28.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/from-backpack-to-penthouse-everyone-finds-their-place-in-pattaya-573302",
-      "publishedAt": "2026-11-28",
-      "ru": "Свежий городской обзор отмечает, что Паттайя сохраняет широкий диапазон отдыха: от хостелов и недорогих кафе до вилл и пятизвёздочных отелей. Главными задачами для города названы честные цены, чистота, безопасность и стабильное качество сервиса во всех сегментах.",
-      "en": "A new city report notes that Pattaya continues to serve a wide range of travellers, from hostel guests and budget diners to villa and five-star hotel customers. It identifies fair prices, cleanliness, safety and consistent service across all segments as key challenges.",
-      "th": "รายงานเมืองฉบับใหม่ระบุว่าพัทยายังคงรองรับนักท่องเที่ยวหลายระดับ ตั้งแต่ผู้พักโฮสเทลและร้านอาหารราคาประหยัดไปจนถึงวิลลาและโรงแรมห้าดาว โดยความท้าทายสำคัญคือราคาที่เป็นธรรม ความสะอาด ความปลอดภัย และมาตรฐานบริการที่สม่ำเสมอในทุกระดับ",
+      "when": "29.11 · Паттайя",
+      "href": "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394",
+      "publishedAt": "2026-11-29",
+      "ru": "Полиция Паттайи задержала шестерых человек при обысках по судебным ордерам в рамках расследования предполагаемой сети обмена USDT. Изъяты устройства и цифровые кошельки; дело остаётся расследованием, а виновность задержанных судом не установлена.",
+      "en": "Pattaya police detained six people during court-authorised searches in an investigation into a suspected USDT exchange network. Devices and digital wallets were seized; the case remains under investigation and no court has determined the detainees’ guilt.",
+      "th": "ตำรวจพัทยาควบคุมตัวบุคคล 6 คนระหว่างการค้นตามหมายศาล ในการสอบสวนเครือข่ายแลกเปลี่ยน USDT ที่ถูกกล่าวหา โดยยึดอุปกรณ์และกระเป๋าเงินดิจิทัลไว้ตรวจสอบ คดียังอยู่ระหว่างการสอบสวนและศาลยังไม่ได้วินิจฉัยความผิด",
       "sources": [
-        "https://www.pattayamail.com/news/from-backpack-to-penthouse-everyone-finds-their-place-in-pattaya-573302"
+        "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-29T06:29:19+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/from-backpack-to-penthouse-everyone-finds-their-place-in-pattaya-573302",
-        "summary": "The publisher page displayed 1,117 views and 0 comments, compared with 2,037 views and 0 comments for the selected fireworks-festival report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394",
+        "summary": "The publisher pages were publicly indexed but their view and comment counters were unavailable to the review client at observation time. No directly comparable public engagement metric was accessible for the two Pattaya reports, so no citywide popularity ranking is claimed."
       }
     }
   ],
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-11-27 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories. Four were published on the current Bangkok calendar date and one on the previous date, all within the required window. Same-publisher view/comment counters were compared where exposed; Reuters exposed no comparable public engagement totals, so the stated limitation does not establish global, national or citywide popularity. The single anti-scam search batch and the official ACSC warning page exposed no distinct new warning dated 26–27 November; all 12 active warnings and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-11-30 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories. All five sources were published on the previous Bangkok calendar date, within the required current-or-previous-date window. ThaiCERT exposed a public view counter; Reuters and TMD exposed no comparable engagement totals, while Pattaya Mail counters were unavailable to the review client. These limitations do not establish global, national or citywide popularity. The single anti-scam search batch exposed no distinct new official scam warning dated 29–30 November; all 12 active warnings and their original verification dates are preserved. No Telegram sending."
 }
