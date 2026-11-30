@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-11-30",
+  "verifiedAt": "2026-12-01",
   "news": [
     {
       "category": "world",
-      "when": "29.11 · Мир",
-      "href": "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
-      "publishedAt": "2026-11-29",
-      "ru": "Samsung Electronics готовит дебют своего первого человекоподобного робота: прототип показали совету директоров компании. Публичных характеристик и даты запуска пока нет, поэтому речь идёт о подготовке проекта, а не о начале продаж.",
-      "en": "Samsung Electronics is preparing to debut its first humanoid robot after presenting a prototype to the company’s board. No public specifications or launch date were reported, so this remains a project in preparation rather than a commercial release.",
-      "th": "Samsung Electronics กำลังเตรียมเปิดตัวหุ่นยนต์ฮิวแมนนอยด์ตัวแรก หลังนำต้นแบบเสนอต่อคณะกรรมการบริษัท ขณะนี้ยังไม่มีการเปิดเผยสเปกหรือวันเปิดตัว จึงเป็นโครงการที่อยู่ระหว่างเตรียมการ ไม่ใช่การวางขายแล้ว",
+      "when": "30.11 · Мир",
+      "href": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
+      "publishedAt": "2026-11-30",
+      "ru": "Акции Nvidia восстановились на 20% за неделю после распродажи технологического сектора, но ноябрь всё равно завершили снижением на 26%. Рынок ждёт выступления главы компании Дженсена Хуанга на конференции в Вашингтоне и вопросов законодателей о поставках AI-чипов и корпоративном управлении.",
+      "en": "Nvidia shares recovered 20% over the week after a technology-sector selloff, yet still ended November down 26%. Markets are awaiting CEO Jensen Huang’s Washington conference appearance and lawmakers’ questions about AI-chip distribution and corporate governance.",
+      "th": "หุ้น Nvidia ฟื้นตัว 20% ในรอบสัปดาห์หลังแรงขายในกลุ่มเทคโนโลยี แต่ตลอดเดือนพฤศจิกายนยังลดลง 26% ตลาดกำลังจับตาการขึ้นเวทีของ Jensen Huang ที่การประชุมในวอชิงตัน รวมถึงคำถามจากฝ่ายนิติบัญญัติเกี่ยวกับการกระจายชิป AI และธรรมาภิบาลบริษัท",
       "sources": [
-        "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
+        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-11-30T06:14:25+07:00",
-        "sourceUrl": "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
-        "summary": "Reuters exposed no public view, share or comment totals, and the single review batch produced no directly comparable cross-outlet engagement metric. Selection reflects broad international interest in humanoid robotics and does not claim a global popularity ranking."
+        "observedAt": "2026-12-01T06:12:24+07:00",
+        "sourceUrl": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
+        "summary": "Reuters exposed no public view, share or comment totals. The single review batch showed the Nvidia/AI recovery across Reuters market coverage, but no directly comparable cross-outlet engagement metric; selection does not claim a global popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "29.11 · Таиланд",
-      "href": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570",
-      "publishedAt": "2026-11-29",
-      "ru": "Метеодепартамент Таиланда продлил до 30 ноября предупреждение о сильных и очень сильных дождях на юге. Возможны внезапные паводки, выход воды из берегов и оползни; волны в Сиамском заливе достигают 2–3 метров и выше в грозах, малым судам предписано оставаться у берега.",
-      "en": "Thailand’s Meteorological Department extended its warning for heavy to very heavy rain in the South through 30 November. Flash floods, overflows and landslides are possible; Gulf waves may reach 2–3 metres and higher in thunderstorms, with small boats told to remain ashore.",
-      "th": "กรมอุตุนิยมวิทยาขยายคำเตือนฝนตกหนักถึงหนักมากในภาคใต้ถึงวันที่ 30 พฤศจิกายน โดยอาจเกิดน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม คลื่นในอ่าวไทยสูง 2–3 เมตร และมากกว่า 3 เมตรในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
+      "when": "30.11 · Таиланд",
+      "href": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-11-30_06_eng_1.pdf#page=1",
+      "publishedAt": "2026-11-30",
+      "ru": "Метеодепартамент Таиланда предупредил о сильных и местами очень сильных дождях на юге из-за активной области низкого давления и северо-восточного муссона. Возможны паводки и оползни; волны в Сиамском заливе достигают 2–3 метров и выше в грозах, малым судам рекомендовано ещё сутки оставаться у берега.",
+      "en": "Thailand’s Meteorological Department warned of heavy to isolated very heavy rain in the South as an active low and the northeast monsoon persist. Flash floods and landslides are possible; Gulf waves may reach 2–3 metres and higher in storms, with small boats advised to remain ashore for another day.",
+      "th": "กรมอุตุนิยมวิทยาเตือนภาคใต้มีฝนตกหนักถึงหนักมากบางแห่ง จากหย่อมความกดอากาศต่ำกำลังแรงและมรสุมตะวันออกเฉียงเหนือ อาจเกิดน้ำท่วมฉับพลันและดินถล่ม คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่งอีกหนึ่งวัน",
       "sources": [
-        "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570"
+        "https://www.tmd.go.th/media/forecast/daily-forecast/2026-11-30_06_eng_1.pdf#page=1"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-30T06:14:25+07:00",
-        "sourceUrl": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570",
-        "summary": "The official TMD advisory exposed no public view, share or comment counter. ThaiCERT showed 321 views for the other selected Thailand item, but the two publishers’ signals are not directly comparable and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-01T06:12:24+07:00",
+        "sourceUrl": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-11-30_06_eng_1.pdf#page=1",
+        "summary": "The official TMD forecast exposed no public view, share or comment counter. The other selected government report showed 241 views and 0 comments, but the signals are not directly comparable and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "29.11 · Таиланд",
-      "href": "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/",
-      "publishedAt": "2026-11-29",
-      "ru": "ThaiCERT предупредил о zero-day в Cacti Core 1.2.31 при включённой гостевой учётной записи: уязвимость может позволить выполнить команды без входа в систему. Официального патча пока нет; администраторам советуют отключить Guest, закрыть Cacti от прямого доступа из интернета и проверить журналы.",
-      "en": "ThaiCERT warned of a zero-day affecting Cacti Core 1.2.31 when the Guest account is enabled, potentially allowing commands to run without authentication. No official patch is available yet; administrators should disable Guest, restrict direct internet access and review logs.",
-      "th": "ThaiCERT เตือนช่องโหว่ Zero-Day ใน Cacti Core 1.2.31 เมื่อเปิดบัญชี Guest ซึ่งอาจทำให้สั่งรันคำสั่งได้โดยไม่ต้องยืนยันตัวตน ขณะนี้ยังไม่มีแพตช์ทางการ ผู้ดูแลควรปิด Guest จำกัดการเข้าถึงจากอินเทอร์เน็ตโดยตรง และตรวจสอบ Log",
+      "when": "30.11 · Таиланд",
+      "href": "https://www.thailand.go.th/issue-focus-detail/thailand-myanmar-pledge-joint-action-on-border-river-pollution-haze-and-online-scams",
+      "publishedAt": "2026-11-30",
+      "ru": "Таиланд и Мьянма договорились совместно работать по четырём направлениям: загрязнение приграничных рек, дым и PM2.5, борьба с онлайн-мошенническими сетями и энергетическая безопасность. Стороны заявили о совместном мониторинге воды и очагов пожаров, обмене данными и усилении пограничного контроля.",
+      "en": "Thailand and Myanmar agreed to cooperate on four areas: cross-border river pollution, haze and PM2.5, online-scam networks and energy security. The commitments include joint water and hotspot monitoring, data sharing and tighter border screening.",
+      "th": "ไทยและเมียนมาตกลงร่วมมือใน 4 ด้าน ได้แก่ มลพิษในแม่น้ำข้ามพรมแดน หมอกควันและ PM2.5 เครือข่ายหลอกลวงออนไลน์ และความมั่นคงด้านพลังงาน โดยจะร่วมติดตามคุณภาพน้ำและจุดความร้อน แลกเปลี่ยนข้อมูล และเพิ่มความเข้มงวดในการคัดกรองชายแดน",
       "sources": [
-        "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/"
+        "https://www.thailand.go.th/issue-focus-detail/thailand-myanmar-pledge-joint-action-on-border-river-pollution-haze-and-online-scams"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-30T06:14:25+07:00",
-        "sourceUrl": "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/",
-        "summary": "The official ThaiCERT page displayed 321 views at observation time. The TMD advisory exposed no public engagement counter, so a like-for-like comparison is unavailable and no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-01T06:12:24+07:00",
+        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/thailand-myanmar-pledge-joint-action-on-border-river-pollution-haze-and-online-scams",
+        "summary": "The official Thailand.go.th page displayed 241 views and 0 comments at observation time. TMD exposed no public counter, so a like-for-like comparison is unavailable and no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "29.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397",
-      "publishedAt": "2026-11-29",
-      "ru": "После наплыва зрителей на фестиваль фейерверков движение в центре Паттайи оказалось перегружено: заторы охватили улицы вокруг Beach Road, а местами не могли проехать даже мотоциклы. Beach Road закрывали для транспорта с 15:00, и поток сместился на соседние улицы.",
-      "en": "The influx of visitors for Pattaya’s fireworks festival overwhelmed central traffic, with congestion spreading around Beach Road and even motorcycles unable to move in places. Beach Road was closed to vehicles from 3 p.m., shifting traffic onto surrounding streets.",
-      "th": "ผู้ชมจำนวนมากที่เดินทางมางานเทศกาลพลุทำให้การจราจรใจกลางพัทยาติดขัดหนัก รอบถนนเลียบชายหาดบางช่วงแม้แต่มอเตอร์ไซค์ก็เคลื่อนตัวไม่ได้ หลังปิดถนนเลียบชายหาดตั้งแต่ 15.00 น. รถจึงไหลไปสะสมบนถนนโดยรอบ",
+      "when": "30.11 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551",
+      "publishedAt": "2026-11-30",
+      "ru": "На 93-м километре трассы M7 в сторону Паттайи открылась первая очередь The Rest Village. На площадке уже работают рестораны, магазины, круглосуточная АЗС, кондиционируемые туалеты и 60 зарядных мест для электромобилей; после полного запуска заявлено более 200 торговых точек.",
+      "en": "The first phase of The Rest Village has opened at kilometre 93 on the outbound M7 towards Pattaya. It currently offers restaurants, shops, a 24-hour petrol station, air-conditioned toilets and 60 EV charging bays; more than 200 outlets are planned at full build-out.",
+      "th": "The Rest Village เฟสแรกเปิดให้บริการแล้วที่กิโลเมตร 93 บนมอเตอร์เวย์ M7 ขาออกมุ่งหน้าพัทยา ปัจจุบันมีร้านอาหาร ร้านค้า ปั๊มน้ำมันตลอด 24 ชั่วโมง ห้องน้ำปรับอากาศ และจุดชาร์จรถไฟฟ้า 60 ช่อง โดยเมื่อพัฒนาเต็มรูปแบบมีแผนรองรับร้านค้ามากกว่า 200 แห่ง",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397"
+        "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-30T06:14:25+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397",
-        "summary": "The publisher pages were publicly indexed but their view and comment counters were unavailable to the review client at observation time. No directly comparable public engagement metric was accessible for the two Pattaya reports, so no citywide popularity ranking is claimed."
+        "observedAt": "2026-12-01T06:12:24+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551",
+        "summary": "The Pattaya Mail page displayed 7,841 views and 0 comments, compared with 1,279 views and 0 comments for the selected banknote-distraction report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "29.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394",
-      "publishedAt": "2026-11-29",
-      "ru": "Полиция Паттайи задержала шестерых человек при обысках по судебным ордерам в рамках расследования предполагаемой сети обмена USDT. Изъяты устройства и цифровые кошельки; дело остаётся расследованием, а виновность задержанных судом не установлена.",
-      "en": "Pattaya police detained six people during court-authorised searches in an investigation into a suspected USDT exchange network. Devices and digital wallets were seized; the case remains under investigation and no court has determined the detainees’ guilt.",
-      "th": "ตำรวจพัทยาควบคุมตัวบุคคล 6 คนระหว่างการค้นตามหมายศาล ในการสอบสวนเครือข่ายแลกเปลี่ยน USDT ที่ถูกกล่าวหา โดยยึดอุปกรณ์และกระเป๋าเงินดิจิทัลไว้ตรวจสอบ คดียังอยู่ระหว่างการสอบสวนและศาลยังไม่ได้วินิจฉัยความผิด",
+      "when": "30.11 · Паттайя",
+      "href": "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571",
+      "publishedAt": "2026-11-30",
+      "ru": "Туристическая полиция сообщила о задержании двух подозреваемых по делу об отвлекающих кражах у туристов в Паттайе. По версии следствия, незнакомцы просили показать иностранные банкноты, брали наличные или кошелёк в руки и незаметно забирали деньги; виновность определит суд.",
+      "en": "Tourist police reported the arrest of two suspects in an investigation into distraction thefts targeting visitors in Pattaya. Investigators allege that strangers asked to see foreign banknotes, handled the cash or wallet and secretly removed money; guilt remains for the court to determine.",
+      "th": "ตำรวจท่องเที่ยวรายงานการจับกุมผู้ต้องสงสัย 2 คนในการสอบสวนคดีลักทรัพย์โดยใช้กลอุบายเบี่ยงเบนความสนใจนักท่องเที่ยวในพัทยา ตามข้อกล่าวหา คนแปลกหน้าขอดูธนบัตรต่างประเทศ รับเงินหรือกระเป๋าสตางค์ไปถือ แล้วแอบหยิบเงินออกไป ทั้งนี้ศาลเป็นผู้วินิจฉัยความผิด",
       "sources": [
-        "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394"
+        "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-30T06:14:25+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394",
-        "summary": "The publisher pages were publicly indexed but their view and comment counters were unavailable to the review client at observation time. No directly comparable public engagement metric was accessible for the two Pattaya reports, so no citywide popularity ranking is claimed."
+        "observedAt": "2026-12-01T06:12:24+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571",
+        "summary": "The Pattaya Mail page displayed 1,279 views and 0 comments, compared with 7,841 views and 0 comments for the selected motorway-service report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "banknote-distraction-theft-pattaya-2026-11",
+      "title": {
+        "ru": "Просьба показать банкноты — отвлекающая кража",
+        "en": "A request to see banknotes used as a distraction theft",
+        "th": "ขอดูธนบัตรเพื่อเบี่ยงเบนความสนใจและลักทรัพย์"
+      },
+      "text": {
+        "ru": "30 ноября Pattaya Mail со ссылкой на Tourist Police Hotline 1155 сообщил о расследовании серии случаев в Паттайе: незнакомцы заводят разговор, просят показать иностранные банкноты и, получив наличные или кошелёк в руки, могут незаметно забрать деньги. Двое подозреваемых задержаны; их виновность устанавливает суд.",
+        "en": "On 30 November, Pattaya Mail, citing Tourist Police Hotline 1155, reported an investigation into incidents in Pattaya where strangers start a conversation, ask to see foreign banknotes and may secretly remove cash after handling the money or wallet. Two suspects were arrested; guilt is for the court to determine.",
+        "th": "วันที่ 30 พฤศจิกายน Pattaya Mail รายงานโดยอ้างสายด่วนตำรวจท่องเที่ยว 1155 ถึงการสอบสวนเหตุในพัทยา ซึ่งคนแปลกหน้าชวนคุย ขอชมธนบัตรต่างประเทศ และอาจแอบหยิบเงินเมื่อได้ถือเงินสดหรือกระเป๋าสตางค์ มีการจับกุมผู้ต้องสงสัย 2 คน โดยศาลเป็นผู้วินิจฉัยความผิด"
+      },
+      "do": {
+        "ru": "Не передавайте незнакомцу наличные или кошелёк даже «на секунду». Отойдите, уберите деньги во внутренний карман и при подозрительном поведении обратитесь в туристическую полицию по номеру 1155.",
+        "en": "Do not hand cash or a wallet to a stranger, even “for a second.” Step away, secure money in an inside pocket and call Tourist Police on 1155 if the behaviour is suspicious.",
+        "th": "อย่าส่งเงินสดหรือกระเป๋าสตางค์ให้คนแปลกหน้า แม้จะขอเพียงชั่วครู่ ให้ถอยออกมา เก็บเงินไว้ในกระเป๋าด้านใน และโทรแจ้งตำรวจท่องเที่ยว 1155 หากพบพฤติกรรมน่าสงสัย"
+      },
+      "status": "reported-investigation",
+      "sources": [
+        "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571"
+      ],
+      "verifiedAt": "2026-11-30"
+    },
     {
       "id": "exposed-credentials-session-tokens-thailand-2026-11",
       "title": {
@@ -134,29 +157,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "fake-scholarship-fees-thailand-2026-10",
-      "title": {
-        "ru": "Ложные платные стипендии",
-        "en": "Fake fee-based scholarships",
-        "th": "ทุนปลอมเรียกเก็บเงิน"
-      },
-      "text": {
-        "ru": "24 октября официальный центр предупредил: ложные страницы стипендий собирают документы и требуют предоплату.",
-        "en": "On 24 October, the official centre warned: fake scholarship pages seek documents and upfront fees.",
-        "th": "24 ตุลาคม ศูนย์ทางการเตือนว่าเพจทุนปลอมขอเอกสารและเงินล่วงหน้า"
-      },
-      "do": {
-        "ru": "Проверяйте стипендию на официальном сайте; не отправляйте документы или деньги по рекламе.",
-        "en": "Check official sites; never send documents or money through adverts.",
-        "th": "ตรวจสอบเว็บทางการ อย่าส่งเอกสารหรือเงินผ่านโฆษณา"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/fake-scholarships/"
-      ],
-      "verifiedAt": "2026-10-25"
     },
     {
       "id": "fake-tuition-invoice-thailand-2026-10",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-11-30 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories. All five sources were published on the previous Bangkok calendar date, within the required current-or-previous-date window. ThaiCERT exposed a public view counter; Reuters and TMD exposed no comparable engagement totals, while Pattaya Mail counters were unavailable to the review client. These limitations do not establish global, national or citywide popularity. The single anti-scam search batch exposed no distinct new official scam warning dated 29–30 November; all 12 active warnings and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-01 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the previous Bangkok calendar date and within the required window. Public same-site counters were compared for the two Pattaya reports; Thailand.go.th exposed a counter while TMD and Reuters did not, so no global, national or citywide popularity ranking is claimed. One new Pattaya distraction-theft warning was added from a clearly attributed Tourist Police investigation, replacing the oldest active card dated 25 October; the other 11 warning dates remain unchanged. No Telegram sending."
 }
