@@ -2,10 +2,11 @@
 // Build: node gloss-build.mjs && node telegram-build.mjs
 // Deploy: npx wrangler deploy --config wrangler-telegram.json
 // Bot credentials exist only in Cloudflare runtime secrets.
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
 if (!existsSync("site/public/index.html")) throw new Error("Run gloss-build.mjs first");
+copyFileSync("_redirects", "site/public/_redirects");
 // Both native Workers Builds and GitHub Actions must preserve the same UI patches.
 for (const [marker, module] of [
   ['okok-pulse-v1', './pulse-patch.mjs'],
