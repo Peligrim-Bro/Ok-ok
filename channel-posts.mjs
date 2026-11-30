@@ -1853,6 +1853,129 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #45 · Карта из листа\n\nВетер принёс Оки зелёную карту, а маршрут оказался коротким и очень кокосовым.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_leaf_map_045"
+},
+{
+  "id": "okok-room-number-card-20261204",
+  "approved": true,
+  "publishAt": "2026-12-04T09:00:00+07:00",
+  "expiresAt": "2026-12-04T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-room-number-card-20261204.jpg",
+  "topics": ["Безопасность", "Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Номер комнаты лучше сохранить отдельно\n\nПосле заселения запиши номер комнаты в заметки или сфотографируй карточку без личных данных. Не полагайся только на память после долгой дороги. Название отеля и его точку на карте сохрани отдельно — это поможет объяснить маршрут обратно.\n\nСюжетная иллюстрация создана с помощью ИИ; отель вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=room_number_card_20261204"
+},
+{
+  "id": "okok-where-to-wait-20261204",
+  "approved": true,
+  "publishAt": "2026-12-04T14:00:00+07:00",
+  "expiresAt": "2026-12-04T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-where-to-wait-20261204.jpg",
+  "topics": ["Фразы", "Английский", "Такси"],
+  "brandCTA": "share",
+  "text": "Если точка ожидания непонятна\n\nCould you show me where to wait, please?\nПокажите, пожалуйста, где мне ждать.\n\nПокажи заказ или точку на карте и уточни безопасное заметное место. До приезда машины сверь номер и направление, не выходя на проезжую часть.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=where_to_wait_20261204",
+  "copyButtons": [{"label": "Уточнить место ожидания", "text": "Could you show me where to wait, please?"}]
+},
+{
+  "id": "okok-count-bags-20261204",
+  "approved": true,
+  "publishAt": "2026-12-04T19:30:00+07:00",
+  "expiresAt": "2026-12-04T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-count-bags-20261204.jpg",
+  "topics": ["Такси", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Три сумки до поездки — три после\n\nПеред выездом вслух посчитай крупные вещи: чемодан, рюкзак, пакет. Повтори счёт перед тем, как закрыть багажник, и ещё раз после выгрузки. Простая цифра замечает забытый предмет быстрее, чем взгляд в спешке.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=count_bags_20261204"
+},
+{
+  "id": "okok-oki-comic-046-mango-compass-20261204",
+  "approved": true,
+  "publishAt": "2026-12-04T20:30:00+07:00",
+  "expiresAt": "2026-12-04T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-046-mango-compass-20261204.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #46 · Манговый компас\n\nМанго покатилось с пикника, а Оки решил довериться самому ароматному навигатору на пляже.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_mango_compass_046"
+},
+{
+  "id": "okok-write-price-20261205",
+  "approved": true,
+  "publishAt": "2026-12-05T09:00:00+07:00",
+  "expiresAt": "2026-12-05T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-write-price-20261205.jpg",
+  "topics": ["Фразы", "Английский", "Бюджет"],
+  "brandCTA": "share",
+  "text": "Когда цену лучше увидеть\n\nCould you write the price down, please?\nЗапишите, пожалуйста, цену.\n\nПокажи на конкретный товар или услугу и попроси записать итоговую сумму до оплаты. Затем сверь число и уточни, что входит в цену, если условия остались непонятны.\n\nСюжетная иллюстрация создана с помощью ИИ; торговая точка вымышленная.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=write_price_20261205",
+  "copyButtons": [{"label": "Попросить записать цену", "text": "Could you write the price down, please?"}]
+},
+{
+  "id": "okok-offline-contact-card-20261205",
+  "approved": true,
+  "publishAt": "2026-12-05T14:00:00+07:00",
+  "expiresAt": "2026-12-05T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-offline-contact-card-20261205.jpg",
+  "topics": ["Безопасность", "Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Один важный контакт — не только в телефоне\n\nЗапиши на бумаге имя и номер человека, которому можно позвонить в непредвиденной ситуации. Добавь адрес проживания без лишних личных данных и положи карточку отдельно от телефона. Она пригодится, если батарея разрядится или экран повредится.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=offline_contact_card_20261205"
+},
+{
+  "id": "okok-confirm-destination-pin-20261205",
+  "approved": true,
+  "publishAt": "2026-12-05T19:30:00+07:00",
+  "expiresAt": "2026-12-05T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-confirm-destination-pin-20261205.jpg",
+  "topics": ["Такси", "Карты", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Сверьте точку до того, как машина тронулась\n\nПокажи водителю метку назначения и вместе сравните район или заметный ориентир. Одинаковые названия встречаются чаще, чем кажется. Если путь на экране уходит не туда, спокойнее исправить точку до начала поездки.\n\nСюжетная иллюстрация создана с помощью ИИ; маршрут вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=confirm_destination_pin_20261205"
+},
+{
+  "id": "okok-oki-comic-047-tuktuk-echo-20261205",
+  "approved": true,
+  "publishAt": "2026-12-05T20:30:00+07:00",
+  "expiresAt": "2026-12-05T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-047-tuktuk-echo-20261205.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #47 · Тук-тук и эхо\n\nОки поздоровался у тук-тука, услышал двойной ответ и нашёл за углом очень маленького ведущего.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_tuktuk_echo_047"
+},
+{
+  "id": "okok-request-receipt-20261206",
+  "approved": true,
+  "publishAt": "2026-12-06T09:00:00+07:00",
+  "expiresAt": "2026-12-06T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-request-receipt-20261206.jpg",
+  "topics": ["Фразы", "Английский", "Бюджет"],
+  "brandCTA": "share",
+  "text": "Если нужна квитанция\n\nCould I have the receipt, please?\nМожно мне квитанцию, пожалуйста?\n\nПопроси её сразу после оплаты и сверь сумму, пока покупка ещё перед глазами. Для бронирования или аренды сохрани квитанцию вместе с условиями, а не отдельным снимком без контекста.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=request_receipt_20261206",
+  "copyButtons": [{"label": "Попросить квитанцию", "text": "Could I have the receipt, please?"}]
+},
+{
+  "id": "okok-photo-important-items-20261206",
+  "approved": true,
+  "publishAt": "2026-12-06T14:00:00+07:00",
+  "expiresAt": "2026-12-06T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-photo-important-items-20261206.jpg",
+  "topics": ["Безопасность", "Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Перед переездом сними важные вещи одним кадром\n\nРазложи документы в обложках, зарядку и заметные предметы рядом с открытым чемоданом и сделай общий снимок без читаемых личных данных. Перед выходом сравни его с содержимым сумки — так легче заметить вещь, оставленную в розетке или ящике.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=photo_important_items_20261206"
+},
+{
+  "id": "okok-exit-landmark-20261206",
+  "approved": true,
+  "publishAt": "2026-12-06T19:30:00+07:00",
+  "expiresAt": "2026-12-06T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-exit-landmark-20261206.jpg",
+  "topics": ["Карты", "Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "У большого здания запомни не только вход\n\nПеред прогулкой оглянись со стороны улицы и сфотографируй заметный ориентир рядом с нужным выходом. Внутри торгового центра одинаковые коридоры быстро путаются, а кадр снаружи подскажет, к какой стороне вернуться.\n\nСюжетная иллюстрация создана с помощью ИИ; место вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=exit_landmark_20261206"
+},
+{
+  "id": "okok-oki-comic-048-crab-drummer-20261206",
+  "approved": true,
+  "publishAt": "2026-12-06T20:30:00+07:00",
+  "expiresAt": "2026-12-06T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-048-crab-drummer-20261206.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #48 · Краб-барабанщик\n\nКокос застучал на пляже, а Оки обнаружил, что у заката уже начался собственный концерт.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_crab_drummer_048"
 }
 ];
 
