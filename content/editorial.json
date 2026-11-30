@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-11-26",
+  "verifiedAt": "2026-11-30",
   "news": [
     {
       "category": "world",
-      "when": "25.11 · Мир",
-      "href": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/",
-      "publishedAt": "2026-11-25",
-      "ru": "Мировые фондовые рынки снизились после предложения США ввести новые пошлины для 14 торговых партнёров. Технологический сектор оказался под дополнительным давлением: глобальный индекс MSCI потерял 0,6%, а Nasdaq завершил день снижением на 0,62%.",
-      "en": "Global stock markets fell after the United States proposed new tariffs on 14 trading partners. Technology shares faced additional pressure: MSCI’s global index lost 0.6%, while the Nasdaq closed 0.62% lower.",
-      "th": "ตลาดหุ้นทั่วโลกลดลงหลังสหรัฐฯ เสนอเก็บภาษีนำเข้ารอบใหม่กับคู่ค้า 14 ประเทศ หุ้นเทคโนโลยีถูกกดดันเพิ่มเติม โดยดัชนีหุ้นโลกของ MSCI ลดลง 0.6% และ Nasdaq ปิดลบ 0.62%",
+      "when": "29.11 · Мир",
+      "href": "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+      "publishedAt": "2026-11-29",
+      "ru": "Samsung Electronics готовит дебют своего первого человекоподобного робота: прототип показали совету директоров компании. Публичных характеристик и даты запуска пока нет, поэтому речь идёт о подготовке проекта, а не о начале продаж.",
+      "en": "Samsung Electronics is preparing to debut its first humanoid robot after presenting a prototype to the company’s board. No public specifications or launch date were reported, so this remains a project in preparation rather than a commercial release.",
+      "th": "Samsung Electronics กำลังเตรียมเปิดตัวหุ่นยนต์ฮิวแมนนอยด์ตัวแรก หลังนำต้นแบบเสนอต่อคณะกรรมการบริษัท ขณะนี้ยังไม่มีการเปิดเผยสเปกหรือวันเปิดตัว จึงเป็นโครงการที่อยู่ระหว่างเตรียมการ ไม่ใช่การวางขายแล้ว",
       "sources": [
-        "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/"
+        "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-11-26T07:00:00+07:00",
-        "sourceUrl": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-25/",
-        "summary": "Reuters exposed no public view, share or comment totals. No directly comparable cross-outlet engagement metrics were available in the single review batch; selection reflects broad international economic relevance and does not claim a global popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.reuters.com/technology/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/",
+        "summary": "Reuters exposed no public view, share or comment totals, and the single review batch produced no directly comparable cross-outlet engagement metric. Selection reflects broad international interest in humanoid robotics and does not claim a global popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "26.11 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/informal-workers-make-up-nearly-two-thirds-of-thailands-workforce-study-finds-573081",
-      "publishedAt": "2026-11-26",
-      "ru": "Исследование PIER показало, что неформальная занятость охватывает почти две трети работающих жителей Таиланда. Авторы отмечают нестабильность доходов и пробелы в социальной защите и предлагают переносимые льготы, которые сохраняются при смене работы.",
-      "en": "PIER research found that informal employment accounts for nearly two-thirds of Thailand’s workforce. The study highlights unstable income and gaps in social protection, and recommends portable benefits that remain available when workers change jobs.",
-      "th": "งานวิจัยของ PIER ระบุว่าแรงงานนอกระบบมีสัดส่วนเกือบสองในสามของผู้มีงานทำในไทย งานวิจัยชี้ถึงรายได้ที่ไม่แน่นอนและช่องว่างด้านการคุ้มครองทางสังคม พร้อมเสนอสิทธิประโยชน์ที่ติดตามตัวแรงงานเมื่อเปลี่ยนงาน",
+      "when": "29.11 · Таиланд",
+      "href": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570",
+      "publishedAt": "2026-11-29",
+      "ru": "Метеодепартамент Таиланда продлил до 30 ноября предупреждение о сильных и очень сильных дождях на юге. Возможны внезапные паводки, выход воды из берегов и оползни; волны в Сиамском заливе достигают 2–3 метров и выше в грозах, малым судам предписано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department extended its warning for heavy to very heavy rain in the South through 30 November. Flash floods, overflows and landslides are possible; Gulf waves may reach 2–3 metres and higher in thunderstorms, with small boats told to remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาขยายคำเตือนฝนตกหนักถึงหนักมากในภาคใต้ถึงวันที่ 30 พฤศจิกายน โดยอาจเกิดน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม คลื่นในอ่าวไทยสูง 2–3 เมตร และมากกว่า 3 เมตรในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/informal-workers-make-up-nearly-two-thirds-of-thailands-workforce-study-finds-573081"
+        "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-26T07:00:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/informal-workers-make-up-nearly-two-thirds-of-thailands-workforce-study-finds-573081",
-        "summary": "The publisher page displayed 251 views and 0 comments, compared with 177 views and 0 comments for the selected Sai River report. These same-site counters are locally comparable only and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%9D%E0%B8%99%E0%B8%95%E0%B8%81%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%96%E0%B8%87%E0%B8%AB%E0%B8%99%E0%B8%81%E0%B8%A1%E0%B8%B2%E0%B8%81%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%A0%E0%B8%B2%E0%B8%84%E0%B9%83%E0%B8%95-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B8%88%E0%B8%99%E0%B8%96%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-30-%E0%B8%9E%E0%B8%A4%E0%B8%A8%E0%B8%88%E0%B8%81%E0%B8%B2%E0%B8%A2%E0%B8%99-2569-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97-12-336-2570",
+        "summary": "The official TMD advisory exposed no public view, share or comment counter. ThaiCERT showed 321 views for the other selected Thailand item, but the two publishers’ signals are not directly comparable and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "26.11 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thailand-health-minister-inspects-sai-river-contamination-and-visits-affected-communities-573084",
-      "publishedAt": "2026-11-26",
-      "ru": "Министр здравоохранения Таиланда посетил район Мае Сай в Чианграе, где продолжают контролировать загрязнение реки Сай тяжёлыми металлами. Власти проверили фильтрацию питьевой воды и обсудили с жителями медицинское наблюдение и меры предосторожности.",
-      "en": "Thailand’s health minister visited Mae Sai in Chiang Rai, where authorities continue monitoring heavy-metal contamination in the Sai River. Officials reviewed drinking-water filtration and discussed health surveillance and precautions with affected communities.",
-      "th": "รัฐมนตรีว่าการกระทรวงสาธารณสุขลงพื้นที่แม่สาย จังหวัดเชียงราย ซึ่งยังมีการติดตามการปนเปื้อนโลหะหนักในแม่น้ำสาย เจ้าหน้าที่ตรวจระบบกรองน้ำดื่มและหารือกับชุมชนเรื่องการเฝ้าระวังสุขภาพและข้อควรระวัง",
+      "when": "29.11 · Таиланд",
+      "href": "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/",
+      "publishedAt": "2026-11-29",
+      "ru": "ThaiCERT предупредил о zero-day в Cacti Core 1.2.31 при включённой гостевой учётной записи: уязвимость может позволить выполнить команды без входа в систему. Официального патча пока нет; администраторам советуют отключить Guest, закрыть Cacti от прямого доступа из интернета и проверить журналы.",
+      "en": "ThaiCERT warned of a zero-day affecting Cacti Core 1.2.31 when the Guest account is enabled, potentially allowing commands to run without authentication. No official patch is available yet; administrators should disable Guest, restrict direct internet access and review logs.",
+      "th": "ThaiCERT เตือนช่องโหว่ Zero-Day ใน Cacti Core 1.2.31 เมื่อเปิดบัญชี Guest ซึ่งอาจทำให้สั่งรันคำสั่งได้โดยไม่ต้องยืนยันตัวตน ขณะนี้ยังไม่มีแพตช์ทางการ ผู้ดูแลควรปิด Guest จำกัดการเข้าถึงจากอินเทอร์เน็ตโดยตรง และตรวจสอบ Log",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-health-minister-inspects-sai-river-contamination-and-visits-affected-communities-573084"
+        "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-26T07:00:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-health-minister-inspects-sai-river-contamination-and-visits-affected-communities-573084",
-        "summary": "The publisher page displayed 177 views and 0 comments, compared with 251 views and 0 comments for the selected informal-work report. These same-site counters are locally comparable only and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.thaicert.or.th/2026/11/29/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%AB%E0%B8%A7%E0%B9%88-zero-day-%E0%B9%83-2/",
+        "summary": "The official ThaiCERT page displayed 321 views at observation time. The TMD advisory exposed no public engagement counter, so a like-for-like comparison is unavailable and no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "26.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/jomtien-enforces-ban-on-sky-lanterns-and-fireworks-for-safer-festivities-573059",
-      "publishedAt": "2026-11-26",
-      "ru": "Муниципальные инспекторы Джомтьена усилили проверки продавцов небесных фонариков и фейерверков перед праздником Лой Кратонг. Запрещённые изделия будут изымать: власти объясняют ограничения риском пожаров, травм и ущерба домам.",
-      "en": "Jomtien municipal officers stepped up inspections of vendors selling sky lanterns and fireworks before Loy Krathong. Prohibited items will be confiscated, with officials citing risks of fires, injuries and damage to homes.",
-      "th": "เจ้าหน้าที่เทศกิจจอมเทียนเพิ่มการตรวจร้านค้าที่จำหน่ายโคมลอยและดอกไม้ไฟก่อนวันลอยกระทง โดยจะยึดสินค้าต้องห้าม เจ้าหน้าที่ระบุว่ามาตรการนี้ช่วยลดความเสี่ยงจากไฟไหม้ การบาดเจ็บ และความเสียหายต่อบ้านเรือน",
+      "when": "29.11 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397",
+      "publishedAt": "2026-11-29",
+      "ru": "После наплыва зрителей на фестиваль фейерверков движение в центре Паттайи оказалось перегружено: заторы охватили улицы вокруг Beach Road, а местами не могли проехать даже мотоциклы. Beach Road закрывали для транспорта с 15:00, и поток сместился на соседние улицы.",
+      "en": "The influx of visitors for Pattaya’s fireworks festival overwhelmed central traffic, with congestion spreading around Beach Road and even motorcycles unable to move in places. Beach Road was closed to vehicles from 3 p.m., shifting traffic onto surrounding streets.",
+      "th": "ผู้ชมจำนวนมากที่เดินทางมางานเทศกาลพลุทำให้การจราจรใจกลางพัทยาติดขัดหนัก รอบถนนเลียบชายหาดบางช่วงแม้แต่มอเตอร์ไซค์ก็เคลื่อนตัวไม่ได้ หลังปิดถนนเลียบชายหาดตั้งแต่ 15.00 น. รถจึงไหลไปสะสมบนถนนโดยรอบ",
       "sources": [
-        "https://www.pattayamail.com/news/jomtien-enforces-ban-on-sky-lanterns-and-fireworks-for-safer-festivities-573059"
+        "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-26T07:00:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/jomtien-enforces-ban-on-sky-lanterns-and-fireworks-for-safer-festivities-573059",
-        "summary": "The publisher page displayed 250 views and 0 comments, compared with 237 views and 0 comments for the selected East Pattaya speed-bump report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-gridlock-leaves-even-motorbikes-unable-to-move-during-fireworks-festival-573397",
+        "summary": "The publisher pages were publicly indexed but their view and comment counters were unavailable to the review client at observation time. No directly comparable public engagement metric was accessible for the two Pattaya reports, so no citywide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "26.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/east-pattaya-residents-seek-urgent-fixes-to-noisy-poorly-visible-speed-bumps-573039",
-      "publishedAt": "2026-11-26",
-      "ru": "Жители района Mab Yai Lia 53 в Восточной Паттайе попросили проверить плохо заметные лежачие полицейские. Ночью из-за слабого освещения и отсутствия яркой разметки водители поздно замечают препятствия, а удары автомобилей создают постоянный шум.",
-      "en": "Residents of Mab Yai Lia 53 in East Pattaya have asked authorities to inspect poorly visible speed bumps. Weak lighting and missing bright markings mean drivers often notice them too late at night, producing repeated impact noise.",
-      "th": "ชาวซอยมาบยายเลีย 53 ในพัทยาตะวันออกขอให้หน่วยงานตรวจสอบลูกระนาดที่มองเห็นไม่ชัด แสงสว่างไม่เพียงพอและไม่มีสีสะท้อนเด่นทำให้ผู้ขับขี่เห็นช้าในเวลากลางคืน จนเกิดเสียงกระแทกรบกวนซ้ำ ๆ",
+      "when": "29.11 · Паттайя",
+      "href": "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394",
+      "publishedAt": "2026-11-29",
+      "ru": "Полиция Паттайи задержала шестерых человек при обысках по судебным ордерам в рамках расследования предполагаемой сети обмена USDT. Изъяты устройства и цифровые кошельки; дело остаётся расследованием, а виновность задержанных судом не установлена.",
+      "en": "Pattaya police detained six people during court-authorised searches in an investigation into a suspected USDT exchange network. Devices and digital wallets were seized; the case remains under investigation and no court has determined the detainees’ guilt.",
+      "th": "ตำรวจพัทยาควบคุมตัวบุคคล 6 คนระหว่างการค้นตามหมายศาล ในการสอบสวนเครือข่ายแลกเปลี่ยน USDT ที่ถูกกล่าวหา โดยยึดอุปกรณ์และกระเป๋าเงินดิจิทัลไว้ตรวจสอบ คดียังอยู่ระหว่างการสอบสวนและศาลยังไม่ได้วินิจฉัยความผิด",
       "sources": [
-        "https://www.pattayamail.com/news/east-pattaya-residents-seek-urgent-fixes-to-noisy-poorly-visible-speed-bumps-573039"
+        "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-11-26T07:00:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/east-pattaya-residents-seek-urgent-fixes-to-noisy-poorly-visible-speed-bumps-573039",
-        "summary": "The publisher page displayed 237 views and 0 comments, compared with 250 views and 0 comments for the selected Jomtien safety report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-11-30T06:14:25+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/chinese-nationals-arrested-in-pattaya-over-alleged-usdt-exchange-network-573394",
+        "summary": "The publisher pages were publicly indexed but their view and comment counters were unavailable to the review client at observation time. No directly comparable public engagement metric was accessible for the two Pattaya reports, so no citywide popularity ranking is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "exposed-credentials-session-tokens-thailand-2026-11",
+      "title": {
+        "ru": "Утечка паролей, cookie и токенов сессий",
+        "en": "Exposed passwords, cookies and session tokens",
+        "th": "ข้อมูลรหัสผ่าน Cookie และ Session Token รั่วไหล"
+      },
+      "text": {
+        "ru": "28 ноября ThaiCERT предупредил об открытой базе с большим объёмом учётных данных, включая пароли, cookie и токены сессий. Владелец и назначение базы не установлены; доступ уже ограничен, но ранее скопированные данные всё ещё могут использоваться для захвата аккаунтов.",
+        "en": "On 28 November, ThaiCERT warned about an exposed database containing a large volume of credentials, including passwords, cookies and session tokens. The database owner and purpose remain unknown; access has been restricted, but previously copied data may still be used for account takeover.",
+        "th": "วันที่ 28 พฤศจิกายน ThaiCERT เตือนพบฐานข้อมูลที่เปิดเผยข้อมูลรับรองจำนวนมาก รวมถึงรหัสผ่าน Cookie และ Session Token โดยยังไม่ทราบเจ้าของหรือวัตถุประสงค์ของฐานข้อมูล แม้จะจำกัดการเข้าถึงแล้ว แต่ข้อมูลที่อาจถูกคัดลอกก่อนหน้านี้ยังเสี่ยงถูกใช้ยึดบัญชี"
+      },
+      "do": {
+        "ru": "При уведомлении об утечке или подозрительном входе смените пароль с доверенного устройства, завершите все активные сессии, включите MFA и проверьте устройство на инфостилер. Не вводите пароль или OTP по ссылке из сообщения об «утечке».",
+        "en": "If alerted to a leak or suspicious login, change the password from a trusted device, revoke all active sessions, enable MFA and scan the device for infostealers. Do not enter a password or OTP through a link in a “breach” message.",
+        "th": "หากได้รับแจ้งข้อมูลรั่วไหลหรือพบการเข้าสู่ระบบผิดปกติ ให้เปลี่ยนรหัสผ่านจากอุปกรณ์ที่เชื่อถือได้ ออกจากระบบทุก Session เปิด MFA และตรวจหา Infostealer อย่ากรอกรหัสผ่านหรือ OTP ผ่านลิงก์ในข้อความที่อ้างว่าแจ้งข้อมูลรั่วไหล"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%9B/"
+      ],
+      "verifiedAt": "2026-11-28"
+    },
     {
       "id": "fake-hospital-police-gold-inspection-thailand-2026-11",
       "title": {
@@ -111,29 +134,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "face-scan-for-cash-thailand-2026-10",
-      "title": {
-        "ru": "Деньги за скан лица и данные удостоверения",
-        "en": "Cash for a face scan and ID data",
-        "th": "เงินแลกสแกนใบหน้าและข้อมูลบัตร"
-      },
-      "text": {
-        "ru": "17 октября киберполиция предупредила: деньги за скан лица и данные удостоверения могут быть приманкой для открытия подставных счетов или кредита.",
-        "en": "On 17 October, Cyber Police warned that cash for face scans and ID data may feed mule accounts or loan applications.",
-        "th": "17 ตุลาคม ตำรวจไซเบอร์เตือนว่าเงินแลกสแกนหน้าและข้อมูลบัตรอาจถูกใช้เปิดบัญชีม้าหรือขอสินเชื่อ"
-      },
-      "do": {
-        "ru": "Не отдавайте биометрию и документы за деньги; проверяйте льготу у госоргана.",
-        "en": "Do not trade biometrics or ID for cash; verify benefits with the agency.",
-        "th": "อย่าแลกข้อมูลชีวมิติหรือบัตรกับเงิน ตรวจสอบสิทธิ์กับหน่วยงานรัฐ"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.police9.go.th/%E0%B8%95%E0%B8%B3%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B9%84%E0%B8%8B%E0%B9%80%E0%B8%9A%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-2/"
-      ],
-      "verifiedAt": "2026-10-19"
     },
     {
       "id": "fake-scholarship-fees-thailand-2026-10",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-11-26 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories. Four were published on the current Bangkok calendar date and the world report on the previous date, all within the required window. Same-publisher view/comment counters were compared where exposed; Reuters exposed no comparable public engagement totals, so the stated limitation does not establish global, national or citywide popularity. One new clearly attributed cyber-police investigation was added with its honest 2026-11-24 source date and reported-investigation status; the oldest October warning was retired to keep 12 active cards. No Telegram sending."
+  "selection": "Reviewed 2026-11-30 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories. All five sources were published on the previous Bangkok calendar date, within the required current-or-previous-date window. ThaiCERT exposed a public view counter; Reuters and TMD exposed no comparable engagement totals, while Pattaya Mail counters were unavailable to the review client. These limitations do not establish global, national or citywide popularity. The single anti-scam search batch exposed no distinct new official scam warning dated 29–30 November; all 12 active warnings and their original verification dates are preserved. No Telegram sending."
 }
