@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-01",
+  "verifiedAt": "2026-12-02",
   "news": [
     {
       "category": "world",
-      "when": "30.11 · Мир",
-      "href": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
-      "publishedAt": "2026-11-30",
-      "ru": "Акции Nvidia восстановились на 20% за неделю после распродажи технологического сектора, но ноябрь всё равно завершили снижением на 26%. Рынок ждёт выступления главы компании Дженсена Хуанга на конференции в Вашингтоне и вопросов законодателей о поставках AI-чипов и корпоративном управлении.",
-      "en": "Nvidia shares recovered 20% over the week after a technology-sector selloff, yet still ended November down 26%. Markets are awaiting CEO Jensen Huang’s Washington conference appearance and lawmakers’ questions about AI-chip distribution and corporate governance.",
-      "th": "หุ้น Nvidia ฟื้นตัว 20% ในรอบสัปดาห์หลังแรงขายในกลุ่มเทคโนโลยี แต่ตลอดเดือนพฤศจิกายนยังลดลง 26% ตลาดกำลังจับตาการขึ้นเวทีของ Jensen Huang ที่การประชุมในวอชิงตัน รวมถึงคำถามจากฝ่ายนิติบัญญัติเกี่ยวกับการกระจายชิป AI และธรรมาภิบาลบริษัท",
+      "when": "01.12 · Мир",
+      "href": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+      "publishedAt": "2026-12-01",
+      "ru": "Американские фондовые индексы завершили 1 декабря ростом: S&P 500 прибавил 0,81%, Nasdaq — 1,31%, Dow — 0,22%. Акции Nvidia выросли на 2,8%, а индекс производителей микросхем — на 4,7% на фоне восстановления интереса к AI-компаниям после ноябрьского снижения.",
+      "en": "US stock indexes ended 1 December higher: the S&P 500 gained 0.81%, the Nasdaq 1.31% and the Dow 0.22%. Nvidia rose 2.8% and the semiconductor index 4.7% as interest in AI-linked companies recovered after November’s decline.",
+      "th": "ดัชนีหุ้นสหรัฐปิดวันที่ 1 ธันวาคมในแดนบวก โดย S&P 500 เพิ่มขึ้น 0.81% Nasdaq เพิ่มขึ้น 1.31% และ Dow เพิ่มขึ้น 0.22% หุ้น Nvidia ขยับขึ้น 2.8% ส่วนดัชนีหุ้นชิปเพิ่มขึ้น 4.7% หลังความสนใจในบริษัทที่เกี่ยวข้องกับ AI ฟื้นตัวจากแรงขายในเดือนพฤศจิกายน",
       "sources": [
-        "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/"
+        "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-01T06:12:24+07:00",
-        "sourceUrl": "https://www.reuters.com/markets/europe/global-markets-view-europe-2026-11-30/",
-        "summary": "Reuters exposed no public view, share or comment totals. The single review batch showed the Nvidia/AI recovery across Reuters market coverage, but no directly comparable cross-outlet engagement metric; selection does not claim a global popularity ranking."
+        "observedAt": "2026-12-02T06:16:36+07:00",
+        "sourceUrl": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
+        "summary": "Reuters exposed no public view, share or comment totals. The topic led its current market coverage and included broad market, chip and AI-sector moves, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "30.11 · Таиланд",
-      "href": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-11-30_06_eng_1.pdf#page=1",
-      "publishedAt": "2026-11-30",
-      "ru": "Метеодепартамент Таиланда предупредил о сильных и местами очень сильных дождях на юге из-за активной области низкого давления и северо-восточного муссона. Возможны паводки и оползни; волны в Сиамском заливе достигают 2–3 метров и выше в грозах, малым судам рекомендовано ещё сутки оставаться у берега.",
-      "en": "Thailand’s Meteorological Department warned of heavy to isolated very heavy rain in the South as an active low and the northeast monsoon persist. Flash floods and landslides are possible; Gulf waves may reach 2–3 metres and higher in storms, with small boats advised to remain ashore for another day.",
-      "th": "กรมอุตุนิยมวิทยาเตือนภาคใต้มีฝนตกหนักถึงหนักมากบางแห่ง จากหย่อมความกดอากาศต่ำกำลังแรงและมรสุมตะวันออกเฉียงเหนือ อาจเกิดน้ำท่วมฉับพลันและดินถล่ม คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่งอีกหนึ่งวัน",
+      "when": "02.12 · Таиланд",
+      "href": "https://tmd.go.th/en/forecast/daily",
+      "publishedAt": "2026-12-02",
+      "ru": "Метеодепартамент Таиланда сообщил о сильных дождях в отдельных районах юга и предупредил о возможных паводках, выходе воды из берегов и оползнях. В Сиамском заливе волны достигают 1–2 метров и могут превышать 2 метра во время гроз; судам рекомендована осторожность.",
+      "en": "Thailand’s Meteorological Department reported isolated heavy rain in the South and warned of possible flash floods, overflows and landslides. Gulf waves may reach 1–2 metres and exceed 2 metres in thunderstorms, with vessels advised to proceed cautiously.",
+      "th": "กรมอุตุนิยมวิทยารายงานว่าภาคใต้มีฝนตกหนักบางแห่ง และเตือนความเสี่ยงน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม คลื่นในอ่าวไทยสูง 1–2 เมตร และอาจสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง ขอให้เรือเดินด้วยความระมัดระวัง",
       "sources": [
-        "https://www.tmd.go.th/media/forecast/daily-forecast/2026-11-30_06_eng_1.pdf#page=1"
+        "https://tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-01T06:12:24+07:00",
-        "sourceUrl": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-11-30_06_eng_1.pdf#page=1",
-        "summary": "The official TMD forecast exposed no public view, share or comment counter. The other selected government report showed 241 views and 0 comments, but the signals are not directly comparable and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-02T06:16:36+07:00",
+        "sourceUrl": "https://tmd.go.th/en/forecast/daily",
+        "summary": "The official TMD forecast exposed no public view, share or comment counter. It was selected for immediate nationwide safety relevance; the other Thailand source also exposed no usable engagement total, so no national popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "30.11 · Таиланд",
-      "href": "https://www.thailand.go.th/issue-focus-detail/thailand-myanmar-pledge-joint-action-on-border-river-pollution-haze-and-online-scams",
-      "publishedAt": "2026-11-30",
-      "ru": "Таиланд и Мьянма договорились совместно работать по четырём направлениям: загрязнение приграничных рек, дым и PM2.5, борьба с онлайн-мошенническими сетями и энергетическая безопасность. Стороны заявили о совместном мониторинге воды и очагов пожаров, обмене данными и усилении пограничного контроля.",
-      "en": "Thailand and Myanmar agreed to cooperate on four areas: cross-border river pollution, haze and PM2.5, online-scam networks and energy security. The commitments include joint water and hotspot monitoring, data sharing and tighter border screening.",
-      "th": "ไทยและเมียนมาตกลงร่วมมือใน 4 ด้าน ได้แก่ มลพิษในแม่น้ำข้ามพรมแดน หมอกควันและ PM2.5 เครือข่ายหลอกลวงออนไลน์ และความมั่นคงด้านพลังงาน โดยจะร่วมติดตามคุณภาพน้ำและจุดความร้อน แลกเปลี่ยนข้อมูล และเพิ่มความเข้มงวดในการคัดกรองชายแดน",
+      "when": "01.12 · Таиланд",
+      "href": "https://thepattayanews.com/2026/12/01/thai-immigration-says-viral-story-about-israeli-tourist-denied-entry-to-thailand-was-inaccurate-traveler-could-not-provide-travel-plans/",
+      "publishedAt": "2026-12-01",
+      "ru": "Иммиграционное бюро Таиланда заявило, что туристу отказали во въезде из-за отсутствия ясного маршрута и подтверждения проживания, а не из-за гражданства, как утверждалось в вирусных публикациях. Ведомство сообщило о проверке обстоятельств и напомнило, что решения принимаются по установленным иммиграционным критериям.",
+      "en": "Thailand’s Immigration Bureau said a traveller was refused entry because he could not provide a clear itinerary or accommodation evidence, rather than because of nationality as viral posts claimed. The bureau ordered a review and said entry decisions follow established immigration criteria.",
+      "th": "สำนักงานตรวจคนเข้าเมืองชี้แจงว่านักท่องเที่ยวถูกปฏิเสธเข้าเมืองเพราะไม่สามารถแสดงแผนการเดินทางและหลักฐานที่พักได้ชัดเจน ไม่ใช่เพราะสัญชาติตามที่โพสต์ไวรัลกล่าวอ้าง พร้อมสั่งตรวจสอบข้อเท็จจริงและย้ำว่าการพิจารณาเป็นไปตามหลักเกณฑ์ตรวจคนเข้าเมือง",
       "sources": [
-        "https://www.thailand.go.th/issue-focus-detail/thailand-myanmar-pledge-joint-action-on-border-river-pollution-haze-and-online-scams"
+        "https://thepattayanews.com/2026/12/01/thai-immigration-says-viral-story-about-israeli-tourist-denied-entry-to-thailand-was-inaccurate-traveler-could-not-provide-travel-plans/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-01T06:12:24+07:00",
-        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/thailand-myanmar-pledge-joint-action-on-border-river-pollution-haze-and-online-scams",
-        "summary": "The official Thailand.go.th page displayed 241 views and 0 comments at observation time. TMD exposed no public counter, so a like-for-like comparison is unavailable and no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-02T06:16:36+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/01/thai-immigration-says-viral-story-about-israeli-tourist-denied-entry-to-thailand-was-inaccurate-traveler-could-not-provide-travel-plans/",
+        "summary": "The article documented an official Immigration Bureau response to a viral claim, but its displayed Facebook control exposed no numeric engagement total. No directly comparable national metric was available, so selection reflects public-interest relevance rather than a popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "30.11 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551",
-      "publishedAt": "2026-11-30",
-      "ru": "На 93-м километре трассы M7 в сторону Паттайи открылась первая очередь The Rest Village. На площадке уже работают рестораны, магазины, круглосуточная АЗС, кондиционируемые туалеты и 60 зарядных мест для электромобилей; после полного запуска заявлено более 200 торговых точек.",
-      "en": "The first phase of The Rest Village has opened at kilometre 93 on the outbound M7 towards Pattaya. It currently offers restaurants, shops, a 24-hour petrol station, air-conditioned toilets and 60 EV charging bays; more than 200 outlets are planned at full build-out.",
-      "th": "The Rest Village เฟสแรกเปิดให้บริการแล้วที่กิโลเมตร 93 บนมอเตอร์เวย์ M7 ขาออกมุ่งหน้าพัทยา ปัจจุบันมีร้านอาหาร ร้านค้า ปั๊มน้ำมันตลอด 24 ชั่วโมง ห้องน้ำปรับอากาศ และจุดชาร์จรถไฟฟ้า 60 ช่อง โดยเมื่อพัฒนาเต็มรูปแบบมีแผนรองรับร้านค้ามากกว่า 200 แห่ง",
+      "when": "01.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/01/pattaya-announces-cpr-on-the-beach-training-program-targeting-2000-participants/",
+      "publishedAt": "2026-12-01",
+      "ru": "Власти Паттайи и четыре партнёрские организации объявили бесплатное обучение первой помощи и сердечно-лёгочной реанимации 23 декабря у пирса Бали Хай. Организаторы рассчитывают обучить до 2 000 жителей и гостей города базовым действиям до прибытия медиков.",
+      "en": "Pattaya City and four partner organisations announced free first-aid and CPR training at Bali Hai Pier on 23 December. Organisers aim to teach up to 2,000 residents and visitors how to provide basic help before medical professionals arrive.",
+      "th": "เมืองพัทยาและหน่วยงานพันธมิตร 4 แห่งประกาศจัดอบรมปฐมพยาบาลและ CPR ฟรีในวันที่ 23 ธันวาคม ณ ท่าเทียบเรือแหลมบาลีฮาย โดยตั้งเป้าให้ความรู้ประชาชนและนักท่องเที่ยวมากถึง 2,000 คน เพื่อช่วยเหลือเบื้องต้นก่อนทีมแพทย์มาถึง",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551"
+        "https://thepattayanews.com/2026/12/01/pattaya-announces-cpr-on-the-beach-training-program-targeting-2000-participants/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-01T06:12:24+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/the-rest-village-opens-major-new-motorway-stop-with-200-shops-on-route-to-pattaya-573551",
-        "summary": "The Pattaya Mail page displayed 7,841 views and 0 comments, compared with 1,279 views and 0 comments for the selected banknote-distraction report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-02T06:16:36+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/01/pattaya-announces-cpr-on-the-beach-training-program-targeting-2000-participants/",
+        "summary": "The same-site Pattaya reports exposed Facebook controls but no numeric like, share, view or comment totals. The CPR programme was selected for direct resident and visitor safety value; no citywide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "30.11 · Паттайя",
-      "href": "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571",
-      "publishedAt": "2026-11-30",
-      "ru": "Туристическая полиция сообщила о задержании двух подозреваемых по делу об отвлекающих кражах у туристов в Паттайе. По версии следствия, незнакомцы просили показать иностранные банкноты, брали наличные или кошелёк в руки и незаметно забирали деньги; виновность определит суд.",
-      "en": "Tourist police reported the arrest of two suspects in an investigation into distraction thefts targeting visitors in Pattaya. Investigators allege that strangers asked to see foreign banknotes, handled the cash or wallet and secretly removed money; guilt remains for the court to determine.",
-      "th": "ตำรวจท่องเที่ยวรายงานการจับกุมผู้ต้องสงสัย 2 คนในการสอบสวนคดีลักทรัพย์โดยใช้กลอุบายเบี่ยงเบนความสนใจนักท่องเที่ยวในพัทยา ตามข้อกล่าวหา คนแปลกหน้าขอดูธนบัตรต่างประเทศ รับเงินหรือกระเป๋าสตางค์ไปถือ แล้วแอบหยิบเงินออกไป ทั้งนี้ศาลเป็นผู้วินิจฉัยความผิด",
+      "when": "01.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/01/pattaya-supports-thai-helps-thai-cost-of-living-relief-initiative/",
+      "publishedAt": "2026-12-01",
+      "ru": "Паттайя присоединилась к программе «Thai Helps Thai, Reduce Cost of Living»: через местные ведомства жителям предлагают товары первой необходимости и продукты по сниженным ценам. Инициатива также расширяет каналы продаж для фермеров, общественных предприятий и малого бизнеса.",
+      "en": "Pattaya joined the “Thai Helps Thai, Reduce Cost of Living” programme, offering residents essential goods and food at reduced prices through local agencies. The initiative also expands sales channels for farmers, community enterprises and small businesses.",
+      "th": "เมืองพัทยาเข้าร่วมโครงการ “ไทยช่วยไทย ลดค่าครองชีพ” โดยประสานหน่วยงานท้องถิ่นนำสินค้าอุปโภคบริโภคและอาหารราคาประหยัดมาจำหน่าย พร้อมเพิ่มช่องทางขายให้เกษตรกร วิสาหกิจชุมชน และธุรกิจขนาดเล็ก",
       "sources": [
-        "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571"
+        "https://thepattayanews.com/2026/12/01/pattaya-supports-thai-helps-thai-cost-of-living-relief-initiative/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-01T06:12:24+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571",
-        "summary": "The Pattaya Mail page displayed 1,279 views and 0 comments, compared with 7,841 views and 0 comments for the selected motorway-service report. These same-site counters are locally comparable only and do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-02T06:16:36+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/01/pattaya-supports-thai-helps-thai-cost-of-living-relief-initiative/",
+        "summary": "The page exposed no numeric engagement total comparable with the selected CPR report. It was selected for practical local cost-of-living relevance; no citywide popularity ranking is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "suspected-crypto-processing-network-pattaya-2026-11",
+      "title": {
+        "ru": "Криптообмен для предполагаемых мошеннических переводов",
+        "en": "Crypto exchange suspected of processing scam proceeds",
+        "th": "เครือข่ายแลกคริปโตต้องสงสัยรับโอนเงินจากการหลอกลวง"
+      },
+      "text": {
+        "ru": "1 декабря Thai Examiner со ссылкой на полицию сообщил о расследовании предполагаемого криптообменного центра в Паттайе. Следствие проверяет, использовалась ли инфраструктура для обработки средств от международных онлайн-мошенничеств и нелегальных азартных игр. Задержаны подозреваемые; происхождение переводов и виновность ещё устанавливаются.",
+        "en": "On 1 December, Thai Examiner, citing police, reported an investigation into a suspected cryptocurrency exchange centre in Pattaya. Investigators are examining whether it processed funds from international online scams and illegal gambling. Suspects were detained; the origin of transfers and guilt remain under investigation.",
+        "th": "วันที่ 1 ธันวาคม Thai Examiner รายงานโดยอ้างตำรวจถึงการสอบสวนศูนย์แลกเปลี่ยนคริปโตต้องสงสัยในพัทยา เจ้าหน้าที่กำลังตรวจสอบว่าโครงสร้างดังกล่าวถูกใช้รับและโอนเงินจากการหลอกลวงออนไลน์ระหว่างประเทศและการพนันผิดกฎหมายหรือไม่ มีการควบคุมตัวผู้ต้องสงสัยแล้ว แต่ที่มาของเงินและความผิดยังอยู่ระหว่างการสอบสวน"
+      },
+      "do": {
+        "ru": "Не переводите деньги или криптовалюту на кошелёк, который прислал новый знакомый, «брокер» или неофициальный обменник. Проверяйте лицензию сервиса независимо, сверяйте домен и не передавайте seed-фразу, коды MFA или удалённый доступ к устройству.",
+        "en": "Do not send money or cryptocurrency to a wallet supplied by a new contact, “broker” or unofficial exchange. Verify the service licence independently, check the domain and never share a seed phrase, MFA codes or remote device access.",
+        "th": "อย่าโอนเงินหรือคริปโตไปยังกระเป๋าที่คนรู้จักใหม่ “โบรกเกอร์” หรือจุดแลกเงินที่ไม่เป็นทางการส่งมา ตรวจสอบใบอนุญาตและโดเมนด้วยตนเอง และอย่าให้ Seed Phrase รหัส MFA หรือสิทธิ์ควบคุมอุปกรณ์จากระยะไกล"
+      },
+      "status": "reported-investigation",
+      "sources": [
+        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/01/six-chinese-men-arrested-in-scam-hub-raid-as-concerns-grow-that-pattaya-is-being-targeted-by-racketeers/"
+      ],
+      "verifiedAt": "2026-12-01"
+    },
     {
       "id": "banknote-distraction-theft-pattaya-2026-11",
       "title": {
@@ -157,29 +180,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "fake-tuition-invoice-thailand-2026-10",
-      "title": {
-        "ru": "Поддельные счета за обучение",
-        "en": "Fake tuition invoices",
-        "th": "ใบแจ้งค่าเทอมปลอม"
-      },
-      "text": {
-        "ru": "25 октября официальный центр предупредил: мошенники выдают SMS со ссылкой или QR-кодом за счёт учебного заведения.",
-        "en": "On 25 October, the official centre warned that scammers send SMS links or QR codes posing as school invoices.",
-        "th": "25 ตุลาคม ศูนย์ทางการเตือนว่า SMS แนบลิงก์หรือคิวอาร์โค้ดอาจปลอมเป็นใบแจ้งค่าเทอม"
-      },
-      "do": {
-        "ru": "До оплаты свяжитесь с учебным заведением по известному официальному каналу и проверьте получателя.",
-        "en": "Before paying, contact the school through a known official channel and verify the recipient.",
-        "th": "ก่อนชำระ ให้ติดต่อสถานศึกษาผ่านช่องทางทางการที่รู้จักและตรวจสอบผู้รับเงิน"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/fake-tuition-fee-invoice/"
-      ],
-      "verifiedAt": "2026-10-26"
     },
     {
       "id": "fake-study-material-sales-thailand-2026-10",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-01 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the previous Bangkok calendar date and within the required window. Public same-site counters were compared for the two Pattaya reports; Thailand.go.th exposed a counter while TMD and Reuters did not, so no global, national or citywide popularity ranking is claimed. One new Pattaya distraction-theft warning was added from a clearly attributed Tourist Police investigation, replacing the oldest active card dated 25 October; the other 11 warning dates remain unchanged. No Telegram sending."
+  "selection": "Reviewed 2026-12-02 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories; four sources were published on 1 December and the official TMD forecast on 2 December. Public engagement totals were unavailable on the selected pages, so discussion evidence records relevance and limitations without claiming global, national or citywide popularity rankings. One new Pattaya crypto-processing investigation card was added from clearly attributed police reporting, replacing the oldest active card; the other 11 warning dates remain unchanged. No Telegram sending."
 }
