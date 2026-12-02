@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-12-02",
+  "verifiedAt": "2026-12-03",
   "news": [
     {
       "category": "world",
-      "when": "01.12 · Мир",
-      "href": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
-      "publishedAt": "2026-12-01",
-      "ru": "Американские фондовые индексы завершили 1 декабря ростом: S&P 500 прибавил 0,81%, Nasdaq — 1,31%, Dow — 0,22%. Акции Nvidia выросли на 2,8%, а индекс производителей микросхем — на 4,7% на фоне восстановления интереса к AI-компаниям после ноябрьского снижения.",
-      "en": "US stock indexes ended 1 December higher: the S&P 500 gained 0.81%, the Nasdaq 1.31% and the Dow 0.22%. Nvidia rose 2.8% and the semiconductor index 4.7% as interest in AI-linked companies recovered after November’s decline.",
-      "th": "ดัชนีหุ้นสหรัฐปิดวันที่ 1 ธันวาคมในแดนบวก โดย S&P 500 เพิ่มขึ้น 0.81% Nasdaq เพิ่มขึ้น 1.31% และ Dow เพิ่มขึ้น 0.22% หุ้น Nvidia ขยับขึ้น 2.8% ส่วนดัชนีหุ้นชิปเพิ่มขึ้น 4.7% หลังความสนใจในบริษัทที่เกี่ยวข้องกับ AI ฟื้นตัวจากแรงขายในเดือนพฤศจิกายน",
+      "when": "02.12 · Мир",
+      "href": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+      "publishedAt": "2026-12-02",
+      "ru": "Business Insider объявил о сокращении примерно 25% сотрудников и переходе к модели с авторскими тематическими направлениями. Руководство связывает перестройку со снижением трафика из поиска и соцсетей, поскольку AI-сервисы всё чаще дают ответы без перехода на сайты издателей.",
+      "en": "Business Insider announced plans to cut about 25% of its workforce and shift towards journalist-led specialist franchises. Management linked the restructuring to less reliable search and social traffic as AI services increasingly answer questions without sending readers to publishers.",
+      "th": "Business Insider ประกาศลดพนักงานประมาณ 25% และปรับไปสู่โมเดลเนื้อหาเฉพาะทางที่ขับเคลื่อนโดยนักข่าว ผู้บริหารระบุว่าการปรับโครงสร้างเกิดจากทราฟฟิกจากระบบค้นหาและโซเชียลที่ลดความแน่นอนลง เมื่อบริการ AI ตอบคำถามโดยไม่ส่งผู้อ่านไปยังเว็บไซต์สำนักข่าวมากขึ้น",
       "sources": [
-        "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/"
+        "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-02T06:16:36+07:00",
-        "sourceUrl": "https://www.reuters.com/business/wall-st-futures-gain-ai-stocks-extend-recovery-2026-12-01/",
-        "summary": "Reuters exposed no public view, share or comment totals. The topic led its current market coverage and included broad market, chip and AI-sector moves, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-03T06:51:42+07:00",
+        "sourceUrl": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+        "summary": "Reuters exposed no public view, share or comment totals. The story addresses a widely discussed structural effect of AI on publishers, but the review found no directly comparable cross-outlet engagement metric; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
       "when": "02.12 · Таиланд",
-      "href": "https://tmd.go.th/en/forecast/daily",
+      "href": "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e",
       "publishedAt": "2026-12-02",
-      "ru": "Метеодепартамент Таиланда сообщил о сильных дождях в отдельных районах юга и предупредил о возможных паводках, выходе воды из берегов и оползнях. В Сиамском заливе волны достигают 1–2 метров и могут превышать 2 метра во время гроз; судам рекомендована осторожность.",
-      "en": "Thailand’s Meteorological Department reported isolated heavy rain in the South and warned of possible flash floods, overflows and landslides. Gulf waves may reach 1–2 metres and exceed 2 metres in thunderstorms, with vessels advised to proceed cautiously.",
-      "th": "กรมอุตุนิยมวิทยารายงานว่าภาคใต้มีฝนตกหนักบางแห่ง และเตือนความเสี่ยงน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม คลื่นในอ่าวไทยสูง 1–2 เมตร และอาจสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง ขอให้เรือเดินด้วยความระมัดระวัง",
+      "ru": "UNESCO включила «Chud Thai: знания, мастерство и практики тайского национального костюма» в Репрезентативный список нематериального культурного наследия человечества. Решение принято 2 декабря на заседании межправительственного комитета в Сямэне.",
+      "en": "UNESCO inscribed “Chud Thai: Knowledge, Craftsmanship and Practices of the Thai National Costume” on its Representative List of the Intangible Cultural Heritage of Humanity. The decision was made on 2 December at the intergovernmental committee session in Xiamen.",
+      "th": "ยูเนสโกขึ้นทะเบียน “ชุดไทย: ความรู้ งานช่างฝีมือ และแนวปฏิบัติในการแต่งกายชุดประจำชาติไทย” ในบัญชีมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ โดยมีมติเมื่อวันที่ 2 ธันวาคม ในการประชุมคณะกรรมการระหว่างรัฐบาลที่เมืองเซี่ยเหมิน",
       "sources": [
-        "https://tmd.go.th/en/forecast/daily"
+        "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-02T06:16:36+07:00",
-        "sourceUrl": "https://tmd.go.th/en/forecast/daily",
-        "summary": "The official TMD forecast exposed no public view, share or comment counter. It was selected for immediate nationwide safety relevance; the other Thailand source also exposed no usable engagement total, so no national popularity ranking is claimed."
+        "observedAt": "2026-12-03T06:51:42+07:00",
+        "sourceUrl": "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e",
+        "summary": "The official MFA page displayed 452 views at observation time, compared with 204 views for the selected ASEAN Sustainability Week release. These same-site counters are directly comparable only within MFA coverage and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "01.12 · Таиланд",
-      "href": "https://thepattayanews.com/2026/12/01/thai-immigration-says-viral-story-about-israeli-tourist-denied-entry-to-thailand-was-inaccurate-traveler-could-not-provide-travel-plans/",
-      "publishedAt": "2026-12-01",
-      "ru": "Иммиграционное бюро Таиланда заявило, что туристу отказали во въезде из-за отсутствия ясного маршрута и подтверждения проживания, а не из-за гражданства, как утверждалось в вирусных публикациях. Ведомство сообщило о проверке обстоятельств и напомнило, что решения принимаются по установленным иммиграционным критериям.",
-      "en": "Thailand’s Immigration Bureau said a traveller was refused entry because he could not provide a clear itinerary or accommodation evidence, rather than because of nationality as viral posts claimed. The bureau ordered a review and said entry decisions follow established immigration criteria.",
-      "th": "สำนักงานตรวจคนเข้าเมืองชี้แจงว่านักท่องเที่ยวถูกปฏิเสธเข้าเมืองเพราะไม่สามารถแสดงแผนการเดินทางและหลักฐานที่พักได้ชัดเจน ไม่ใช่เพราะสัญชาติตามที่โพสต์ไวรัลกล่าวอ้าง พร้อมสั่งตรวจสอบข้อเท็จจริงและย้ำว่าการพิจารณาเป็นไปตามหลักเกณฑ์ตรวจคนเข้าเมือง",
+      "when": "02.12 · Таиланд",
+      "href": "https://www.mfa.go.th/en/content/thailand-launches-asean-sustainability-week-en?cate=5d5bcb4e15e39c306000683e",
+      "publishedAt": "2026-12-02",
+      "ru": "Таиланд сообщил о проведении ASEAN Sustainability Week с участием более 120 представителей стран ASEAN, международных организаций, бизнеса, науки, гражданского общества и молодёжи. Инициатива направлена на объединение региональных площадок устойчивого развития и ускорение работы по целям ООН.",
+      "en": "Thailand reported that ASEAN Sustainability Week brought together more than 120 participants from ASEAN states, international organisations, business, academia, civil society and youth. The initiative seeks to align regional sustainability platforms and accelerate progress towards the UN goals.",
+      "th": "ประเทศไทยรายงานว่าการจัด ASEAN Sustainability Week มีผู้เข้าร่วมมากกว่า 120 คนจากประเทศสมาชิกอาเซียน องค์กรระหว่างประเทศ ภาคธุรกิจ สถาบันการศึกษา ภาคประชาสังคม และเยาวชน โดยมุ่งเชื่อมโยงเวทีด้านความยั่งยืนของภูมิภาคและเร่งความคืบหน้าตามเป้าหมายของสหประชาชาติ",
       "sources": [
-        "https://thepattayanews.com/2026/12/01/thai-immigration-says-viral-story-about-israeli-tourist-denied-entry-to-thailand-was-inaccurate-traveler-could-not-provide-travel-plans/"
+        "https://www.mfa.go.th/en/content/thailand-launches-asean-sustainability-week-en?cate=5d5bcb4e15e39c306000683e"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-02T06:16:36+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/01/thai-immigration-says-viral-story-about-israeli-tourist-denied-entry-to-thailand-was-inaccurate-traveler-could-not-provide-travel-plans/",
-        "summary": "The article documented an official Immigration Bureau response to a viral claim, but its displayed Facebook control exposed no numeric engagement total. No directly comparable national metric was available, so selection reflects public-interest relevance rather than a popularity ranking."
+        "observedAt": "2026-12-03T06:51:42+07:00",
+        "sourceUrl": "https://www.mfa.go.th/en/content/thailand-launches-asean-sustainability-week-en?cate=5d5bcb4e15e39c306000683e",
+        "summary": "The official MFA page displayed 204 views at observation time, compared with 452 views for the selected Chud Thai release. These same-site counters are locally comparable within MFA coverage only and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "01.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/01/pattaya-announces-cpr-on-the-beach-training-program-targeting-2000-participants/",
-      "publishedAt": "2026-12-01",
-      "ru": "Власти Паттайи и четыре партнёрские организации объявили бесплатное обучение первой помощи и сердечно-лёгочной реанимации 23 декабря у пирса Бали Хай. Организаторы рассчитывают обучить до 2 000 жителей и гостей города базовым действиям до прибытия медиков.",
-      "en": "Pattaya City and four partner organisations announced free first-aid and CPR training at Bali Hai Pier on 23 December. Organisers aim to teach up to 2,000 residents and visitors how to provide basic help before medical professionals arrive.",
-      "th": "เมืองพัทยาและหน่วยงานพันธมิตร 4 แห่งประกาศจัดอบรมปฐมพยาบาลและ CPR ฟรีในวันที่ 23 ธันวาคม ณ ท่าเทียบเรือแหลมบาลีฮาย โดยตั้งเป้าให้ความรู้ประชาชนและนักท่องเที่ยวมากถึง 2,000 คน เพื่อช่วยเหลือเบื้องต้นก่อนทีมแพทย์มาถึง",
+      "when": "02.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/",
+      "publishedAt": "2026-12-02",
+      "ru": "Власти Бангламунга обсудили подготовку четырёх пунктов помощи на период новогодней дорожной безопасности с 29 декабря по 4 января. На встрече также поручили местным руководителям содействовать проверке компаний с возможными номинальными владельцами и сообщили о публичном обсуждении поправок к оружейному законодательству.",
+      "en": "Banglamung officials reviewed plans for four public service points during the New Year road-safety period from 29 December to 4 January. Local leaders were also asked to assist checks on businesses that may use nominee ownership, while officials publicised consultation on firearms-law amendments.",
+      "th": "เจ้าหน้าที่อำเภอบางละมุงทบทวนแผนจัดตั้งจุดบริการประชาชน 4 แห่งในช่วงรณรงค์ความปลอดภัยปีใหม่ ตั้งแต่ 29 ธันวาคมถึง 4 มกราคม พร้อมขอให้ผู้นำท้องถิ่นช่วยตรวจสอบธุรกิจที่อาจใช้ผู้ถือหุ้นแทน และประชาสัมพันธ์การรับฟังความคิดเห็นเกี่ยวกับการแก้ไขกฎหมายอาวุธปืน",
       "sources": [
-        "https://thepattayanews.com/2026/12/01/pattaya-announces-cpr-on-the-beach-training-program-targeting-2000-participants/"
+        "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-02T06:16:36+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/01/pattaya-announces-cpr-on-the-beach-training-program-targeting-2000-participants/",
-        "summary": "The same-site Pattaya reports exposed Facebook controls but no numeric like, share, view or comment totals. The CPR programme was selected for direct resident and visitor safety value; no citywide popularity ranking is claimed."
+        "observedAt": "2026-12-03T06:51:42+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/",
+        "summary": "The page exposed a Facebook control but no numeric view, share, like or comment total. It was selected for practical local safety and governance relevance; no citywide popularity ranking is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "01.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/01/pattaya-supports-thai-helps-thai-cost-of-living-relief-initiative/",
-      "publishedAt": "2026-12-01",
-      "ru": "Паттайя присоединилась к программе «Thai Helps Thai, Reduce Cost of Living»: через местные ведомства жителям предлагают товары первой необходимости и продукты по сниженным ценам. Инициатива также расширяет каналы продаж для фермеров, общественных предприятий и малого бизнеса.",
-      "en": "Pattaya joined the “Thai Helps Thai, Reduce Cost of Living” programme, offering residents essential goods and food at reduced prices through local agencies. The initiative also expands sales channels for farmers, community enterprises and small businesses.",
-      "th": "เมืองพัทยาเข้าร่วมโครงการ “ไทยช่วยไทย ลดค่าครองชีพ” โดยประสานหน่วยงานท้องถิ่นนำสินค้าอุปโภคบริโภคและอาหารราคาประหยัดมาจำหน่าย พร้อมเพิ่มช่องทางขายให้เกษตรกร วิสาหกิจชุมชน และธุรกิจขนาดเล็ก",
+      "when": "02.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/02/fruit-vendors-honda-wave-stolen-from-front-of-house-near-pattaya-within-10-minutes-of-parking-cctv-shows-thief/",
+      "publishedAt": "2026-12-02",
+      "ru": "Житель района Бангламунг сообщил полиции о краже мотоцикла, оставленного перед домом без блокировки руля и цепи. По его словам, байк исчез менее чем за десять минут, а момент кражи попал на камеру; заявление и запись переданы следователям.",
+      "en": "A Banglamung resident reported that his motorcycle was stolen after being left outside his home without a steering lock or chain. He said it disappeared in under ten minutes and the theft was captured on CCTV; the report and footage were submitted to police.",
+      "th": "ชาวบางละมุงแจ้งตำรวจว่ารถจักรยานยนต์ถูกขโมยหลังจอดไว้หน้าบ้านโดยไม่ได้ล็อกคอรถหรือใช้โซ่ เจ้าของระบุว่ารถหายไปภายในเวลาไม่ถึง 10 นาที และกล้องวงจรปิดบันทึกเหตุการณ์ไว้ โดยได้ส่งหลักฐานให้ตำรวจสอบสวนแล้ว",
       "sources": [
-        "https://thepattayanews.com/2026/12/01/pattaya-supports-thai-helps-thai-cost-of-living-relief-initiative/"
+        "https://thepattayanews.com/2026/12/02/fruit-vendors-honda-wave-stolen-from-front-of-house-near-pattaya-within-10-minutes-of-parking-cctv-shows-thief/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-02T06:16:36+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/01/pattaya-supports-thai-helps-thai-cost-of-living-relief-initiative/",
-        "summary": "The page exposed no numeric engagement total comparable with the selected CPR report. It was selected for practical local cost-of-living relevance; no citywide popularity ranking is claimed."
+        "observedAt": "2026-12-03T06:51:42+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/02/fruit-vendors-honda-wave-stolen-from-front-of-house-near-pattaya-within-10-minutes-of-parking-cctv-shows-thief/",
+        "summary": "The article exposed no numeric engagement total comparable with the other Pattaya report. It was selected for immediate practical value to residents who park motorcycles briefly outside homes or shops; no citywide popularity ranking is claimed."
       }
     }
   ],
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-02 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories; four sources were published on 1 December and the official TMD forecast on 2 December. Public engagement totals were unavailable on the selected pages, so discussion evidence records relevance and limitations without claiming global, national or citywide popularity rankings. One new Pattaya crypto-processing investigation card was added from clearly attributed police reporting, replacing the oldest active card; the other 11 warning dates remain unchanged. No Telegram sending."
+  "selection": "Reviewed 2026-12-03 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the previous Bangkok calendar date. MFA exposed comparable same-site view counters (452 for Chud Thai and 204 for ASEAN Sustainability Week); Reuters and the two Pattaya pages exposed no numeric engagement totals, so no global, national or citywide popularity ranking is claimed. The single anti-scam search batch found no distinct new official warning or sufficiently corroborated investigation dated 2–3 December; all 12 active cards and their original verification dates are preserved. No Telegram sending."
 }
