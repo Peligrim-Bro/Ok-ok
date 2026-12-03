@@ -128,7 +128,7 @@
       "tags": [
         "channel"
       ],
-      "next": "30 Nov: twelve reviewed entries and distinct images add only missing 4–6 Dec slots, restoring seven complete days through 6 Dec. Offline audit is ready:true. Run mandatory project checks, PR CI and exact production deployment verification. Runtime delivery remains unknown.",
+      "next": "3 Dec: twelve reviewed entries and distinct images add only missing 7–9 Dec slots, restoring seven complete days through 9 Dec. Offline audit is ready:true; native build, queue and payment tests passed. Local browser runner unavailable after two attempts because dependencies are absent and the offline npm cache lacks zod; use mandatory PR CI for full browser/Lighthouse before merge, then verify exact production deploy. Runtime delivery remains unknown.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
@@ -143,7 +143,8 @@
         "docs/CHANNEL_BUFFER_20261121.md",
         "docs/CHANNEL_BUFFER_20261124.md",
         "docs/CHANNEL_BUFFER_20261127.md",
-        "docs/CHANNEL_BUFFER_20261130.md"
+        "docs/CHANNEL_BUFFER_20261130.md",
+        "docs/CHANNEL_BUFFER_20261203.md"
       ]
     },
     {
