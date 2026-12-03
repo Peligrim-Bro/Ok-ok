@@ -112,7 +112,7 @@
         "threads",
         "content"
       ],
-      "text": "Owner 3 Dec: NOMADARO priority or at least parity with OK-OK. Correct already queued unsent texts, preserve dates/IDs/media/history. At least half of posts per complete rolling seven-day window explicitly name NOMADARO, explain verified utility and link ThaiWalletBot; generic travel/money themes do not count. Existing refill task updated, no new schedule.",
+      "text": "Owner 3 Dec: NOMADARO priority or at least parity with OK-OK. Correct already queued unsent texts, preserve dates/IDs/media/history. At least half of posts per complete rolling seven-day window explicitly name NOMADARO, explain verified utility and link ThaiWalletBot; generic travel/money themes do not count. Existing refill task updated, no new schedule. Owner explicitly locks this editorial priority indefinitely until his new direct instruction: no automatic switch based on analytics, old tasks, stock, dates or agent initiative. NOMADARO minimum 50% of all posts per complete rolling seven-day window remains; preserve secondary OK-OK, personal posts and already-authorized weekly OFFSCRIPT. Current 11/2/6 counts are a queue example, not a permanent volume quota.",
       "sources": [
         "workers/threads-auth/queue.json",
         "docs/EDITORIAL_VOICE.md"
