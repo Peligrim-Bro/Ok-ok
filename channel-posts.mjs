@@ -1976,6 +1976,129 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #48 · Краб-барабанщик\n\nКокос застучал на пляже, а Оки обнаружил, что у заката уже начался собственный концерт.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_crab_drummer_048"
+},
+{
+  "id": "okok-point-menu-20261207",
+  "approved": true,
+  "publishAt": "2026-12-07T09:00:00+07:00",
+  "expiresAt": "2026-12-07T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-point-menu-20261207.jpg",
+  "topics": ["Фразы", "Английский", "Ресторан"],
+  "brandCTA": "share",
+  "text": "Когда проще показать блюдо\n\nCould you point to it on the menu, please?\nПокажите, пожалуйста, это блюдо в меню.\n\nУточняй по конкретной фотографии или строке, а затем дождись подтверждения. Если важны состав или острота, спроси об этом отдельно: указанный пункт помогает сверить заказ, но не заменяет уточнение деталей.\n\nСюжетная иллюстрация создана с помощью ИИ; кафе вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=point_menu_20261207",
+  "copyButtons": [{"label": "Попросить показать в меню", "text": "Could you point to it on the menu, please?"}]
+},
+{
+  "id": "okok-rental-condition-photo-20261207",
+  "approved": true,
+  "publishAt": "2026-12-07T14:00:00+07:00",
+  "expiresAt": "2026-12-07T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-rental-condition-photo-20261207.jpg",
+  "topics": ["Байки", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Состояние аренды лучше зафиксировать до старта\n\nПеред тем как забрать велосипед или другой инвентарь, спокойно осмотри его вместе с сотрудником. Сними уже заметные царапины и повреждения одним непрерывным обзором, а условия возврата сохрани рядом с записью. Личные данные и чужие лица в кадр не нужны.\n\nСюжетная иллюстрация создана с помощью ИИ; пункт аренды вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=rental_condition_20261207"
+},
+{
+  "id": "okok-fixed-meeting-landmark-20261207",
+  "approved": true,
+  "publishAt": "2026-12-07T19:30:00+07:00",
+  "expiresAt": "2026-12-07T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-fixed-meeting-landmark-20261207.jpg",
+  "topics": ["Маршруты", "Карты", "Советы"],
+  "brandCTA": "share",
+  "text": "Место встречи должно оставаться на месте\n\nВыбирай постоянный ориентир: вход, скульптуру, вывеску здания или заметное дерево. Машина, тележка и пляжный зонт могут уехать, поэтому по ним легко разминуться. Отправь спутнику фото ориентира и метку до того, как разойдётесь.\n\nСюжетная иллюстрация создана с помощью ИИ; место вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=fixed_landmark_20261207"
+},
+{
+  "id": "okok-oki-comic-049-umbrella-sail-20261207",
+  "approved": true,
+  "publishAt": "2026-12-07T20:30:00+07:00",
+  "expiresAt": "2026-12-07T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-049-umbrella-sail-20261207.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #49 · Зонтик-парус\n\nМорской ветер превратил коврик Оки в маленький парусник, а геккон вовремя записался в команду.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_umbrella_sail_049"
+},
+{
+  "id": "okok-repeat-once-20261208",
+  "approved": true,
+  "publishAt": "2026-12-08T09:00:00+07:00",
+  "expiresAt": "2026-12-08T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-repeat-once-20261208.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Если фраза потерялась в шуме\n\nCould you say that one more time, please?\nСкажите, пожалуйста, ещё раз.\n\nПосле повтора сверь главное: направление, название или число. Если всё ещё непонятно, попроси показать на карте или записать — одна короткая просьба лучше догадки.\n\nСюжетная иллюстрация создана с помощью ИИ; терминал вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=repeat_once_20261208",
+  "copyButtons": [{"label": "Попросить повторить", "text": "Could you say that one more time, please?"}]
+},
+{
+  "id": "okok-booking-offline-copy-20261208",
+  "approved": true,
+  "publishAt": "2026-12-08T14:00:00+07:00",
+  "expiresAt": "2026-12-08T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-booking-offline-copy-20261208.jpg",
+  "topics": ["Безопасность", "Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Подтверждение брони пригодится и без сети\n\nДо выезда сохрани подтверждение офлайн: файл или снимок экрана с датой, адресом и контактом. Проверь, что нужные строки читаются без открытия приложения. Платёжные данные и документы в общую галерею добавлять не нужно.\n\nСюжетная иллюстрация создана с помощью ИИ; бронь и отель вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=booking_offline_20261208"
+},
+{
+  "id": "okok-split-daily-cash-20261208",
+  "approved": true,
+  "publishAt": "2026-12-08T19:30:00+07:00",
+  "expiresAt": "2026-12-08T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-split-daily-cash-20261208.jpg",
+  "topics": ["Бюджет", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Дневные наличные не обязаны лежать одной пачкой\n\nОставь небольшую сумму для обычных покупок в доступном кошельке, а запас убери отдельно и не пересчитывай его на виду. Перед выходом реши лимит на день — так проще контролировать расходы и не доставать всё сразу.\n\nСюжетная иллюстрация создана с помощью ИИ; изображённые купюры условны.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=split_cash_20261208"
+},
+{
+  "id": "okok-oki-comic-050-pineapple-call-20261208",
+  "approved": true,
+  "publishAt": "2026-12-08T20:30:00+07:00",
+  "expiresAt": "2026-12-08T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-050-pineapple-call-20261208.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #50 · Ананасовый звонок\n\nТаинственный звон оказался репетицией древесной лягушки, и Оки сразу подхватил ананасовую мелодию.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_pineapple_call_050"
+},
+{
+  "id": "okok-right-platform-20261209",
+  "approved": true,
+  "publishAt": "2026-12-09T09:00:00+07:00",
+  "expiresAt": "2026-12-09T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-right-platform-20261209.jpg",
+  "topics": ["Фразы", "Английский", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Перед посадкой лучше сверить платформу\n\nIs this the right platform?\nЭто нужная платформа?\n\nПокажи билет или название пункта назначения сотруднику и уточни направление до посадки. Табло и путь могут меняться, поэтому опирайся на актуальные указатели на месте, а не на старый снимок.\n\nСюжетная иллюстрация создана с помощью ИИ; станция и билет вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=right_platform_20261209",
+  "copyButtons": [{"label": "Уточнить платформу", "text": "Is this the right platform?"}]
+},
+{
+  "id": "okok-three-route-points-20261209",
+  "approved": true,
+  "publishAt": "2026-12-09T14:00:00+07:00",
+  "expiresAt": "2026-12-09T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-three-route-points-20261209.jpg",
+  "topics": ["Карты", "Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Три точки делают свободную прогулку понятнее\n\nПеред выходом отметь старт, запасное место встречи и точку возвращения. Между ними можно менять маршрут по настроению, но эти три ориентира помогут собраться снова и объяснить дорогу. Сохрани карту офлайн, если связь может понадобиться позже.\n\nСюжетная иллюстрация создана с помощью ИИ; карта вымышленная.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=three_route_points_20261209"
+},
+{
+  "id": "okok-zip-bag-before-crowd-20261209",
+  "approved": true,
+  "publishAt": "2026-12-09T19:30:00+07:00",
+  "expiresAt": "2026-12-09T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-zip-bag-before-crowd-20261209.jpg",
+  "topics": ["Безопасность", "Прогулки", "Советы"],
+  "brandCTA": "share",
+  "text": "Проверь сумку до входа в толпу\n\nОстановись в спокойном освещённом месте, закрой молнию и поверни небольшую сумку вперёд. Телефон и кошелёк лучше убрать до того, как внимание займут витрины и движение людей. Эта короткая пауза удобнее проверки вещей на ходу.\n\nСюжетная иллюстрация создана с помощью ИИ; рынок вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=zip_bag_20261209"
+},
+{
+  "id": "okok-oki-comic-051-pawprints-20261209",
+  "approved": true,
+  "publishAt": "2026-12-09T20:30:00+07:00",
+  "expiresAt": "2026-12-09T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-051-pawprints-20261209.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #51 · Следы от лап\n\nЦепочка следов обогнула песочный замок и привела Оки к щенку с цветочной находкой.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_pawprints_051"
 }
 ];
 

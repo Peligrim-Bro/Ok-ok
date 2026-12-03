@@ -278,3 +278,15 @@ source/final SHA-256 and visual review are in
 no missing slot/image, collision or exact duplicate through 6 December. This
 checkpoint does not prove deployment, runtime enablement or Telegram delivery.
 No automation, website layout, advertising state or schedule is changed.
+
+## Buffer checkpoint — 3 December 2026
+
+The lightweight joint check found only four complete future days, 3–6 December.
+Twelve reviewed entries fill only the missing 7–9 December slots: nine ordinary
+posts at 09:00, 14:00 and 19:30 plus three distinct Oki pages #49–51 at 20:30.
+Existing entries and media remain unchanged. Provenance, source/final SHA-256
+and visual review are in `docs/CHANNEL_BUFFER_20261203.md`. The offline audit
+reports `ready:true` with no missing slot/image, collision or exact duplicate
+through 9 December. This checkpoint does not prove deployment, runtime enablement or
+Telegram delivery. No automation, website layout, advertising state or schedule
+is changed.
