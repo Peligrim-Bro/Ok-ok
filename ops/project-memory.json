@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-03",
   "decisions": [
     {
       "id": "hosting",
@@ -103,6 +103,19 @@
         "AGENTS.md",
         "scripts/apply-single-ad-invitation.mjs",
         "scripts/verify-project.mjs"
+      ]
+    },
+    {
+      "id": "threads-nomadaro-priority",
+      "status": "active",
+      "tags": [
+        "threads",
+        "content"
+      ],
+      "text": "Owner 3 Dec: NOMADARO priority or at least parity with OK-OK. Correct already queued unsent texts, preserve dates/IDs/media/history. At least half of posts per complete rolling seven-day window explicitly name NOMADARO, explain verified utility and link ThaiWalletBot; generic travel/money themes do not count. Existing refill task updated, no new schedule.",
+      "sources": [
+        "workers/threads-auth/queue.json",
+        "docs/EDITORIAL_VOICE.md"
       ]
     }
   ],
@@ -269,7 +282,7 @@
         "content",
         "threads"
       ],
-      "next": "NOMADARO question cards use the existing Threads image queue. Three slots on 30 Nov, 2 Dec and 4 Dec at 16:00 Bangkok; fourth on 8 Dec at 16:00. Check exact deployment and publication receipts when due. Earlier checks are documented in THREADS_BUFFER_20261113.md.",
+      "next": "3 Dec: corrected 10 future text fields at source 201c9865f4e512a19df242c6bcdadf8b26a6b6d6 on isolated live branch feature/threads-auto-replies. 19 future slots through 11 Dec: 11 explicit NOMADARO, 2 OK-OK, 6 neutral. All historical objects/IDs/dates/media unchanged; every complete rolling seven-day window >=50% NOMADARO; 23 worker tests pass. Isolated deployment run 47057669913 pending. First corrected slot 3 Dec 19:00 Bangkok; actual delivery not yet due. Existing automation 6aeae6bb41f88191a8be3c21a037acc6 updated; preserve weekly OFFSCRIPT exception and Poputchik pause.",
       "sources": [
         "docs/THREADS_BUFFER_20261106.md",
         "workers/threads-auth/queue.json",
