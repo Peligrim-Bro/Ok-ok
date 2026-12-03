@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-04",
   "news": [
     {
       "category": "world",
-      "when": "02.12 · Мир",
-      "href": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
-      "publishedAt": "2026-12-02",
-      "ru": "Business Insider объявил о сокращении примерно 25% сотрудников и переходе к модели с авторскими тематическими направлениями. Руководство связывает перестройку со снижением трафика из поиска и соцсетей, поскольку AI-сервисы всё чаще дают ответы без перехода на сайты издателей.",
-      "en": "Business Insider announced plans to cut about 25% of its workforce and shift towards journalist-led specialist franchises. Management linked the restructuring to less reliable search and social traffic as AI services increasingly answer questions without sending readers to publishers.",
-      "th": "Business Insider ประกาศลดพนักงานประมาณ 25% และปรับไปสู่โมเดลเนื้อหาเฉพาะทางที่ขับเคลื่อนโดยนักข่าว ผู้บริหารระบุว่าการปรับโครงสร้างเกิดจากทราฟฟิกจากระบบค้นหาและโซเชียลที่ลดความแน่นอนลง เมื่อบริการ AI ตอบคำถามโดยไม่ส่งผู้อ่านไปยังเว็บไซต์สำนักข่าวมากขึ้น",
+      "when": "03.12 · Мир",
+      "href": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+      "publishedAt": "2026-12-03",
+      "ru": "Meta начала продажи карманного устройства Muse Charm для своего AI-агента за 299 долларов. Первая партия ограничена; устройство получило небольшой экран, камеры, связь 5G и позволяет голосом поручать агенту задачи без открытия приложений на телефоне.",
+      "en": "Meta began selling its $299 Muse Charm pocket device for the company’s AI agent. The first run is limited; the device has a small screen, cameras and 5G connectivity, and lets users assign tasks to the agent by voice without opening phone apps.",
+      "th": "Meta เริ่มจำหน่าย Muse Charm อุปกรณ์พกพาสำหรับ AI Agent ในราคา 299 ดอลลาร์ โดยล็อตแรกมีจำนวนจำกัด ตัวเครื่องมีหน้าจอขนาดเล็ก กล้อง และการเชื่อมต่อ 5G ผู้ใช้สั่งงานด้วยเสียงได้โดยไม่ต้องเปิดแอปบนโทรศัพท์",
       "sources": [
-        "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/"
+        "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-03T06:51:42+07:00",
-        "sourceUrl": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
-        "summary": "Reuters exposed no public view, share or comment totals. The story addresses a widely discussed structural effect of AI on publishers, but the review found no directly comparable cross-outlet engagement metric; no global popularity ranking is claimed."
+        "observedAt": "2026-12-04T06:09:38+07:00",
+        "sourceUrl": "https://www.reuters.com/technology/meta-starts-selling-299-muse-charm-ai-device-2026-12-03/",
+        "summary": "Reuters exposed no public view, share or comment totals. The story appeared in Reuters’ current Technology feed, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "02.12 · Таиланд",
-      "href": "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e",
-      "publishedAt": "2026-12-02",
-      "ru": "UNESCO включила «Chud Thai: знания, мастерство и практики тайского национального костюма» в Репрезентативный список нематериального культурного наследия человечества. Решение принято 2 декабря на заседании межправительственного комитета в Сямэне.",
-      "en": "UNESCO inscribed “Chud Thai: Knowledge, Craftsmanship and Practices of the Thai National Costume” on its Representative List of the Intangible Cultural Heritage of Humanity. The decision was made on 2 December at the intergovernmental committee session in Xiamen.",
-      "th": "ยูเนสโกขึ้นทะเบียน “ชุดไทย: ความรู้ งานช่างฝีมือ และแนวปฏิบัติในการแต่งกายชุดประจำชาติไทย” ในบัญชีมรดกวัฒนธรรมที่จับต้องไม่ได้ของมนุษยชาติ โดยมีมติเมื่อวันที่ 2 ธันวาคม ในการประชุมคณะกรรมการระหว่างรัฐบาลที่เมืองเซี่ยเหมิน",
+      "when": "04.12 · Таиланд",
+      "href": "https://www.tmd.go.th/en/forecast/daily",
+      "publishedAt": "2026-12-04",
+      "ru": "Метеорологический департамент Таиланда предупредил об отдельных сильных дождях на юге страны. В нижней части Сиамского залива волны ожидаются высотой 1–2 метра и выше двух метров во время гроз; судам рекомендована осторожность.",
+      "en": "Thailand’s Meteorological Department warned of isolated heavy rain in the South. Waves in the lower Gulf are expected at 1–2 metres and above two metres in thundershowers, with vessels advised to proceed cautiously.",
+      "th": "กรมอุตุนิยมวิทยาเตือนว่าภาคใต้บางแห่งอาจมีฝนตกหนัก ส่วนอ่าวไทยตอนล่างมีคลื่นสูง 1–2 เมตร และมากกว่า 2 เมตรในบริเวณที่มีฝนฟ้าคะนอง โดยขอให้เรือเดินด้วยความระมัดระวัง",
       "sources": [
-        "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e"
+        "https://www.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-03T06:51:42+07:00",
-        "sourceUrl": "https://www.mfa.go.th/en/content/unescochudthai-eng?cate=5d5bcb4e15e39c306000683e",
-        "summary": "The official MFA page displayed 452 views at observation time, compared with 204 views for the selected ASEAN Sustainability Week release. These same-site counters are directly comparable only within MFA coverage and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-04T06:09:38+07:00",
+        "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
+        "summary": "The official TMD forecast exposed no public engagement totals. It was selected for immediate nationwide safety relevance and current-date official status; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "02.12 · Таиланд",
-      "href": "https://www.mfa.go.th/en/content/thailand-launches-asean-sustainability-week-en?cate=5d5bcb4e15e39c306000683e",
-      "publishedAt": "2026-12-02",
-      "ru": "Таиланд сообщил о проведении ASEAN Sustainability Week с участием более 120 представителей стран ASEAN, международных организаций, бизнеса, науки, гражданского общества и молодёжи. Инициатива направлена на объединение региональных площадок устойчивого развития и ускорение работы по целям ООН.",
-      "en": "Thailand reported that ASEAN Sustainability Week brought together more than 120 participants from ASEAN states, international organisations, business, academia, civil society and youth. The initiative seeks to align regional sustainability platforms and accelerate progress towards the UN goals.",
-      "th": "ประเทศไทยรายงานว่าการจัด ASEAN Sustainability Week มีผู้เข้าร่วมมากกว่า 120 คนจากประเทศสมาชิกอาเซียน องค์กรระหว่างประเทศ ภาคธุรกิจ สถาบันการศึกษา ภาคประชาสังคม และเยาวชน โดยมุ่งเชื่อมโยงเวทีด้านความยั่งยืนของภูมิภาคและเร่งความคืบหน้าตามเป้าหมายของสหประชาชาติ",
+      "when": "03.12 · Таиланд",
+      "href": "https://www.mfa.go.th/en/content/thailand-bbnj-agreement-en?cate=5d5bcb4e15e39c306000683e",
+      "publishedAt": "2026-12-03",
+      "ru": "Таиланд передал ООН документ о ратификации соглашения о сохранении и устойчивом использовании морского биоразнообразия за пределами национальной юрисдикции. Соглашение вступит в силу для страны 25 декабря; Таиланд станет его 110-й стороной.",
+      "en": "Thailand deposited its instrument of ratification for the agreement on conserving and sustainably using marine biodiversity beyond national jurisdiction. The agreement will enter into force for Thailand on 25 December, making it the 110th party.",
+      "th": "ประเทศไทยได้มอบสัตยาบันสารของความตกลงว่าด้วยการอนุรักษ์และใช้ประโยชน์ความหลากหลายทางชีวภาพทางทะเลนอกเขตอำนาจรัฐอย่างยั่งยืนต่อสหประชาชาติ ความตกลงจะมีผลต่อไทยในวันที่ 25 ธันวาคม ทำให้ไทยเป็นภาคีลำดับที่ 110",
       "sources": [
-        "https://www.mfa.go.th/en/content/thailand-launches-asean-sustainability-week-en?cate=5d5bcb4e15e39c306000683e"
+        "https://www.mfa.go.th/en/content/thailand-bbnj-agreement-en?cate=5d5bcb4e15e39c306000683e"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-03T06:51:42+07:00",
-        "sourceUrl": "https://www.mfa.go.th/en/content/thailand-launches-asean-sustainability-week-en?cate=5d5bcb4e15e39c306000683e",
-        "summary": "The official MFA page displayed 204 views at observation time, compared with 452 views for the selected Chud Thai release. These same-site counters are locally comparable within MFA coverage only and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-04T06:09:38+07:00",
+        "sourceUrl": "https://www.mfa.go.th/en/content/thailand-bbnj-agreement-en?cate=5d5bcb4e15e39c306000683e",
+        "summary": "The official MFA page displayed 164 views at observation time. The counter is comparable only with pages on the same ministry site and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "02.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/",
-      "publishedAt": "2026-12-02",
-      "ru": "Власти Бангламунга обсудили подготовку четырёх пунктов помощи на период новогодней дорожной безопасности с 29 декабря по 4 января. На встрече также поручили местным руководителям содействовать проверке компаний с возможными номинальными владельцами и сообщили о публичном обсуждении поправок к оружейному законодательству.",
-      "en": "Banglamung officials reviewed plans for four public service points during the New Year road-safety period from 29 December to 4 January. Local leaders were also asked to assist checks on businesses that may use nominee ownership, while officials publicised consultation on firearms-law amendments.",
-      "th": "เจ้าหน้าที่อำเภอบางละมุงทบทวนแผนจัดตั้งจุดบริการประชาชน 4 แห่งในช่วงรณรงค์ความปลอดภัยปีใหม่ ตั้งแต่ 29 ธันวาคมถึง 4 มกราคม พร้อมขอให้ผู้นำท้องถิ่นช่วยตรวจสอบธุรกิจที่อาจใช้ผู้ถือหุ้นแทน และประชาสัมพันธ์การรับฟังความคิดเห็นเกี่ยวกับการแก้ไขกฎหมายอาวุธปืน",
+      "when": "03.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-tests-soi-6s-readiness-for-a-major-fire-emergency-573791",
+      "publishedAt": "2026-12-03",
+      "ru": "В районе Soi 6 городские службы Паттайи, полиция, медики, волонтёры и местные заведения провели учения по тушению пожара и эвакуации. Власти планируют распространить подобную подготовку на другие оживлённые туристические районы.",
+      "en": "Pattaya city services, police, medical teams, volunteers and local venues held a fire-response and evacuation exercise in Soi 6. Officials plan to extend similar preparedness training to other busy tourist areas.",
+      "th": "หน่วยงานเมืองพัทยา ตำรวจ ทีมแพทย์ อาสาสมัคร และสถานประกอบการในซอย 6 ร่วมฝึกซ้อมดับเพลิงและอพยพผู้คน โดยเมืองมีแผนขยายการฝึกในลักษณะเดียวกันไปยังพื้นที่ท่องเที่ยวสำคัญแห่งอื่น",
       "sources": [
-        "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/"
+        "https://www.pattayamail.com/news/pattaya-tests-soi-6s-readiness-for-a-major-fire-emergency-573791"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-03T06:51:42+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/02/banglamung-village-headmen-wear-thai-dress-at-monthly-meeting-to-support-unesco-bid-review-new-year-checkpoints-and-nominee-businesses/",
-        "summary": "The page exposed a Facebook control but no numeric view, share, like or comment total. It was selected for practical local safety and governance relevance; no citywide popularity ranking is claimed."
+        "observedAt": "2026-12-04T06:09:38+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-tests-soi-6s-readiness-for-a-major-fire-emergency-573791",
+        "summary": "Pattaya Mail displayed 2,826 views and 0 comments at observation time, compared with 1,097 views and 0 comments for the selected street-vendor report. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "02.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/02/fruit-vendors-honda-wave-stolen-from-front-of-house-near-pattaya-within-10-minutes-of-parking-cctv-shows-thief/",
-      "publishedAt": "2026-12-02",
-      "ru": "Житель района Бангламунг сообщил полиции о краже мотоцикла, оставленного перед домом без блокировки руля и цепи. По его словам, байк исчез менее чем за десять минут, а момент кражи попал на камеру; заявление и запись переданы следователям.",
-      "en": "A Banglamung resident reported that his motorcycle was stolen after being left outside his home without a steering lock or chain. He said it disappeared in under ten minutes and the theft was captured on CCTV; the report and footage were submitted to police.",
-      "th": "ชาวบางละมุงแจ้งตำรวจว่ารถจักรยานยนต์ถูกขโมยหลังจอดไว้หน้าบ้านโดยไม่ได้ล็อกคอรถหรือใช้โซ่ เจ้าของระบุว่ารถหายไปภายในเวลาไม่ถึง 10 นาที และกล้องวงจรปิดบันทึกเหตุการณ์ไว้ โดยได้ส่งหลักฐานให้ตำรวจสอบสวนแล้ว",
+      "when": "03.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/pattaya-plans-new-designated-trading-zones-and-stricter-rules-for-street-vendors-573770",
+      "publishedAt": "2026-12-03",
+      "ru": "В Паттайе готовят новые правила торговли в общественных местах и предлагают добавить три разрешённые зоны для уличных продавцов. Проект предусматривает отбор и лицензирование участников, уборку после мероприятий и возможное исключение нарушителей; окончательного утверждения пока нет.",
+      "en": "Pattaya is preparing revised rules for trading in public spaces and has proposed three additional authorised street-vending zones. The draft covers vendor selection and licensing, post-event clean-ups and possible exclusion of violators; it has not yet received final approval.",
+      "th": "เมืองพัทยากำลังปรับกฎการค้าขายในที่สาธารณะและเสนอเพิ่มพื้นที่ผ่อนผันสำหรับผู้ค้าอีก 3 จุด ร่างมาตรการครอบคลุมการคัดเลือกและอนุญาตผู้ค้า การทำความสะอาดหลังจัดกิจกรรม และการตัดสิทธิ์ผู้ฝ่าฝืน โดยยังไม่ได้รับอนุมัติขั้นสุดท้าย",
       "sources": [
-        "https://thepattayanews.com/2026/12/02/fruit-vendors-honda-wave-stolen-from-front-of-house-near-pattaya-within-10-minutes-of-parking-cctv-shows-thief/"
+        "https://www.pattayamail.com/latestnews/news/pattaya-plans-new-designated-trading-zones-and-stricter-rules-for-street-vendors-573770"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-03T06:51:42+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/02/fruit-vendors-honda-wave-stolen-from-front-of-house-near-pattaya-within-10-minutes-of-parking-cctv-shows-thief/",
-        "summary": "The article exposed no numeric engagement total comparable with the other Pattaya report. It was selected for immediate practical value to residents who park motorcycles briefly outside homes or shops; no citywide popularity ranking is claimed."
+        "observedAt": "2026-12-04T06:09:38+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-plans-new-designated-trading-zones-and-stricter-rules-for-street-vendors-573770",
+        "summary": "Pattaya Mail displayed 1,097 views and 0 comments at observation time, compared with 2,826 views and 0 comments for the selected Soi 6 fire-drill report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-03 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the previous Bangkok calendar date. MFA exposed comparable same-site view counters (452 for Chud Thai and 204 for ASEAN Sustainability Week); Reuters and the two Pattaya pages exposed no numeric engagement totals, so no global, national or citywide popularity ranking is claimed. The single anti-scam search batch found no distinct new official warning or sufficiently corroborated investigation dated 2–3 December; all 12 active cards and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-04 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 2,826 views and 0 comments for the Soi 6 fire drill, and 1,097 views and 0 comments for the street-vendor report. The MFA page displayed 164 views; Reuters and TMD exposed no comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The single anti-scam review found no distinct new official consumer-scam warning or sufficiently corroborated Pattaya investigation dated 3–4 December. ThaiCERT updates dated 3 December concerned software vulnerabilities rather than a new consumer scam scheme, so all 12 active cards and their original verification dates are preserved. No Telegram sending."
 }
