@@ -3,6 +3,8 @@ import { ThreadsReplies } from "./replies.mjs";
 export { ThreadsReplies };
 
 const API = "https://graph.threads.net/v1.0";
+// Owner 5 Dec: old post queue paused; keep comment handling active.
+const POST_QUEUE_PAUSED = true;
 
 async function threads(env, path, method = "GET") {
   const response = await fetch(API + path, {
@@ -117,7 +119,7 @@ export default {
   async scheduled(controller, env, ctx) {
     // Independent failure domain: reply processing cannot stop the post queue.
     // Owner21Nov: comments only at09:00,15:00,21:00 Asia/Bangkok.
-    // Retain the quarter-hour cron for the independent publication queue.
+    // Keep the existing cron for comment checks while the old post queue is paused.
     const time = new Date(controller.scheduledTime);
     if ([2, 8, 14].includes(time.getUTCHours()) && time.getUTCMinutes() === 0) {
       ctx.waitUntil((async () => {
@@ -125,6 +127,7 @@ export default {
         if (!result.ok) console.warn("Threads reply tick failed", result.status);
       })());
     }
+    if (POST_QUEUE_PAUSED) return;
     const due = queue.filter((post) => {
       const age = controller.scheduledTime - Date.parse(post.publishAt);
       return age >= 0 && age < 8 * 60 * 60 * 1000;
@@ -146,7 +149,7 @@ export default {
     const headers = { "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" };
 
     if (request.method === "GET" && url.pathname === "/media-status") {
-      return Response.json({ visualRequired: true, upcoming: queue.filter(p => Date.parse(p.publishAt) > Date.now()).map(p => ({
+      return Response.json({ visualRequired: true, queuePaused: POST_QUEUE_PAUSED, upcoming: (POST_QUEUE_PAUSED ? [] : queue).filter(p => Date.parse(p.publishAt) > Date.now()).map(p => ({
         id: p.id, publishAt: p.publishAt, attachment: p.imageUrl ? "IMAGE" : p.gifAttachment ? "GIF" : "TEXT",
       })) }, { headers });
     }

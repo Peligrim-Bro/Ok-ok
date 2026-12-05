@@ -96,3 +96,15 @@ test('all queued posts after visual cutover have reviewed media; historical slot
   assert.ok(p.imageUrl&&p.imageReviewed&&p.altText || p.gifAttachment&&p.gifReviewed&&p.altText,p.id);
  }
 });
+
+test('paused queue skips due posts while preserving three daily reply checks',async()=>{
+ const due={id:'paused-due',text:'Do not publish',publishAt:'2026-12-05T12:30:00+07:00'};
+ const withDue=source.replace('const queue=[];', 'const queue='+JSON.stringify([due])+';');
+ const {default:paused}=await import('data:text/javascript;base64,'+Buffer.from(withDue).toString('base64'));
+ let ticks=0;const pending=[];
+ const env={THREADS_QUEUE:{getByName:()=>{throw Error('paused queue touched');}},THREADS_REPLIES:{getByName:()=>({fetch:async()=>{ticks++;return Response.json({ok:true});}})}};
+ for(let quarter=0;quarter<96;quarter++) await paused.scheduled({scheduledTime:Date.UTC(2026,11,5,0,quarter*15)},env,{waitUntil:p=>pending.push(p)});
+ await Promise.all(pending);assert.equal(ticks,3);
+ const status=await (await paused.fetch(new Request('https://worker/media-status'),env)).json();
+ assert.equal(status.queuePaused,true);assert.deepEqual(status.upcoming,[]);
+});
