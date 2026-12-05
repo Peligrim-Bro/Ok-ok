@@ -3,7 +3,7 @@ on:
   pull_request:
     paths: ['workers/threads-auth/**', '.github/workflows/threads-worker-deploy.yml']
   push:
-    branches: [main]
+    branches: [main, feature/threads-auto-replies]
     paths:
       - '.github/workflows/threads-worker-deploy.yml'
       - 'workers/threads-auth/**'
@@ -27,7 +27,7 @@ jobs:
   deploy:
     # Release this isolated Worker from the reviewed owner branch while leaving
     # main and the website unchanged. All ordinary main deployments still work.
-    if: github.ref == 'refs/heads/main' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/threads-auto-replies')
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feature/threads-auto-replies' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/threads-auto-replies')
     needs: test
     runs-on: ubuntu-latest
     timeout-minutes: 10
