@@ -15,3 +15,10 @@ Validation:25 Worker tests passed, including due-slot delivery, pause behavior, 
 The existing quarter-hour cron is temporarily set to every minute for the explicit immediate test. After a confirmed mediaVerified GIF receipt, restore*/15 without re-sending the test. The queue ledger prevents repeat publication; ambiguous attempts must reconcile and never reset blindly. Existing5Dec12:30 pending receipt predates this change and remains intact.
 
 Existing refill task6aeae6bb41f88191a8be3c21a037acc6 is to be renamed/reconfigured for this personal blog and enabled after deployment. Same daily run, delivery checks and available performance review; no duplicate task or separate assignment to Шкипер.
+
+
+## Verification — 5 December 2026, 23:30 Bangkok
+
+Isolated deployment47534272454 of bd746724 succeeded; Cloudflare version22158cde-667b-4925-b438-b35b8aecf5b0. One successful delivery-status read confirms launch Threads ID18118005136845313, permalink https://www.threads.com/@cheerfultima/post/Dgkk3rKk0Rw, attachment GIF, mediaVerified:true, pending:false. The older2026-12-05-1230 remains pending and is untouched. Native curl succeeded after a different HTTP client returned403; this was not evidence of a Worker outage.
+
+Live media-status matches42 future reviewed-media slots across6–19December at12:30/16:00/19:00 Bangkok; no refill or rewrite needed. Fresh primary-source search found no sufficiently verified strong24-hour hook; evergreen remains. No publication/reconciliation endpoint called, no claim reset, no queue objects edited. Restore the existing cron to*/15 now that the authorized test is confirmed. Daily monitoring remains active; no new tasks. Future extra posts require a direct owner instruction or separately approved situational material; three/day is the authorized cadence.

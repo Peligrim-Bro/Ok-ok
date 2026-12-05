@@ -107,12 +107,12 @@
     },
     {
       "id": "threads-nomadaro-priority",
-      "status": "active",
+      "status": "superseded",
       "tags": [
         "threads",
         "content"
       ],
-      "text": "Owner 3 Dec: NOMADARO priority or at least parity with OK-OK. Correct already queued unsent texts, preserve dates/IDs/media/history. At least half of posts per complete rolling seven-day window explicitly name NOMADARO, explain verified utility and link ThaiWalletBot; generic travel/money themes do not count. Existing refill task updated, no new schedule. Owner explicitly locks this editorial priority indefinitely until his new direct instruction: no automatic switch based on analytics, old tasks, stock, dates or agent initiative. NOMADARO minimum 50% of all posts per complete rolling seven-day window remains; preserve secondary OK-OK, personal posts and already-authorized weekly OFFSCRIPT. Current 11/2/6 counts are a queue example, not a permanent volume quota.",
+      "text": "Superseded by the owner personal-blog decision of5Dec2026; no product quota remains. Preserve historical deliveries.",
       "sources": [
         "workers/threads-auth/queue.json",
         "docs/EDITORIAL_VOICE.md"
@@ -289,12 +289,12 @@
     },
     {
       "id": "threads-buffer",
-      "status": "needs_verification",
+      "status": "in_progress",
       "tags": [
         "content",
         "threads"
       ],
-      "next": "5Dec owner approved personal blog and minimum3/day;29 future texts rewritten,13 slots added at16:00 (12:30/16:00/19:00 Bangkok),one authorized immediate GIF test. Preserve all historical/uncertain records.25 local tests/cadence/history checks pass. Confirm isolated deployment,test receipt;restore15min cron after test;repurpose existing task. See docs/THREADS_BLOG_20261205.md.",
+      "next": "5Dec live42-slot reviewed-media stock confirmed for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Old5Dec12:30 pending untouched. Restore*/15 cron and verify isolated deployment; no queue rewrite/refill. See docs/THREADS_BLOG_20261205.md.",
       "sources": [
         "docs/THREADS_BLOG_20261205.md",
         "workers/threads-auth/queue.json"
@@ -346,11 +346,11 @@
     },
     {
       "id": "threads-media-repair",
-      "status": "needs_verification",
+      "status": "in_progress",
       "tags": [
         "threads"
       ],
-      "next": "5Dec: six full future days triggered refill.16 new reviewed IMAGE slots12–19Dec;78 prior objects preserved.23/23 worker tests,14-full-day stock,unique IDs/media and all rolling NOMADARO quotas pass. Merge into feature/threads-auto-replies, confirm isolated deployment and live stock. OFFSCRIPT specific new image remains unavailable; no replacement. See docs/THREADS_MEDIA_TASK.md.",
+      "next": "5Dec live42-slot reviewed-media stock confirmed for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Old5Dec12:30 pending untouched. Restore*/15 cron and verify isolated deployment; no queue rewrite/refill. See docs/THREADS_BLOG_20261205.md.",
       "sources": [
         "docs/THREADS_MEDIA_TASK.md"
       ]
