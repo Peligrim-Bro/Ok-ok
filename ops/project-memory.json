@@ -289,12 +289,12 @@
     },
     {
       "id": "threads-buffer",
-      "status": "in_progress",
+      "status": "done",
       "tags": [
         "content",
         "threads"
       ],
-      "next": "5Dec live42-slot reviewed-media stock confirmed for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Old5Dec12:30 pending untouched. Restore*/15 cron and verify isolated deployment; no queue rewrite/refill. See docs/THREADS_BLOG_20261205.md.",
+      "next": "5Dec verified42 future reviewed-media slots for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Quarter-hour cron restored by42e379ea, isolated deploy47542060682/version5f11b015 succeeded; live stock unchanged. Old5Dec12:30 pending preserved. Continue existing daily monitor; no refill needed. See docs/THREADS_BLOG_20261205.md.",
       "sources": [
         "docs/THREADS_BLOG_20261205.md",
         "workers/threads-auth/queue.json"
@@ -346,11 +346,11 @@
     },
     {
       "id": "threads-media-repair",
-      "status": "in_progress",
+      "status": "done",
       "tags": [
         "threads"
       ],
-      "next": "5Dec live42-slot reviewed-media stock confirmed for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Old5Dec12:30 pending untouched. Restore*/15 cron and verify isolated deployment; no queue rewrite/refill. See docs/THREADS_BLOG_20261205.md.",
+      "next": "5Dec verified42 future reviewed-media slots for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Quarter-hour cron restored by42e379ea, isolated deploy47542060682/version5f11b015 succeeded; live stock unchanged. Old5Dec12:30 pending preserved. Continue existing daily monitor; no refill needed. See docs/THREADS_BLOG_20261205.md.",
       "sources": [
         "docs/THREADS_MEDIA_TASK.md"
       ]
