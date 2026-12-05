@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-05",
   "decisions": [
     {
       "id": "hosting",
@@ -341,7 +341,7 @@
       "tags": [
         "threads"
       ],
-      "next": "27Nov: first live check found six full future days.16 reviewed IMAGE posts extend4–11Dec;58 existing objects unchanged.23 worker tests pass. Confirm isolated feature-branch deployment and live28Nov–11Dec14-full-day stock.26Nov IMAGE and GIF actual mediaVerified receipts confirmed. See dated checkpoint in media task.",
+      "next": "5Dec: six full future days triggered refill.16 new reviewed IMAGE slots12–19Dec;78 prior objects preserved.23/23 worker tests,14-full-day stock,unique IDs/media and all rolling NOMADARO quotas pass. Merge into feature/threads-auto-replies, confirm isolated deployment and live stock. OFFSCRIPT specific new image remains unavailable; no replacement. See docs/THREADS_MEDIA_TASK.md.",
       "sources": [
         "docs/THREADS_MEDIA_TASK.md"
       ]
