@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-05",
   "decisions": [
     {
       "id": "hosting",
@@ -103,6 +103,18 @@
         "AGENTS.md",
         "scripts/apply-single-ad-invitation.mjs",
         "scripts/verify-project.mjs"
+      ]
+    },
+    {
+      "id": "threads-personal-blog-2026-12-05",
+      "status": "active",
+      "tags": [
+        "content",
+        "threads"
+      ],
+      "text": "Owner pauses old Threads queue and replenishment. New direction: personal blog, strong/sometimes dark humor, topical reactions, GIFs and real photos; gradually integrate projects in relevant posts. Increased frequency remains an option, no new schedule agreed.",
+      "sources": [
+        "docs/EDITORIAL_VOICE.md"
       ]
     }
   ],
@@ -266,12 +278,12 @@
     },
     {
       "id": "threads-buffer",
-      "status": "needs_verification",
+      "status": "deferred",
       "tags": [
         "content",
         "threads"
       ],
-      "next": "13 Nov: first lightweight check found14 missing slots. Added only20–26 Nov12:30/19:00 Bangkok; all30 existing objects/media preserved. Confirm exact PR deploy and token health. IMAGE support exists; book public URL validation and delivery-status GET blocked by environment403. No named campaign ads/direct publishing. Fortnight metrics review due20 Nov.",
+      "next": "Owner5 Dec: do not replenish/resume old queue. Main source has44 historical entries ending26 Nov19:00 Bangkok; no future slots. Cron remains configured; production pause not verified or applied. Prepare personal-blog posts under docs/EDITORIAL_VOICE.md; project mentions gradual and contextual.",
       "sources": [
         "docs/THREADS_BUFFER_20261106.md",
         "workers/threads-auth/queue.json",
