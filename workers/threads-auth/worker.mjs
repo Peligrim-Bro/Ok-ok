@@ -3,8 +3,8 @@ import { ThreadsReplies } from "./replies.mjs";
 export { ThreadsReplies };
 
 const API = "https://graph.threads.net/v1.0";
-// Owner 5 Dec: old post queue paused; keep comment handling active.
-const POST_QUEUE_PAUSED = true;
+// Owner 5 Dec: resume rewritten personal-blog queue; preserve comment handling.
+const POST_QUEUE_PAUSED = false;
 
 async function threads(env, path, method = "GET") {
   const response = await fetch(API + path, {

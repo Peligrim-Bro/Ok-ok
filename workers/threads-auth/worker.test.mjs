@@ -99,7 +99,7 @@ test('all queued posts after visual cutover have reviewed media; historical slot
 
 test('paused queue skips due posts while preserving three daily reply checks',async()=>{
  const due={id:'paused-due',text:'Do not publish',publishAt:'2026-12-05T12:30:00+07:00'};
- const withDue=source.replace('const queue=[];', 'const queue='+JSON.stringify([due])+';');
+ const withDue=source.replace('const queue=[];', 'const queue='+JSON.stringify([due])+';').replace('const POST_QUEUE_PAUSED = false;', 'const POST_QUEUE_PAUSED = true;');
  const {default:paused}=await import('data:text/javascript;base64,'+Buffer.from(withDue).toString('base64'));
  let ticks=0;const pending=[];
  const env={THREADS_QUEUE:{getByName:()=>{throw Error('paused queue touched');}},THREADS_REPLIES:{getByName:()=>({fetch:async()=>{ticks++;return Response.json({ok:true});}})}};
@@ -107,4 +107,15 @@ test('paused queue skips due posts while preserving three daily reply checks',as
  await Promise.all(pending);assert.equal(ticks,3);
  const status=await (await paused.fetch(new Request('https://worker/media-status'),env)).json();
  assert.equal(status.queuePaused,true);assert.deepEqual(status.upcoming,[]);
+});
+
+test('resumed personal-blog queue sends only due slot with its media',async()=>{
+ const due={id:'blog-due',publishAt:'2026-12-05T22:00:00+07:00',text:'Example',gifAttachment:{provider:'GIPHY',gif_id:'abc'},gifReviewed:true,altText:'Reaction'};
+ const later={...due,id:'blog-later',publishAt:'2026-12-06T12:30:00+07:00'};
+ const withDue=source.replace('const queue=[];', 'const queue='+JSON.stringify([due,later])+';');
+ const {default:active}=await import('data:text/javascript;base64,'+Buffer.from(withDue).toString('base64'));
+ const sent=[];const env={THREADS_QUEUE:{getByName:()=>({fetch:async(url,options)=>{sent.push(JSON.parse(options.body).post);return Response.json({id:'published'});}})}};
+ await active.scheduled({scheduledTime:Date.parse('2026-12-05T22:01:00+07:00')},env,{waitUntil:()=>{throw Error('unexpected reply scan');}});
+ assert.deepEqual(sent,[due]);
+ const status=await(await active.fetch(new Request('https://worker/media-status'),env)).json();assert.equal(status.queuePaused,false);
 });

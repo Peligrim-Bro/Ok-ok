@@ -117,6 +117,18 @@
         "workers/threads-auth/queue.json",
         "docs/EDITORIAL_VOICE.md"
       ]
+    },
+    {
+      "id": "threads-personal-blog-2026-12-05",
+      "status": "active",
+      "tags": [
+        "content",
+        "threads"
+      ],
+      "text": "Owner5Dec approved personal blog:strong/sometimes dark humor,adult life,Asia,AI,GIFs and genuine photos when available,gradual project integration. Minimum3/day and immediate launch test authorized. Supersedes queue pause and prior product quotas. Use existing Worker and task only.",
+      "sources": [
+        "docs/THREADS_BLOG_20261205.md"
+      ]
     }
   ],
   "tasks": [
@@ -277,18 +289,15 @@
     },
     {
       "id": "threads-buffer",
-      "status": "done",
+      "status": "needs_verification",
       "tags": [
         "content",
         "threads"
       ],
-      "next": "3 Dec: NOMADARO balance correction deployed from source 201c9865f4e512a19df242c6bcdadf8b26a6b6d6, isolated run 47057669913 test/deploy/callback/Threads token check all succeeded. 19 future slots through 11 Dec: 11 explicit NOMADARO, 2 OK-OK, 6 neutral. Only 10 future text fields changed; all past objects, IDs, dates and media preserved; complete rolling seven-day windows >=50% NOMADARO. 23 worker tests pass locally and in release. Existing automation 6aeae6bb41f88191a8be3c21a037acc6 updated to check balance even with adequate stock. First corrected slot 3 Dec 19:00 Bangkok, delivery not yet due. Post-release local /media-status timed out, so do not claim a fresh live stock readback; pre-release live IDs matched this source. Preserve weekly OFFSCRIPT exception and Poputchik pause.",
+      "next": "5Dec owner approved personal blog and minimum3/day;29 future texts rewritten,13 slots added at16:00 (12:30/16:00/19:00 Bangkok),one authorized immediate GIF test. Preserve all historical/uncertain records.25 local tests/cadence/history checks pass. Confirm isolated deployment,test receipt;restore15min cron after test;repurpose existing task. See docs/THREADS_BLOG_20261205.md.",
       "sources": [
-        "docs/THREADS_BUFFER_20261106.md",
-        "workers/threads-auth/queue.json",
-        "workers/threads-auth/worker.mjs",
-        "docs/THREADS_REFRESH_20261111.md",
-        "docs/THREADS_BUFFER_20261113.md"
+        "docs/THREADS_BLOG_20261205.md",
+        "workers/threads-auth/queue.json"
       ]
     },
     {

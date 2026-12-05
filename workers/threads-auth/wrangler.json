@@ -13,7 +13,7 @@
   },
   "triggers": {
     "crons": [
-      "*/15 * * * *"
+      "* * * * *"
     ]
   },
   "durable_objects": {
@@ -22,7 +22,10 @@
         "name": "THREADS_QUEUE",
         "class_name": "ThreadsQueue"
       },
-      { "name": "THREADS_REPLIES", "class_name": "ThreadsReplies" }
+      {
+        "name": "THREADS_REPLIES",
+        "class_name": "ThreadsReplies"
+      }
     ]
   },
   "migrations": [
@@ -32,6 +35,11 @@
         "ThreadsQueue"
       ]
     },
-    { "tag": "v2-threads-replies", "new_sqlite_classes": ["ThreadsReplies"] }
+    {
+      "tag": "v2-threads-replies",
+      "new_sqlite_classes": [
+        "ThreadsReplies"
+      ]
+    }
   ]
 }

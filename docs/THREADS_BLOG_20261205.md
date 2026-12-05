@@ -1,19 +1,17 @@
-# Threads personal blog — owner decision 5 December 2026
+# Personal Threads launch — 5 December 2026
 
-Old queue publication and automatic refill are paused. Do not add queued posts or resume the old product quotas. The refill task 6aeae6bb41f88191a8be3c21a037acc6 was explicitly paused. Keep existing history, images, GIF support, OAuth and reply handling. No new repository, Worker, token, paid service or scheduler is needed.
+Owner approved the personal-blog voice and requests at least3 posts/day plus an immediate reviewed test post. This supersedes the earlier queue pause and product quotas. Use existing repository/Worker/refill automation; no user setup or new services.
 
-Production source is feature/threads-auto-replies (PR135), not main. Source 18f1cf51b8d6b030ca952eae5a4934afc8788965 includes stock through19December; main's26November queue is stale. PR146 based on main was closed without merging. Never deploy main's older Worker over this implementation.
+Production source: feature/threads-auto-replies, PR135. Never deploy main's stale Threads source. Existing push workflow deploys this branch in isolation.
 
-POST_QUEUE_PAUSED=true stops the scheduled post path after scheduling the independent comment scan. The existing quarter-hour cron remains solely to preserve09:00/15:00/21:00 Bangkok comment checks. /media-status reports queuePaused=true and no active upcoming posts. No stored post or receipt is deleted; no historical resend.
+Future queue:29 existing slots rewritten,13 new16:00 slots added, giving3/day12:30/16:00/19:00 Asia/Bangkok on6–19December. Existing IDs/times kept; all past objects (including sending/uncertain) unchanged. One explicit owner-authorized launch test uses2026-12-05-blog-launch with a reviewed GIPHY robot reaction. Native GIFs and contextual existing AI illustrations; these are not the owner's documentary photos. Real personal photos are not available in this work session and must not be fabricated.
 
-Editorial direction: personal observations, strong/sometimes dark humor, self-irony, topical satire, relevant GIFs, real photos and short clips. Verify news before topical jokes; do not invent owner experiences or call generated pictures documentary. Gradually integrate products/books only when relevant. No fixed increased cadence has been approved. Reuse the reviewed methods from coreyhaines31/marketingskills and the own-performance feedback idea of krumjahn/threads-growth-skill; no package installation, cookie export or unverified algorithm multipliers.
+Tone: personal observations, strong/sometimes dark humor, self-irony, travel, adult life, AI. Vary length; no obligatory CTA/question. Three posts is the daily minimum, optional topical material only on a verified fresh relevant source. Facts/visits/revenue not invented. Personal photos and genuine footage preferred when available. Product integrations gradual and relevant, no50% NOMADARO quota. New stock has one direct NOMADARO integration in14 days; book-related thought is not an unapproved manuscript excerpt.
 
-Draft tone examples (not queued or published):
-- ИИ обещали забрать мою работу. Пока забрали деньги за подписки.
-- Взрослая жизнь — это когда «есть планы на вечер?» звучит как угроза.
-- Моё финансовое планирование: сначала смотрю на море. Потом на баланс. Потом снова на море.
-- Пассивный доход пока ведёт себя как родственник: на словах поможет, но трубку не берёт.
-- Бессмертие звучит заманчиво, пока не представишь вечную двухфакторную авторизацию.
-- Уведомление «мы обновили условия» — современная версия «нам надо поговорить».
+References adapted: own-result feedback, clear storytelling and editing from reviewed GitHub sources; no package/cookie export/paid model installed. Review of eight GIPHY animations included first/middle/last frames; launchGIF qfKjXXUgSR6askNLwo shows a confused robot over equations.35 existing images downloaded and reviewed as a contact sheet; no claim of personal photography.
 
-Validation:24/24 Worker tests passed locally, including a due-post simulation proving zero queue access and exactly three comment scans over96 quarter-hour ticks. Syntax checks pass. Isolated deployment and live queuePaused verification pending; do not claim production stopped until observed.
+Validation:25 Worker tests passed, including due-slot delivery, pause behavior, three independent reply scans, GIF transport, dedup and uncertain outcomes. ID/text uniqueness,<=500 codepoints,3/day cadence and exact historical-object equality passed. Deployed source and actual Threads receipt still need confirmation.
+
+The existing quarter-hour cron is temporarily set to every minute for the explicit immediate test. After a confirmed mediaVerified GIF receipt, restore*/15 without re-sending the test. The queue ledger prevents repeat publication; ambiguous attempts must reconcile and never reset blindly. Existing5Dec12:30 pending receipt predates this change and remains intact.
+
+Existing refill task6aeae6bb41f88191a8be3c21a037acc6 is to be renamed/reconfigured for this personal blog and enabled after deployment. Same daily run, delivery checks and available performance review; no duplicate task or separate assignment to Шкипер.
