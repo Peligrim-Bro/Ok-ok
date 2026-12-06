@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "decisions": [
     {
       "id": "hosting",
@@ -140,7 +140,7 @@
       "tags": [
         "channel"
       ],
-      "next": "3 Dec: twelve reviewed entries and distinct images add only missing 7–9 Dec slots, restoring seven complete days through 9 Dec. Offline audit is ready:true; native build, queue and payment tests passed. Local browser runner unavailable after two attempts because dependencies are absent and the offline npm cache lacks zod; use mandatory PR CI for full browser/Lighthouse before merge, then verify exact production deploy. Runtime delivery remains unknown.",
+      "next": "6 Dec checkpoint after two correction attempts: twelve reviewed entries and distinct images fill only 10–12 Dec; audit ready:true and size is 32,648,441/33,000,000 bytes. One test remains blocked by its stale exact count (channel-style expects 170 entries; actual reviewed queue is 206). Keep the PR draft/unmerged, review that expectation next run, then run mandatory PR browser/Lighthouse checks and verify exact production deploy. Runtime delivery remains unknown.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
@@ -156,7 +156,8 @@
         "docs/CHANNEL_BUFFER_20261124.md",
         "docs/CHANNEL_BUFFER_20261127.md",
         "docs/CHANNEL_BUFFER_20261130.md",
-        "docs/CHANNEL_BUFFER_20261203.md"
+        "docs/CHANNEL_BUFFER_20261203.md",
+        "docs/CHANNEL_BUFFER_20261206.md"
       ]
     },
     {
