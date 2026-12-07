@@ -2099,6 +2099,128 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #51 · Следы от лап\n\nЦепочка следов обогнула песочный замок и привела Оки к щенку с цветочной находкой.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_pawprints_051"
+},
+{
+  "id": "okok-exit-door-check-20261210",
+  "approved": true,
+  "publishAt": "2026-12-10T09:00:00+07:00",
+  "expiresAt": "2026-12-10T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-exit-door-check-20261210.jpg",
+  "topics": ["Безопасность", "Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Перед выходом проверь дверь, а не только карманы\n\nКлюч или карта, телефон, зарядка и вода — короткий список лучше держать в одном порядке. После закрытия двери потяни ручку один раз. Так не придётся возвращаться из лифта из-за сомнения: закрыл или просто красиво хлопнул.\n\nСюжетная иллюстрация создана с помощью ИИ; место вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=exit_door_check_20261210"
+},
+{
+  "id": "okok-receipt-please-20261210",
+  "approved": true,
+  "publishAt": "2026-12-10T14:00:00+07:00",
+  "expiresAt": "2026-12-10T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-receipt-please-20261210.jpg",
+  "topics": ["Фразы", "Английский", "Бюджет"],
+  "brandCTA": "share",
+  "text": "Если нужен чек\n\nCould I have a receipt, please?\nМожно мне чек, пожалуйста?\n\nПроизнеси фразу до того, как уйти от кассы. Сверь сумму и сохрани чек до конца услуги или поездки — особенно если оплата была наличными.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=receipt_please_20261210",
+  "copyButtons": [{"label": "Попросить чек", "text": "Could I have a receipt, please?"}]
+},
+{
+  "id": "okok-dry-phone-pouch-20261210",
+  "approved": true,
+  "publishAt": "2026-12-10T19:30:00+07:00",
+  "expiresAt": "2026-12-10T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-dry-phone-pouch-20261210.jpg",
+  "topics": ["Безопасность", "Советы", "Прогулки"],
+  "brandCTA": "share",
+  "text": "Телефон и напиток лучше развести по разным углам\n\nПеред поездкой положи телефон, кабель и пауэрбанк в сухой чехол или отдельный карман. Холодный стакан оставляет конденсат даже без дождя. Заряжать мокрый разъём — плохой финал для хорошей прогулки.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=dry_phone_pouch_20261210"
+},
+{
+  "id": "okok-oki-comic-052-crab-traffic-light-20261210",
+  "approved": true,
+  "publishAt": "2026-12-10T20:30:00+07:00",
+  "expiresAt": "2026-12-10T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-052-crab-traffic-light-20261210.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #52 · Крабий светофор\n\nКраб поднял зелёную ракушку — и Оки получил самый пляжный сигнал к переходу.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_crab_traffic_light_052"
+},
+{
+  "id": "okok-scooter-fuel-photo-20261211",
+  "approved": true,
+  "publishAt": "2026-12-11T09:00:00+07:00",
+  "expiresAt": "2026-12-11T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-scooter-fuel-photo-20261211.jpg",
+  "topics": ["Байки", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Перед арендой сними не только царапины\n\nДобавь к круговому видео крупный кадр приборной панели и уровня топлива. Проверь, что время съёмки сохранилось. При возврате будет проще сравнить состояние байка и не спорить по памяти.\n\nСюжетная иллюстрация создана с помощью ИИ; место вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=scooter_fuel_photo_20261211"
+},
+{
+  "id": "okok-one-portion-20261211",
+  "approved": true,
+  "publishAt": "2026-12-11T14:00:00+07:00",
+  "expiresAt": "2026-12-11T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-one-portion-20261211.jpg",
+  "topics": ["Фразы", "Английский", "Еда"],
+  "brandCTA": "share",
+  "text": "Когда нужна ровно одна порция\n\nJust one portion, please.\nТолько одну порцию, пожалуйста.\n\nПокажи на конкретное блюдо и подними один палец. Перед оплатой сверь количество в заказе — жест помогает, но проверка надёжнее пантомимы.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=one_portion_20261211",
+  "copyButtons": [{"label": "Заказать одну порцию", "text": "Just one portion, please."}]
+},
+{
+  "id": "okok-offline-trip-kit-20261211",
+  "approved": true,
+  "publishAt": "2026-12-11T19:30:00+07:00",
+  "expiresAt": "2026-12-11T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-offline-trip-kit-20261211.jpg",
+  "topics": ["Карты", "Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Маршрут должен пережить пропавший интернет\n\nПеред дальней прогулкой сохрани офлайн три вещи: адрес возвращения, ключевые точки маршрута и контакты места без лишних личных данных. Пауэрбанк помогает телефону, но не загружает карту задним числом.\n\nСюжетная иллюстрация создана с помощью ИИ; экран не является снимком интерфейса.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=offline_trip_kit_20261211"
+},
+{
+  "id": "okok-oki-comic-053-mango-compass-20261211",
+  "approved": true,
+  "publishAt": "2026-12-11T20:30:00+07:00",
+  "expiresAt": "2026-12-11T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-053-mango-compass-20261211.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #53 · Манговый компас\n\nМанго покатилось по дорожке и привело Оки туда, где навигаторы обычно созревают.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_mango_compass_053"
+},
+{
+  "id": "okok-cash-handover-record-20261212",
+  "approved": true,
+  "publishAt": "2026-12-12T09:00:00+07:00",
+  "expiresAt": "2026-12-12T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-cash-handover-record-20261212.jpg",
+  "topics": ["Бюджет", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Передача наличных должна оставлять след\n\nЕсли платишь залог или крупную сумму наличными, пересчитай деньги при получателе и попроси документ с суммой, датой и назначением платежа. Сфотографируй его сразу, не захватывая чужие личные данные.\n\nСюжетная иллюстрация создана с помощью ИИ; место вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=cash_handover_record_20261212"
+},
+{
+  "id": "okok-lantern-meeting-point-20261212",
+  "approved": true,
+  "publishAt": "2026-12-12T14:00:00+07:00",
+  "expiresAt": "2026-12-12T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-lantern-meeting-point-20261212.jpg",
+  "topics": ["Маршруты", "Прогулки", "Безопасность"],
+  "brandCTA": "share",
+  "text": "«У входа» — плохая точка встречи\n\nНа большом рынке входов может быть несколько. Выберите один заметный ориентир, отправьте его фотографию и договоритесь о времени. Жёлтый фонарь понятнее фразы «я тут, где кокосы».\n\nСюжетная иллюстрация создана с помощью ИИ; рынок вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=lantern_meeting_point_20261212"
+},
+{
+  "id": "okok-last-boat-buffer-20261212",
+  "approved": true,
+  "publishAt": "2026-12-12T19:30:00+07:00",
+  "expiresAt": "2026-12-12T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-last-boat-buffer-20261212.jpg",
+  "topics": ["Маршруты", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Последний рейс лучше проверять первым\n\nПеред поездкой на остров открой актуальный источник перевозчика или кассы и сохрани время обратного рейса. Приезжай к пирсу с запасом: расписание может измениться, а закат не выдаёт справку об опоздании.\n\nСюжетная иллюстрация создана с помощью ИИ; пирс вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=last_boat_buffer_20261212"
+},
+{
+  "id": "okok-oki-comic-054-seagull-courier-20261212",
+  "approved": true,
+  "publishAt": "2026-12-12T20:30:00+07:00",
+  "expiresAt": "2026-12-12T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-054-seagull-courier-20261212.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #54 · Чайка-курьер\n\nВетер забрал шляпу Оки, а чайка оформила самую быструю доставку на пляже.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_seagull_courier_054"
 }
 ];
 
