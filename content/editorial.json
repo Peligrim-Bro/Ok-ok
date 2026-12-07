@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-12-06",
+  "verifiedAt": "2026-12-07",
   "news": [
     {
       "category": "world",
-      "when": "05.12 · Мир",
-      "href": "https://www.reuters.com/technology/artificial-intelligence/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
-      "publishedAt": "2026-12-05",
-      "ru": "OpenAI и Anthropic ускоряют внедрение ограничений для своих коммерческих и внутренних ИИ-моделей, чтобы снизить риск их использования для атак на криптографию, защищающую интернет. Компании сообщили о решении после того, как внутренние тесты выявили слабые места.",
-      "en": "OpenAI and Anthropic are accelerating safeguards for their commercial and internal AI models to reduce the risk of their use in attacks on the cryptography that protects the internet. The companies announced the move after internal testing found weaknesses.",
-      "th": "OpenAI และ Anthropic เร่งใช้มาตรการป้องกันกับโมเดล AI ทั้งเชิงพาณิชย์และภายใน เพื่อลดความเสี่ยงที่โมเดลจะถูกนำไปโจมตีระบบเข้ารหัสที่ปกป้องอินเทอร์เน็ต หลังการทดสอบภายในพบจุดอ่อน",
+      "when": "06.12 · Мир",
+      "href": "https://www.reuters.com/world/asia-pacific/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/",
+      "publishedAt": "2026-12-06",
+      "ru": "Meta сообщила, что за первый год действия австралийского возрастного ограничения удалила или ограничила более 1,5 миллиона аккаунтов подростков в Facebook и Instagram. Компания раскрыла собственные данные о выполнении требований; независимой оценки эффективности запрета в сообщении нет.",
+      "en": "Meta said it removed or restricted more than 1.5 million Australian teen accounts on Facebook and Instagram during the first year of the age restriction. The company disclosed its own compliance figures; the report did not provide an independent assessment of the ban’s effectiveness.",
+      "th": "Meta ระบุว่าในปีแรกของข้อจำกัดด้านอายุในออสเตรเลีย บริษัทได้ลบหรือจำกัดบัญชีวัยรุ่นบน Facebook และ Instagram มากกว่า 1.5 ล้านบัญชี ตัวเลขดังกล่าวเป็นข้อมูลการปฏิบัติตามกฎของบริษัท โดยรายงานไม่ได้ประเมินประสิทธิผลของมาตรการอย่างอิสระ",
       "sources": [
-        "https://www.reuters.com/technology/artificial-intelligence/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/"
+        "https://www.reuters.com/world/asia-pacific/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-06T06:21:00+07:00",
-        "sourceUrl": "https://www.reuters.com/technology/artificial-intelligence/openai-anthropic-speed-up-efforts-prevent-cryptography-attacks-2026-12-05/",
-        "summary": "Reuters exposed no public view, share or comment totals. The report was carried across Reuters syndication feeds, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-07T06:22:00+07:00",
+        "sourceUrl": "https://www.reuters.com/world/asia-pacific/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/",
+        "summary": "Reuters exposed no public view, share or comment totals. The report appeared across Reuters syndication feeds, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "06.12 · Таиланд",
+      "when": "07.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/daily",
-      "publishedAt": "2026-12-06",
-      "ru": "Метеорологический департамент Таиланда предупредил об отдельных сильных дождях на крайнем юге. В Сиамском заливе волны около одного метра, а во время гроз — выше двух метров; судам рекомендовано обходить грозовые районы.",
-      "en": "Thailand’s Meteorological Department warned of isolated heavy rain in the lower South. Gulf waves are around one metre and may exceed two metres in thundershowers, with vessels advised to avoid storm areas.",
-      "th": "กรมอุตุนิยมวิทยาเตือนว่าภาคใต้ตอนล่างบางแห่งอาจมีฝนตกหนัก คลื่นในอ่าวไทยสูงประมาณ 1 เมตร และมากกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง โดยขอให้เรือหลีกเลี่ยงพื้นที่พายุฝน",
+      "publishedAt": "2026-12-07",
+      "ru": "Метеорологический департамент Таиланда прогнозирует прохладное утро и туман на севере, отдельные грозы на юге и волны около одного метра в Сиамском заливе и Андаманском море. Во время гроз высота волн может превышать два метра; судам рекомендована осторожность.",
+      "en": "Thailand’s Meteorological Department forecasts a cool, foggy morning in the North, isolated thundershowers in the lower South and waves around one metre in the Gulf and Andaman Sea. Waves may exceed two metres in storms, and vessels are advised to proceed cautiously.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่าภาคเหนือจะมีอากาศเย็นและหมอกในตอนเช้า ภาคใต้ตอนล่างมีฝนฟ้าคะนองบางแห่ง ส่วนอ่าวไทยและทะเลอันดามันมีคลื่นประมาณ 1 เมตร และอาจสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง จึงขอให้เรือเดินด้วยความระมัดระวัง",
       "sources": [
         "https://www.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-06T06:21:00+07:00",
+        "observedAt": "2026-12-07T06:22:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
         "summary": "The official TMD forecast exposed no public engagement totals. It was selected for current-date nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "05.12 · Таиланд",
-      "href": "https://www.mfa.go.th/en/page/press-releases%3Fmenu=5d5bd3cb15e39c306002a9b0",
-      "publishedAt": "2026-12-05",
-      "ru": "МИД Таиланда сообщил, что согласительная комиссия проведёт выездные визиты в Таиланд и Камбоджу с 7 по 11 декабря. В официальном сообщении подтверждены даты и формат работы комиссии; дополнительные итоги пока не опубликованы.",
-      "en": "Thailand’s Ministry of Foreign Affairs said the Conciliation Commission will conduct site visits in Thailand and Cambodia from 7 to 11 December. The official release confirms the dates and format; no further outcome has yet been published.",
-      "th": "กระทรวงการต่างประเทศของไทยแจ้งว่าคณะกรรมาธิการประนีประนอมจะลงพื้นที่ในประเทศไทยและกัมพูชาระหว่างวันที่ 7–11 ธันวาคม แถลงการณ์ยืนยันกำหนดการและรูปแบบการทำงาน โดยยังไม่มีการเผยแพร่ผลเพิ่มเติม",
+      "when": "06.12 · Таиланд",
+      "href": "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e",
+      "publishedAt": "2026-12-06",
+      "ru": "Премьер-министр Малайзии Анвар Ибрагим посетит Таиланд 7–8 декабря по приглашению правительства. По данным МИД Таиланда, лидеры обсудят развитие приграничных районов, безопасность, трансграничные связи и подготовку к 70-летию дипломатических отношений в 2027 году.",
+      "en": "Malaysian Prime Minister Anwar Ibrahim will visit Thailand on 7–8 December at the government’s invitation. Thailand’s foreign ministry said the leaders will discuss border-area development, security, cross-border connectivity and preparations for 70 years of diplomatic relations in 2027.",
+      "th": "นายกรัฐมนตรีอันวาร์ อิบราฮิม แห่งมาเลเซียจะเยือนไทยอย่างเป็นทางการระหว่างวันที่ 7–8 ธันวาคม ตามคำเชิญของรัฐบาลไทย กระทรวงการต่างประเทศระบุว่าผู้นำจะหารือเรื่องการพัฒนาพื้นที่ชายแดน ความมั่นคง การเชื่อมโยงข้ามแดน และการเตรียมฉลองความสัมพันธ์ทางการทูตครบ 70 ปีในปี 2027",
       "sources": [
-        "https://www.mfa.go.th/en/page/press-releases%3Fmenu=5d5bd3cb15e39c306002a9b0"
+        "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-06T06:21:00+07:00",
-        "sourceUrl": "https://www.mfa.go.th/en/page/press-releases%3Fmenu=5d5bd3cb15e39c306002a9b0",
-        "summary": "The official MFA release listing exposed no per-item view, share or comment total. It was selected as a current-date official national update; no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-07T06:22:00+07:00",
+        "sourceUrl": "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e",
+        "summary": "The official MFA page displayed 22 views at observation time. The counter is comparable only with pages on the same ministry site and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "05.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/one-minute-bike-theft-outside-7-eleven-ends-with-iranian-suspect-arrested-in-pattaya-573921",
-      "publishedAt": "2026-12-05",
-      "ru": "Полиция Бангламунга сообщила о задержании подозреваемого после кражи мотоцикла у магазина в Наклуа. Маршрут восстановили по камерам, транспорт вернули; дело передано следователям, а виновность определит суд.",
-      "en": "Banglamung police reported arresting a suspect after a motorcycle was stolen outside a shop in Naklua. CCTV helped trace the route and recover the vehicle; investigators now have the case, and guilt is for the court to determine.",
-      "th": "ตำรวจบางละมุงรายงานการจับกุมผู้ต้องสงสัยหลังรถจักรยานยนต์ถูกขโมยหน้าร้านในนาเกลือ เจ้าหน้าที่ใช้ภาพกล้องวงจรปิดติดตามเส้นทางและนำรถคืน โดยคดีอยู่กับพนักงานสอบสวนและศาลเป็นผู้ตัดสินความผิด",
+      "when": "06.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-walking-street-comes-alive-but-can-the-high-season-revival-last-until-songkran-574055",
+      "publishedAt": "2026-12-06",
+      "ru": "На Walking Street в Паттайе вечером снова наблюдался плотный поток посетителей. Местный бизнес оценивает это как обнадёживающий старт высокого сезона, но устойчивость восстановления будет зависеть от реальных расходов туристов и сохранения спроса после новогодних праздников.",
+      "en": "Pattaya’s Walking Street drew heavy evening foot traffic again. Local businesses see it as an encouraging high-season start, while the durability of the recovery will depend on actual visitor spending and demand continuing after the New Year holidays.",
+      "th": "ถนนวอล์กกิงสตรีทพัทยากลับมาคึกคักด้วยผู้คนจำนวนมากในช่วงค่ำ ผู้ประกอบการมองว่าเป็นสัญญาณที่ดีของฤดูท่องเที่ยว แต่ความยั่งยืนของการฟื้นตัวจะขึ้นอยู่กับการใช้จ่ายจริงและความต้องการที่ต่อเนื่องหลังเทศกาลปีใหม่",
       "sources": [
-        "https://www.pattayamail.com/news/one-minute-bike-theft-outside-7-eleven-ends-with-iranian-suspect-arrested-in-pattaya-573921"
+        "https://www.pattayamail.com/news/pattaya-walking-street-comes-alive-but-can-the-high-season-revival-last-until-songkran-574055"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-06T06:21:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/one-minute-bike-theft-outside-7-eleven-ends-with-iranian-suspect-arrested-in-pattaya-573921",
-        "summary": "Pattaya Mail displayed 895 views and 0 comments at observation time, compared with 272 views and 0 comments for the selected public-space enforcement report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-07T06:22:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-walking-street-comes-alive-but-can-the-high-season-revival-last-until-songkran-574055",
+        "summary": "Pattaya Mail displayed 1,512 views and 0 comments at observation time, compared with 1,226 views and 0 comments for the selected street-food debate. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "05.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-seizes-chairs-blocking-public-spaces-and-fines-business-operators-573917",
-      "publishedAt": "2026-12-05",
-      "ru": "Муниципальные инспекторы Паттайи изъяли стулья и другие предметы, которыми предприятия перекрывали общие зоны на Second Road. Операторы должны обратиться в городской центр и оплатить штрафы; власти напомнили, что тротуары и общественные места должны оставаться доступными.",
-      "en": "Pattaya municipal officers removed chairs and other items businesses had used to obstruct shared areas on Second Road. Operators were told to contact the city enforcement centre and pay fines; officials said pavements and public spaces must remain accessible.",
-      "th": "เจ้าหน้าที่เทศกิจพัทยายึดเก้าอี้และสิ่งของที่ผู้ประกอบการนำมาวางกีดขวางพื้นที่สาธารณะบนถนนสายสอง พร้อมให้ติดต่อศูนย์เทศกิจเพื่อชำระค่าปรับ และย้ำว่าทางเท้ากับพื้นที่ส่วนรวมต้องเปิดให้ทุกคนใช้ได้",
+      "when": "06.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-street-food-debate-grows-after-jomtien-fruit-vendors-face-fines-574038",
+      "publishedAt": "2026-12-06",
+      "ru": "После штрафов продавцам фруктов в Джомтьене возобновилась дискуссия о балансе между уличной торговлей и доступностью тротуаров. Материал отражает спор читателей и интересы обеих сторон; нового решения городских властей в нём не объявлено.",
+      "en": "Fines issued to fruit vendors in Jomtien have renewed debate over balancing street trade with accessible pavements. The report presents readers’ arguments and both sides of the issue; it does not announce a new city decision.",
+      "th": "กรณีผู้ค้าผลไม้ในจอมเทียนถูกปรับทำให้เกิดการถกเถียงอีกครั้งเรื่องสมดุลระหว่างการค้าริมทางกับการเปิดทางเท้าให้ประชาชนใช้ รายงานนำเสนอความเห็นของผู้อ่านและทั้งสองมุมมอง โดยยังไม่มีประกาศนโยบายใหม่จากเมือง",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-seizes-chairs-blocking-public-spaces-and-fines-business-operators-573917"
+        "https://www.pattayamail.com/news/pattaya-street-food-debate-grows-after-jomtien-fruit-vendors-face-fines-574038"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-06T06:21:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-seizes-chairs-blocking-public-spaces-and-fines-business-operators-573917",
-        "summary": "Pattaya Mail displayed 272 views and 0 comments at observation time, compared with 895 views and 0 comments for the selected motorcycle-theft report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-07T06:22:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-street-food-debate-grows-after-jomtien-fruit-vendors-face-fines-574038",
+        "summary": "Pattaya Mail displayed 1,226 views and 0 comments at observation time, compared with 1,512 views and 0 comments for the selected Walking Street report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-06 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 895 views and 0 comments for the motorcycle-theft report, and 272 views and 0 comments for the public-space enforcement report. Reuters, TMD and the MFA release listing exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The single anti-scam review found no distinct new official consumer-scam warning or sufficiently corroborated Pattaya investigation dated 5–6 December. The official Thai police dashboard showed continuing known schemes, while ThaiCERT updates concerned software vulnerabilities rather than a new consumer scam scheme; all 12 active cards and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-07 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 1,512 views and 0 comments for the Walking Street report, and 1,226 views and 0 comments for the street-food debate. The MFA page displayed 22 views; Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The single anti-scam review found no distinct new official consumer-scam warning or sufficiently corroborated Pattaya investigation dated 6–7 December. The official Thai police dashboard showed continuing known schemes, while ThaiCERT updates concerned software vulnerabilities rather than a new consumer scam scheme; all 12 active cards and their original verification dates are preserved. No Telegram sending."
 }

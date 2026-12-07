@@ -54,3 +54,9 @@ the expected numeric `chat_id` and a positive `message_id`.
   until that expectation is reviewed and updated, then run the mandatory PR
   browser suite and three Lighthouse audits. Deployment and delivery remain
   unconfirmed.
+
+Continuation on 7 December: the exact count was reviewed against the queue and
+updated from 170 to 206. The content and media are unchanged. PR CI for the
+checkpoint commit had already passed the native build, full browser suite,
+payment suite and three Lighthouse audits; the updated test must pass again on
+the synchronized branch before merge.

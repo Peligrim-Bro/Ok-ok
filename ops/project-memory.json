@@ -140,7 +140,7 @@
       "tags": [
         "channel"
       ],
-      "next": "6 Dec checkpoint after two correction attempts: twelve reviewed entries and distinct images fill only 10–12 Dec; audit ready:true and size is 32,648,441/33,000,000 bytes. One test remains blocked by its stale exact count (channel-style expects 170 entries; actual reviewed queue is 206). Keep the PR draft/unmerged, review that expectation next run, then run mandatory PR browser/Lighthouse checks and verify exact production deploy. Runtime delivery remains unknown.",
+      "next": "7 Dec continuation: reviewed the stale channel-style exact count and updated it from 170 to the actual 206 entries; content/media unchanged. Synchronize PR #147 with fresh main, require green native build, full browser/payment checks and three Lighthouse audits, then merge and verify exact production deploy. Runtime delivery remains unknown until the expected numeric chat_id and positive message_id are observed.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
