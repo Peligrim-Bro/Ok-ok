@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-08",
   "news": [
     {
       "category": "world",
-      "when": "06.12 · Мир",
-      "href": "https://www.reuters.com/world/asia-pacific/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/",
-      "publishedAt": "2026-12-06",
-      "ru": "Meta сообщила, что за первый год действия австралийского возрастного ограничения удалила или ограничила более 1,5 миллиона аккаунтов подростков в Facebook и Instagram. Компания раскрыла собственные данные о выполнении требований; независимой оценки эффективности запрета в сообщении нет.",
-      "en": "Meta said it removed or restricted more than 1.5 million Australian teen accounts on Facebook and Instagram during the first year of the age restriction. The company disclosed its own compliance figures; the report did not provide an independent assessment of the ban’s effectiveness.",
-      "th": "Meta ระบุว่าในปีแรกของข้อจำกัดด้านอายุในออสเตรเลีย บริษัทได้ลบหรือจำกัดบัญชีวัยรุ่นบน Facebook และ Instagram มากกว่า 1.5 ล้านบัญชี ตัวเลขดังกล่าวเป็นข้อมูลการปฏิบัติตามกฎของบริษัท โดยรายงานไม่ได้ประเมินประสิทธิผลของมาตรการอย่างอิสระ",
+      "when": "07.12 · Мир",
+      "href": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+      "publishedAt": "2026-12-07",
+      "ru": "Американские фондовые индексы снизились на фоне новых сомнений в окупаемости крупных вложений в искусственный интеллект. Акции Tesla упали после прекращения переговоров о возможном объединении со SpaceX, а Nvidia и сектор микрочипов также оказались под давлением.",
+      "en": "US stock indexes fell as investors renewed questions about returns on major artificial-intelligence spending. Tesla dropped after potential merger talks with SpaceX ended, while Nvidia and the wider chip sector also came under pressure.",
+      "th": "ดัชนีหุ้นสหรัฐปรับตัวลงท่ามกลางความกังวลอีกครั้งว่าการลงทุนขนาดใหญ่ในปัญญาประดิษฐ์จะให้ผลตอบแทนเพียงพอหรือไม่ หุ้น Tesla ร่วงหลังการเจรจาควบรวมกับ SpaceX ยุติลง ขณะที่ Nvidia และกลุ่มชิปก็ถูกกดดันเช่นกัน",
       "sources": [
-        "https://www.reuters.com/world/asia-pacific/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/"
+        "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-07T06:22:00+07:00",
-        "sourceUrl": "https://www.reuters.com/world/asia-pacific/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/",
-        "summary": "Reuters exposed no public view, share or comment totals. The report appeared across Reuters syndication feeds, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-08T06:41:00+07:00",
+        "sourceUrl": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
+        "summary": "Reuters exposed no public view, share or comment totals. The market move received broad business coverage, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "07.12 · Таиланд",
+      "when": "08.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/daily",
-      "publishedAt": "2026-12-07",
-      "ru": "Метеорологический департамент Таиланда прогнозирует прохладное утро и туман на севере, отдельные грозы на юге и волны около одного метра в Сиамском заливе и Андаманском море. Во время гроз высота волн может превышать два метра; судам рекомендована осторожность.",
-      "en": "Thailand’s Meteorological Department forecasts a cool, foggy morning in the North, isolated thundershowers in the lower South and waves around one metre in the Gulf and Andaman Sea. Waves may exceed two metres in storms, and vessels are advised to proceed cautiously.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่าภาคเหนือจะมีอากาศเย็นและหมอกในตอนเช้า ภาคใต้ตอนล่างมีฝนฟ้าคะนองบางแห่ง ส่วนอ่าวไทยและทะเลอันดามันมีคลื่นประมาณ 1 เมตร และอาจสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง จึงขอให้เรือเดินด้วยความระมัดระวัง",
+      "publishedAt": "2026-12-08",
+      "ru": "Метеорологический департамент Таиланда прогнозирует прохладное и туманное утро на севере, отдельные грозы на юге и волны около одного метра в Сиамском заливе и Андаманском море. Во время гроз волны могут превышать два метра; судам рекомендовано обходить такие районы.",
+      "en": "Thailand’s Meteorological Department forecasts a cool, foggy morning in the North, isolated thundershowers in the lower South and waves around one metre in the Gulf and Andaman Sea. Waves may exceed two metres in storms, and vessels should avoid those areas.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่าภาคเหนือจะมีอากาศเย็นและหมอกในตอนเช้า ภาคใต้ตอนล่างมีฝนฟ้าคะนองบางแห่ง ส่วนอ่าวไทยและทะเลอันดามันมีคลื่นประมาณ 1 เมตร และอาจสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง จึงควรหลีกเลี่ยงพื้นที่ดังกล่าว",
       "sources": [
         "https://www.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-07T06:22:00+07:00",
+        "observedAt": "2026-12-08T06:41:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
         "summary": "The official TMD forecast exposed no public engagement totals. It was selected for current-date nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "06.12 · Таиланд",
-      "href": "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e",
-      "publishedAt": "2026-12-06",
-      "ru": "Премьер-министр Малайзии Анвар Ибрагим посетит Таиланд 7–8 декабря по приглашению правительства. По данным МИД Таиланда, лидеры обсудят развитие приграничных районов, безопасность, трансграничные связи и подготовку к 70-летию дипломатических отношений в 2027 году.",
-      "en": "Malaysian Prime Minister Anwar Ibrahim will visit Thailand on 7–8 December at the government’s invitation. Thailand’s foreign ministry said the leaders will discuss border-area development, security, cross-border connectivity and preparations for 70 years of diplomatic relations in 2027.",
-      "th": "นายกรัฐมนตรีอันวาร์ อิบราฮิม แห่งมาเลเซียจะเยือนไทยอย่างเป็นทางการระหว่างวันที่ 7–8 ธันวาคม ตามคำเชิญของรัฐบาลไทย กระทรวงการต่างประเทศระบุว่าผู้นำจะหารือเรื่องการพัฒนาพื้นที่ชายแดน ความมั่นคง การเชื่อมโยงข้ามแดน และการเตรียมฉลองความสัมพันธ์ทางการทูตครบ 70 ปีในปี 2027",
+      "when": "08.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thailand-launches-worpt-crypto-payment-app-for-international-tourists-574253",
+      "publishedAt": "2026-12-08",
+      "ru": "В Таиланде запущено приложение WORPT для туристов: поддерживаемые стейблкоины конвертируются в баты, а оплата проходит через Thai QR PromptPay без тайского банковского счёта. Сервис работает в регуляторной песочнице SEC и требует проверки личности и происхождения активов.",
+      "en": "Thailand has launched the WORPT app for tourists, converting supported stablecoins into baht for Thai QR PromptPay purchases without a Thai bank account. The service operates in the SEC’s regulatory sandbox and requires identity and asset-origin checks.",
+      "th": "ประเทศไทยเปิดตัวแอป WORPT สำหรับนักท่องเที่ยว โดยแปลงสเตเบิลคอยน์ที่รองรับเป็นเงินบาทเพื่อชำระผ่าน Thai QR PromptPay โดยไม่ต้องมีบัญชีธนาคารไทย บริการอยู่ภายใต้ Regulatory Sandbox ของ ก.ล.ต. และต้องตรวจสอบตัวตนกับที่มาของสินทรัพย์",
       "sources": [
-        "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e"
+        "https://www.pattayamail.com/thailandnews/thailand-launches-worpt-crypto-payment-app-for-international-tourists-574253"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-07T06:22:00+07:00",
-        "sourceUrl": "https://www.mfa.go.th/en/content/my-pm-to-visit-th-dec-2026-en?cate=5d5bcb4e15e39c306000683e",
-        "summary": "The official MFA page displayed 22 views at observation time. The counter is comparable only with pages on the same ministry site and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-08T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-launches-worpt-crypto-payment-app-for-international-tourists-574253",
+        "summary": "Pattaya Mail displayed 137 views and 0 comments at observation time. The figure is comparable only with pages on the same publisher and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "06.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-walking-street-comes-alive-but-can-the-high-season-revival-last-until-songkran-574055",
-      "publishedAt": "2026-12-06",
-      "ru": "На Walking Street в Паттайе вечером снова наблюдался плотный поток посетителей. Местный бизнес оценивает это как обнадёживающий старт высокого сезона, но устойчивость восстановления будет зависеть от реальных расходов туристов и сохранения спроса после новогодних праздников.",
-      "en": "Pattaya’s Walking Street drew heavy evening foot traffic again. Local businesses see it as an encouraging high-season start, while the durability of the recovery will depend on actual visitor spending and demand continuing after the New Year holidays.",
-      "th": "ถนนวอล์กกิงสตรีทพัทยากลับมาคึกคักด้วยผู้คนจำนวนมากในช่วงค่ำ ผู้ประกอบการมองว่าเป็นสัญญาณที่ดีของฤดูท่องเที่ยว แต่ความยั่งยืนของการฟื้นตัวจะขึ้นอยู่กับการใช้จ่ายจริงและความต้องการที่ต่อเนื่องหลังเทศกาลปีใหม่",
+      "when": "08.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-clears-homeless-belongings-blocking-sidewalk-near-thepprasit-road-market-574277",
+      "publishedAt": "2026-12-08",
+      "ru": "Муниципальные инспекторы Паттайи убрали вещи, перекрывавшие тротуар на Thepprasit Road возле рынка Klang Muang Buffalo. Городские службы координируют дальнейшую расчистку, чтобы вернуть пешеходам безопасный проход.",
+      "en": "Pattaya municipal officers removed belongings that were obstructing the pavement on Thepprasit Road near Klang Muang Buffalo Market. City agencies are coordinating further clearance to restore safe pedestrian access.",
+      "th": "เจ้าหน้าที่เทศกิจพัทยาเก็บสิ่งของที่กีดขวางทางเท้าบนถนนเทพประสิทธิ์ใกล้ตลาดกลางเมืองบัฟฟาโล และประสานหน่วยงานที่เกี่ยวข้องเพื่อดำเนินการเพิ่มเติมให้คนเดินเท้ากลับมาใช้ทางได้อย่างปลอดภัย",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-walking-street-comes-alive-but-can-the-high-season-revival-last-until-songkran-574055"
+        "https://www.pattayamail.com/news/pattaya-clears-homeless-belongings-blocking-sidewalk-near-thepprasit-road-market-574277"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-07T06:22:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-walking-street-comes-alive-but-can-the-high-season-revival-last-until-songkran-574055",
-        "summary": "Pattaya Mail displayed 1,512 views and 0 comments at observation time, compared with 1,226 views and 0 comments for the selected street-food debate. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-08T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-clears-homeless-belongings-blocking-sidewalk-near-thepprasit-road-market-574277",
+        "summary": "Pattaya Mail displayed 93 views and 0 comments at observation time, compared with 82 views and 0 comments for the selected Koh Larn safety report. These early same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "06.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-street-food-debate-grows-after-jomtien-fruit-vendors-face-fines-574038",
-      "publishedAt": "2026-12-06",
-      "ru": "После штрафов продавцам фруктов в Джомтьене возобновилась дискуссия о балансе между уличной торговлей и доступностью тротуаров. Материал отражает спор читателей и интересы обеих сторон; нового решения городских властей в нём не объявлено.",
-      "en": "Fines issued to fruit vendors in Jomtien have renewed debate over balancing street trade with accessible pavements. The report presents readers’ arguments and both sides of the issue; it does not announce a new city decision.",
-      "th": "กรณีผู้ค้าผลไม้ในจอมเทียนถูกปรับทำให้เกิดการถกเถียงอีกครั้งเรื่องสมดุลระหว่างการค้าริมทางกับการเปิดทางเท้าให้ประชาชนใช้ รายงานนำเสนอความเห็นของผู้อ่านและทั้งสองมุมมอง โดยยังไม่มีประกาศนโยบายใหม่จากเมือง",
+      "when": "08.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/safety-first-despite-easing-rain-pattaya-reminds-koh-larn-visitors-to-wear-life-jackets-574289",
+      "publishedAt": "2026-12-08",
+      "ru": "Туристическая полиция Паттайи напомнила пассажирам катеров на Ко Лан надевать спасательные жилеты на всём маршруте. Дожди ослабли, но ветер сохраняется, поэтому базовые меры морской безопасности остаются актуальными.",
+      "en": "Pattaya Tourist Police reminded passengers travelling by boat to Koh Larn to wear life jackets throughout the journey. Rain has eased, but windy conditions remain, so basic marine-safety precautions are still important.",
+      "th": "ตำรวจท่องเที่ยวพัทยาเตือนผู้โดยสารเรือไปเกาะล้านให้สวมเสื้อชูชีพตลอดการเดินทาง แม้ฝนจะเบาลงแต่ยังมีลมแรง จึงยังต้องให้ความสำคัญกับมาตรการความปลอดภัยทางทะเล",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-street-food-debate-grows-after-jomtien-fruit-vendors-face-fines-574038"
+        "https://www.pattayamail.com/latestnews/news/safety-first-despite-easing-rain-pattaya-reminds-koh-larn-visitors-to-wear-life-jackets-574289"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-07T06:22:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-street-food-debate-grows-after-jomtien-fruit-vendors-face-fines-574038",
-        "summary": "Pattaya Mail displayed 1,226 views and 0 comments at observation time, compared with 1,512 views and 0 comments for the selected Walking Street report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-08T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/safety-first-despite-easing-rain-pattaya-reminds-koh-larn-visitors-to-wear-life-jackets-574289",
+        "summary": "Pattaya Mail displayed 82 views and 0 comments at observation time, compared with 93 views and 0 comments for the selected footpath-clearance report. These early same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-profile-video-call-blackmail-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивый профиль и шантаж записью видеозвонка",
+        "en": "Fake profile and recorded video-call blackmail",
+        "th": "โปรไฟล์ปลอมและแบล็กเมลด้วยคลิปวิดีโอคอล"
+      },
+      "text": {
+        "ru": "8 декабря СМИ со ссылкой на киберполицию сообщили о расследовании группы, которая предположительно использовала фальшивые женские профили и заранее записанное видео, чтобы втянуть людей в интимные видеозвонки, тайно записать их и требовать деньги под угрозой рассылки материалов. Шесть подозреваемых задержаны; виновность устанавливает суд.",
+        "en": "On 8 December, media citing cyber police reported an investigation into a group allegedly using fake female profiles and prerecorded video to draw people into intimate video calls, secretly record them and demand money under threat of distribution. Six suspects were arrested; guilt is for the court to determine.",
+        "th": "วันที่ 8 ธันวาคม สื่อรายงานโดยอ้างตำรวจไซเบอร์ถึงการสอบสวนกลุ่มที่ถูกกล่าวหาว่าใช้โปรไฟล์ผู้หญิงปลอมและวิดีโอที่บันทึกไว้ล่วงหน้า ล่อลวงให้เหยื่อวิดีโอคอลเชิงส่วนตัว บันทึกภาพโดยไม่เปิดเผย และเรียกเงินโดยขู่ว่าจะเผยแพร่ มีผู้ต้องสงสัย 6 คนถูกจับกุม โดยศาลเป็นผู้ตัดสินความผิด"
+      },
+      "do": {
+        "ru": "Не переходите в интимный видеозвонок с новым знакомым и не платите шантажисту. Прекратите контакт, сохраните сообщения и адрес профиля, закройте доступ к списку друзей и обратитесь в киберполицию через официальный канал.",
+        "en": "Do not enter an intimate video call with a new contact or pay a blackmailer. Stop contact, preserve messages and the profile address, restrict access to your friends list and report through an official cyber-police channel.",
+        "th": "อย่าวิดีโอคอลเชิงส่วนตัวกับคนรู้จักใหม่และอย่าจ่ายเงินให้ผู้แบล็กเมล ให้หยุดติดต่อ เก็บข้อความกับที่อยู่โปรไฟล์ จำกัดการเข้าถึงรายชื่อเพื่อน และแจ้งตำรวจไซเบอร์ผ่านช่องทางทางการ"
+      },
+      "status": "reported-investigation",
+      "sources": [
+        "https://www.pattayamail.com/news/vietnamese-gang-used-fake-female-profiles-to-lure-men-into-video-call-blackmail-in-thailand-574293"
+      ],
+      "verifiedAt": "2026-12-08"
+    },
     {
       "id": "suspected-crypto-processing-network-pattaya-2026-11",
       "title": {
@@ -180,29 +203,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "fake-study-material-sales-thailand-2026-10",
-      "title": {
-        "ru": "Мошенники в учебных группах",
-        "en": "Scams in student groups",
-        "th": "มิจฉาชีพในกลุ่มเรียน"
-      },
-      "text": {
-        "ru": "26 октября официальный центр предупредил о дешёвых учебных материалах без доставки после оплаты.",
-        "en": "On 26 October, the official centre warned of cheap study materials not delivered after payment.",
-        "th": "26 ตุลาคม ศูนย์ทางการเตือนของเรียนราคาถูกที่ไม่ส่งหลังจ่ายเงิน"
-      },
-      "do": {
-        "ru": "Проверяйте продавца; платите с защитой покупателя.",
-        "en": "Check the seller; use buyer protection.",
-        "th": "ตรวจผู้ขายและใช้ระบบคุ้มครองผู้ซื้อ"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/study-guide/"
-      ],
-      "verifiedAt": "2026-10-27"
     },
     {
       "id": "fake-cib-asset-recovery-page-thailand-2026-10",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-07 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 1,512 views and 0 comments for the Walking Street report, and 1,226 views and 0 comments for the street-food debate. The MFA page displayed 22 views; Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The single anti-scam review found no distinct new official consumer-scam warning or sufficiently corroborated Pattaya investigation dated 6–7 December. The official Thai police dashboard showed continuing known schemes, while ThaiCERT updates concerned software vulnerabilities rather than a new consumer scam scheme; all 12 active cards and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-08 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 93 views and 0 comments for the footpath-clearance report, 82 views and 0 comments for the Koh Larn safety report, and 137 views and 0 comments for the WORPT report. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The anti-scam review added one reported investigation dated 8 December about fake female profiles, prerecorded video calls and blackmail; it omits unverified loss or revenue figures and does not presume guilt. The oldest active 27 October study-material card was retired to keep the 12-card limit; the other original verification dates are preserved. No Telegram sending."
 }
