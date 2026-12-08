@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-12-08",
+  "verifiedAt": "2026-12-09",
   "news": [
     {
       "category": "world",
-      "when": "07.12 · Мир",
-      "href": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
-      "publishedAt": "2026-12-07",
-      "ru": "Американские фондовые индексы снизились на фоне новых сомнений в окупаемости крупных вложений в искусственный интеллект. Акции Tesla упали после прекращения переговоров о возможном объединении со SpaceX, а Nvidia и сектор микрочипов также оказались под давлением.",
-      "en": "US stock indexes fell as investors renewed questions about returns on major artificial-intelligence spending. Tesla dropped after potential merger talks with SpaceX ended, while Nvidia and the wider chip sector also came under pressure.",
-      "th": "ดัชนีหุ้นสหรัฐปรับตัวลงท่ามกลางความกังวลอีกครั้งว่าการลงทุนขนาดใหญ่ในปัญญาประดิษฐ์จะให้ผลตอบแทนเพียงพอหรือไม่ หุ้น Tesla ร่วงหลังการเจรจาควบรวมกับ SpaceX ยุติลง ขณะที่ Nvidia และกลุ่มชิปก็ถูกกดดันเช่นกัน",
+      "when": "08.12 · Мир",
+      "href": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
+      "publishedAt": "2026-12-08",
+      "ru": "Производительность труда в США в третьем квартале выросла в пересчёте на год на 4,9% — заметно сильнее первоначальной оценки 3,6%. Затраты на единицу труда снизились на 2,0%, что ослабляет опасения, что рынок труда сам подталкивает инфляцию.",
+      "en": "US worker productivity rose at a 4.9% annualised rate in the third quarter, well above the initial 3.6% estimate. Unit labour costs fell 2.0%, easing concerns that the labour market itself is driving inflation.",
+      "th": "ผลิตภาพแรงงานสหรัฐในไตรมาส 3 เพิ่มขึ้นในอัตรารายปี 4.9% สูงกว่าประมาณการเดิมที่ 3.6% ขณะที่ต้นทุนแรงงานต่อหน่วยลดลง 2.0% ช่วยลดความกังวลว่าตลาดแรงงานกำลังผลักดันเงินเฟ้อ",
       "sources": [
-        "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/"
+        "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-08T06:41:00+07:00",
-        "sourceUrl": "https://www.reuters.com/business/sp-dow-futures-drift-investors-reassess-ai-trade-before-fed-meet-2026-12-07/",
-        "summary": "Reuters exposed no public view, share or comment totals. The market move received broad business coverage, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-09T06:21:00+07:00",
+        "sourceUrl": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
+        "summary": "Reuters exposed no public view, share or comment totals. The economic release had broad business relevance, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "08.12 · Таиланд",
+      "when": "09.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/daily",
-      "publishedAt": "2026-12-08",
-      "ru": "Метеорологический департамент Таиланда прогнозирует прохладное и туманное утро на севере, отдельные грозы на юге и волны около одного метра в Сиамском заливе и Андаманском море. Во время гроз волны могут превышать два метра; судам рекомендовано обходить такие районы.",
-      "en": "Thailand’s Meteorological Department forecasts a cool, foggy morning in the North, isolated thundershowers in the lower South and waves around one metre in the Gulf and Andaman Sea. Waves may exceed two metres in storms, and vessels should avoid those areas.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่าภาคเหนือจะมีอากาศเย็นและหมอกในตอนเช้า ภาคใต้ตอนล่างมีฝนฟ้าคะนองบางแห่ง ส่วนอ่าวไทยและทะเลอันดามันมีคลื่นประมาณ 1 เมตร และอาจสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง จึงควรหลีกเลี่ยงพื้นที่ดังกล่าว",
+      "publishedAt": "2026-12-09",
+      "ru": "Метеорологический департамент Таиланда предупреждает о грозах и порывистом ветре на северо-востоке, востоке и местами в центральных провинциях, включая Бангкок. В Сиамском заливе и Андаманском море волны во время гроз могут превышать два метра.",
+      "en": "Thailand’s Meteorological Department warns of thunderstorms and gusty winds in the Northeast, East and parts of the Central region, including Bangkok. Waves in the Gulf and Andaman Sea may exceed two metres during storms.",
+      "th": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองและลมกระโชกแรงในภาคตะวันออกเฉียงเหนือ ภาคตะวันออก และบางพื้นที่ของภาคกลางรวมถึงกรุงเทพฯ ส่วนอ่าวไทยและทะเลอันดามันอาจมีคลื่นสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง",
       "sources": [
         "https://www.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-08T06:41:00+07:00",
+        "observedAt": "2026-12-09T06:21:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
         "summary": "The official TMD forecast exposed no public engagement totals. It was selected for current-date nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "08.12 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thailand-launches-worpt-crypto-payment-app-for-international-tourists-574253",
-      "publishedAt": "2026-12-08",
-      "ru": "В Таиланде запущено приложение WORPT для туристов: поддерживаемые стейблкоины конвертируются в баты, а оплата проходит через Thai QR PromptPay без тайского банковского счёта. Сервис работает в регуляторной песочнице SEC и требует проверки личности и происхождения активов.",
-      "en": "Thailand has launched the WORPT app for tourists, converting supported stablecoins into baht for Thai QR PromptPay purchases without a Thai bank account. The service operates in the SEC’s regulatory sandbox and requires identity and asset-origin checks.",
-      "th": "ประเทศไทยเปิดตัวแอป WORPT สำหรับนักท่องเที่ยว โดยแปลงสเตเบิลคอยน์ที่รองรับเป็นเงินบาทเพื่อชำระผ่าน Thai QR PromptPay โดยไม่ต้องมีบัญชีธนาคารไทย บริการอยู่ภายใต้ Regulatory Sandbox ของ ก.ล.ต. และต้องตรวจสอบตัวตนกับที่มาของสินทรัพย์",
+      "when": "09.12 · Таиланд",
+      "href": "https://www.pattayamail.com/latestnews/news/thailands-ev-boom-masks-weak-consumer-spending-as-pickup-sales-continue-to-slide-574331",
+      "publishedAt": "2026-12-09",
+      "ru": "Продажи новых автомобилей в Таиланде за первые девять месяцев 2026 года выросли на 16%, а доля электромобилей достигла 31%. KKP Research связывает рост прежде всего со снижением цен и слабой покупательной способностью, тогда как продажи пикапов продолжают падать.",
+      "en": "Thailand’s new-vehicle sales rose 16% in the first nine months of 2026, while battery-electric vehicles reached a 31% share. KKP Research links the growth mainly to lower prices and fragile purchasing power as pickup sales continue to decline.",
+      "th": "ยอดขายรถใหม่ในไทยช่วง 9 เดือนแรกของปี 2569 เพิ่มขึ้น 16% ขณะที่รถยนต์ไฟฟ้าแบตเตอรี่มีส่วนแบ่ง 31% KKP Research มองว่าแรงหนุนหลักมาจากราคาที่ลดลงและกำลังซื้อที่ยังเปราะบาง ส่วนยอดขายรถกระบะยังลดลงต่อเนื่อง",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-launches-worpt-crypto-payment-app-for-international-tourists-574253"
+        "https://www.pattayamail.com/latestnews/news/thailands-ev-boom-masks-weak-consumer-spending-as-pickup-sales-continue-to-slide-574331"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-08T06:41:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-launches-worpt-crypto-payment-app-for-international-tourists-574253",
-        "summary": "Pattaya Mail displayed 137 views and 0 comments at observation time. The figure is comparable only with pages on the same publisher and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-09T06:21:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/thailands-ev-boom-masks-weak-consumer-spending-as-pickup-sales-continue-to-slide-574331",
+        "summary": "Pattaya Mail displayed 349 views and 0 comments at observation time. The figure is comparable only with pages on the same publisher and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "08.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-clears-homeless-belongings-blocking-sidewalk-near-thepprasit-road-market-574277",
-      "publishedAt": "2026-12-08",
-      "ru": "Муниципальные инспекторы Паттайи убрали вещи, перекрывавшие тротуар на Thepprasit Road возле рынка Klang Muang Buffalo. Городские службы координируют дальнейшую расчистку, чтобы вернуть пешеходам безопасный проход.",
-      "en": "Pattaya municipal officers removed belongings that were obstructing the pavement on Thepprasit Road near Klang Muang Buffalo Market. City agencies are coordinating further clearance to restore safe pedestrian access.",
-      "th": "เจ้าหน้าที่เทศกิจพัทยาเก็บสิ่งของที่กีดขวางทางเท้าบนถนนเทพประสิทธิ์ใกล้ตลาดกลางเมืองบัฟฟาโล และประสานหน่วยงานที่เกี่ยวข้องเพื่อดำเนินการเพิ่มเติมให้คนเดินเท้ากลับมาใช้ทางได้อย่างปลอดภัย",
+      "when": "09.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-upgrades-railway-road-with-new-led-streetlights-574346",
+      "publishedAt": "2026-12-09",
+      "ru": "Вдоль железнодорожной дороги в Паттайе меняют старые фонари и устанавливают дополнительные светодиодные опоры. Город рассчитывает улучшить ночную видимость и безопасность для водителей, мотоциклистов и жителей района.",
+      "en": "Pattaya is replacing old lamps and adding LED poles along the railway road. The city expects the work to improve night-time visibility and safety for drivers, motorcyclists and nearby residents.",
+      "th": "พัทยากำลังเปลี่ยนโคมไฟเดิมและติดตั้งเสาไฟ LED เพิ่มเติมตามแนวถนนเลียบทางรถไฟ เพื่อเพิ่มทัศนวิสัยและความปลอดภัยในเวลากลางคืนสำหรับผู้ขับขี่ ผู้ใช้รถจักรยานยนต์ และประชาชนในพื้นที่",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-clears-homeless-belongings-blocking-sidewalk-near-thepprasit-road-market-574277"
+        "https://www.pattayamail.com/news/pattaya-upgrades-railway-road-with-new-led-streetlights-574346"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-08T06:41:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-clears-homeless-belongings-blocking-sidewalk-near-thepprasit-road-market-574277",
-        "summary": "Pattaya Mail displayed 93 views and 0 comments at observation time, compared with 82 views and 0 comments for the selected Koh Larn safety report. These early same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-09T06:21:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-upgrades-railway-road-with-new-led-streetlights-574346",
+        "summary": "Pattaya Mail displayed 287 views and 0 comments at observation time, compared with 280 views and 0 comments for the selected Jomtien enforcement report. These early same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "08.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/safety-first-despite-easing-rain-pattaya-reminds-koh-larn-visitors-to-wear-life-jackets-574289",
-      "publishedAt": "2026-12-08",
-      "ru": "Туристическая полиция Паттайи напомнила пассажирам катеров на Ко Лан надевать спасательные жилеты на всём маршруте. Дожди ослабли, но ветер сохраняется, поэтому базовые меры морской безопасности остаются актуальными.",
-      "en": "Pattaya Tourist Police reminded passengers travelling by boat to Koh Larn to wear life jackets throughout the journey. Rain has eased, but windy conditions remain, so basic marine-safety precautions are still important.",
-      "th": "ตำรวจท่องเที่ยวพัทยาเตือนผู้โดยสารเรือไปเกาะล้านให้สวมเสื้อชูชีพตลอดการเดินทาง แม้ฝนจะเบาลงแต่ยังมีลมแรง จึงยังต้องให้ความสำคัญกับมาตรการความปลอดภัยทางทะเล",
+      "when": "09.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattayas-popular-fruit-trade-faces-jomtien-public-space-enforcement-574341",
+      "publishedAt": "2026-12-09",
+      "ru": "Муниципальные инспекторы Джомтьена оформили нарушения у продавцов, торговавших на общественной земле, и направили материалы для назначения штрафов. Проверка должна сохранить свободный доступ к дорогам и тротуарам, не запрещая уличную торговлю как таковую.",
+      "en": "Jomtien municipal officers recorded violations by vendors trading on public land and referred the cases for fines. The operation aims to keep roads and pavements accessible rather than prohibit street trade itself.",
+      "th": "เจ้าหน้าที่เทศกิจจอมเทียนบันทึกการกระทำผิดของผู้ค้าที่ขายสินค้าบนที่สาธารณะและส่งเรื่องเพื่อดำเนินการปรับ การตรวจครั้งนี้มุ่งรักษาทางสัญจรและทางเท้าให้ใช้งานได้ ไม่ได้เป็นการห้ามการค้าริมทางทั้งหมด",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/safety-first-despite-easing-rain-pattaya-reminds-koh-larn-visitors-to-wear-life-jackets-574289"
+        "https://www.pattayamail.com/news/pattayas-popular-fruit-trade-faces-jomtien-public-space-enforcement-574341"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-08T06:41:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/safety-first-despite-easing-rain-pattaya-reminds-koh-larn-visitors-to-wear-life-jackets-574289",
-        "summary": "Pattaya Mail displayed 82 views and 0 comments at observation time, compared with 93 views and 0 comments for the selected footpath-clearance report. These early same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-09T06:21:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattayas-popular-fruit-trade-faces-jomtien-public-space-enforcement-574341",
+        "summary": "Pattaya Mail displayed 280 views and 0 comments at observation time, compared with 287 views and 0 comments for the selected railway-road lighting report. These early same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-08 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 93 views and 0 comments for the footpath-clearance report, 82 views and 0 comments for the Koh Larn safety report, and 137 views and 0 comments for the WORPT report. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The anti-scam review added one reported investigation dated 8 December about fake female profiles, prerecorded video calls and blackmail; it omits unverified loss or revenue figures and does not presume guilt. The oldest active 27 October study-material card was retired to keep the 12-card limit; the other original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-09 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 349 views and 0 comments for the Thailand EV report, 287 views and 0 comments for the railway-road lighting report, and 280 views and 0 comments for the Jomtien public-space report at 06:21 Bangkok time. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The anti-scam review found no additional official warning or reliably attributed investigation dated 8–9 December that met the publication threshold; all 12 active cards and their original verification dates are preserved. No Telegram sending."
 }
