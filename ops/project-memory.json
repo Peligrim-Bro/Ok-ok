@@ -372,12 +372,12 @@
     },
     {
       "id": "khan-mascot-cutover",
-      "status": "needs_verification",
+      "status": "done",
       "tags": [
         "threads",
         "content"
       ],
-      "next": "29 original comics visually reviewed, unique source PNGs saved with immutable URLs. Prior objects/GIFs/IDs/text/times preserved; targeted tests and isolated deployment verification required. Refill automation updated without schedule change.",
+      "next": "Released4ff162303cf9e4ae30ba8c1769172af3136d4aa5 via isolated run48053525245 (success).29/29 Worker tests pass;29/29 immutable PNG URLs return200. Live /media-status confirms29 reviewed Khan comic images and5 unchanged GIFs through19Dec, queue active. Historical delivery-status is byte-object equivalent to before. Existing daily refill task updated without schedule change. First new comic is the normal8Dec19:00 slot; no historical repost or public test.",
       "sources": [
         "docs/KHAN_MASCOT.md",
         "docs/THREADS_BLOG_20261205.md"
