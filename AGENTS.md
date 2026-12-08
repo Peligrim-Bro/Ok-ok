@@ -6,6 +6,10 @@ Current rules consolidated on 2026-10-20. Later explicit owner decisions superse
 
 Перед подготовкой новых текстов для личного блога, Threads, NOMADARO, OK‑OK и Telegram прочитай [«Голос Хана»](docs/EDITORIAL_VOICE.md). Правила также описывают тон рабочего общения с Ханом.
 
+## Маскот и визуальный сюжет — 2026-12-08
+
+Для личного блога и Threads обязателен [рисованный Хан и стандарт сюжетных визуалов](docs/KHAN_MASCOT.md). Это действующее решение владельца: юмор, действие и реакция героя; спокойные открытки и фотореалистичные подмены маскота запрещены. Подходящие проверенные GIF сохраняются. Для всех материалов личного бренда используй один утверждённый образ; он не заменяет Оки и героев OFFSCRIPT.
+
 ## Owner lock — 2026-11-22
 
 - The advertising invitation/button «Заяви о себе» / «Get noticed» / «บอกให้โลกรู้» is removed. Do not restore it, the three-ad board, or the event board until the owner explicitly requests restoration. Older editorial instructions to preserve that invitation are superseded.

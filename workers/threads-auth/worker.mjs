@@ -49,6 +49,14 @@ export class ThreadsQueue {
         !post.imageUrl.startsWith("https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/"))) {
       return Response.json({ error: "Unreviewed or invalid image" }, { status: 400 });
     }
+    // Owner 8 Dec: story-led drawn Khan; reviewed GIFs retain their transport.
+    if (post.imageUrl && Date.parse(post.publishAt) >= Date.parse("2026-12-08T19:00:00+07:00") &&
+        (post.visualStyle !== "khan-comic-v1" || post.mascot !== "khan" ||
+         post.storyReviewed !== true || typeof post.storyBeat !== "string" ||
+         !post.storyBeat.trim() ||
+         !/^https:\/\/raw\.githubusercontent\.com\/Peligrim-Bro\/Ok-ok\/[^/]+\/media\/threads\/khan\/[^/?#]+\.(png|jpg|jpeg)$/.test(post.imageUrl))) {
+      return Response.json({ error: "Reviewed Khan comic story required" }, { status: 400 });
+    }
     const key = `post:${post.id}`;
     const previous = await this.storage.get(key);
     if (previous?.id) return Response.json(previous);
@@ -149,8 +157,9 @@ export default {
     const headers = { "Cache-Control": "no-store", "Referrer-Policy": "no-referrer" };
 
     if (request.method === "GET" && url.pathname === "/media-status") {
-      return Response.json({ visualRequired: true, queuePaused: POST_QUEUE_PAUSED, upcoming: (POST_QUEUE_PAUSED ? [] : queue).filter(p => Date.parse(p.publishAt) > Date.now()).map(p => ({
+      return Response.json({ visualRequired: true, imageStyle: "khan-comic-v1", mascot: "khan", queuePaused: POST_QUEUE_PAUSED, upcoming: (POST_QUEUE_PAUSED ? [] : queue).filter(p => Date.parse(p.publishAt) > Date.now()).map(p => ({
         id: p.id, publishAt: p.publishAt, attachment: p.imageUrl ? "IMAGE" : p.gifAttachment ? "GIF" : "TEXT",
+        visualStyle: p.visualStyle ?? null, mascot: p.mascot ?? null, storyReviewed: p.storyReviewed ?? false,
       })) }, { headers });
     }
 

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "decisions": [
     {
       "id": "hosting",
@@ -128,6 +128,21 @@
       "text": "Owner5Dec approved personal blog:strong/sometimes dark humor,adult life,Asia,AI,GIFs and genuine photos when available,gradual project integration. Minimum3/day and immediate launch test authorized. Supersedes queue pause and prior product quotas. Use existing Worker and task only.",
       "sources": [
         "docs/THREADS_BLOG_20261205.md"
+      ]
+    },
+    {
+      "id": "khan-mascot-story-visuals",
+      "status": "active",
+      "tags": [
+        "threads",
+        "content",
+        "brand"
+      ],
+      "text": "Owner8Dec approves drawn Khan as permanent personal-brand mascot: expressive adult comic, story/action/reaction and humor/absurdism. Replace all29 upcoming static images, preserve reviewed GIFs. No postcard/photorealistic substitutes. Apply across new personal-brand materials, preserve Oki/OFFSCRIPT/product identities. Sender gate and refill task enforce policy.",
+      "sources": [
+        "docs/KHAN_MASCOT.md",
+        "docs/EDITORIAL_VOICE.md",
+        "workers/threads-auth/worker.mjs"
       ]
     }
   ],
@@ -353,6 +368,19 @@
       "next": "5Dec verified42 future reviewed-media slots for6–19Dec; launch18118005136845313 GIF/mediaVerified:true. Quarter-hour cron restored by42e379ea, isolated deploy47542060682/version5f11b015 succeeded; live stock unchanged. Old5Dec12:30 pending preserved. Continue existing daily monitor; no refill needed. See docs/THREADS_BLOG_20261205.md.",
       "sources": [
         "docs/THREADS_MEDIA_TASK.md"
+      ]
+    },
+    {
+      "id": "khan-mascot-cutover",
+      "status": "needs_verification",
+      "tags": [
+        "threads",
+        "content"
+      ],
+      "next": "29 original comics visually reviewed, unique source PNGs saved with immutable URLs. Prior objects/GIFs/IDs/text/times preserved; targeted tests and isolated deployment verification required. Refill automation updated without schedule change.",
+      "sources": [
+        "docs/KHAN_MASCOT.md",
+        "docs/THREADS_BLOG_20261205.md"
       ]
     }
   ]

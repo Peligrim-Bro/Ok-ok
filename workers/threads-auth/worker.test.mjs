@@ -119,3 +119,38 @@ test('resumed personal-blog queue sends only due slot with its media',async()=>{
  assert.deepEqual(sent,[due]);
  const status=await(await active.fetch(new Request('https://worker/media-status'),env)).json();assert.equal(status.queuePaused,false);
 });
+
+const comic={...post,publishAt:'2026-12-08T19:00:00+07:00',imageUrl:'https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/examplecommit/media/threads/khan/story.png',visualStyle:'khan-comic-v1',mascot:'khan',storyReviewed:true,storyBeat:'Hero acts, obstacle appears, comic reaction.'};
+test('Khan cutover rejects legacy images and incomplete comic reviews before Meta calls',async()=>{
+ let calls=0;globalThis.fetch=async()=>{calls++;throw Error('Meta must not be called');};
+ const q=new ThreadsQueue({storage:storage()},{});
+ for(const patch of [{visualStyle:undefined},{mascot:undefined},{storyReviewed:false},{storyBeat:''},{storyBeat:42},{imageUrl:post.imageUrl},{imageUrl:comic.imageUrl+'?fake=1'}]){
+  const response=await q.fetch(req({...comic,...patch}));assert.equal(response.status,400,JSON.stringify(patch));
+ }
+ assert.equal(calls,0);
+});
+test('reviewed Khan story passes cutover and keeps media confirmation',async()=>{
+ let images=0;globalThis.fetch=async url=>{
+  if(url.includes('/me/threads?fields='))return Response.json({data:[]});
+  if(url.includes('fields=status'))return Response.json({status:'FINISHED'});
+  if(url.includes('threads_publish'))return Response.json({id:'comic-post'});
+  if(url.includes('fields=permalink'))return Response.json({permalink:'https://threads.net/comic',media_type:'IMAGE',media_url:'https://cdn.example/comic.png'});
+  images++;return Response.json({id:'comic-container'});
+ };
+ const q=new ThreadsQueue({storage:storage()},{});
+ const receipt=await(await q.fetch(req(comic))).json();assert.equal(receipt.id,'comic-post');assert.equal(receipt.mediaVerified,true);assert.equal(images,1);
+});
+test('reviewed GIF remains publishable after Khan cutover',async()=>{
+ globalThis.fetch=async url=>Response.json(url.includes('/me/threads?fields=')?{data:[]}:url.includes('fields=status')?{status:'FINISHED'}:url.includes('fields=permalink')?{permalink:'https://threads.net/reaction',gif_url:'https://cdn.example/reaction.gif'}:{id:'gif-post'});
+ const q=new ThreadsQueue({storage:storage()},{});
+ const receipt=await(await q.fetch(req({id:'later-gif',publishAt:comic.publishAt,text:'Reaction',gifAttachment:{provider:'GIPHY',gif_id:'abc'},gifReviewed:true,altText:'Reviewed reaction'}))).json();
+ assert.equal(receipt.attachment,'GIF');assert.equal(receipt.mediaVerified,true);
+});
+test('every post-cutover image is a distinct reviewed Khan comic story',()=>{
+ const queue=JSON.parse(readFileSync(new URL('./queue.json',import.meta.url),'utf8'));
+ const urls=new Set();
+ for(const p of queue.filter(p=>p.imageUrl&&Date.parse(p.publishAt)>=Date.parse(comic.publishAt))){
+  assert.equal(p.visualStyle,'khan-comic-v1',p.id);assert.equal(p.mascot,'khan',p.id);assert.equal(p.storyReviewed,true,p.id);assert.ok(p.storyBeat?.trim(),p.id);
+  assert.match(p.imageUrl,/\/media\/threads\/khan\/[^/]+\.png$/);assert.ok(!urls.has(p.imageUrl),p.id);urls.add(p.imageUrl);
+ }
+});
