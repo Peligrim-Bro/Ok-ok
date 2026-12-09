@@ -1,37 +1,37 @@
 {
-  "verifiedAt": "2026-12-09",
+  "verifiedAt": "2026-12-10",
   "news": [
     {
       "category": "world",
-      "when": "08.12 · Мир",
-      "href": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
-      "publishedAt": "2026-12-08",
-      "ru": "Производительность труда в США в третьем квартале выросла в пересчёте на год на 4,9% — заметно сильнее первоначальной оценки 3,6%. Затраты на единицу труда снизились на 2,0%, что ослабляет опасения, что рынок труда сам подталкивает инфляцию.",
-      "en": "US worker productivity rose at a 4.9% annualised rate in the third quarter, well above the initial 3.6% estimate. Unit labour costs fell 2.0%, easing concerns that the labour market itself is driving inflation.",
-      "th": "ผลิตภาพแรงงานสหรัฐในไตรมาส 3 เพิ่มขึ้นในอัตรารายปี 4.9% สูงกว่าประมาณการเดิมที่ 3.6% ขณะที่ต้นทุนแรงงานต่อหน่วยลดลง 2.0% ช่วยลดความกังวลว่าตลาดแรงงานกำลังผลักดันเงินเฟ้อ",
+      "when": "09.12 · Мир",
+      "href": "https://www.reuters.com/business/germany-targets-faster-rollout-autonomous-vehicles-with-draft-reforms-2026-12-09/",
+      "publishedAt": "2026-12-09",
+      "ru": "Германия подготовила реформу для ускоренного допуска автономных автомобилей. Проект вводит промежуточный коммерческий режим с сотрудниками безопасности и единое федеральное согласование через транспортное ведомство KBA.",
+      "en": "Germany has drafted reforms to speed up the approval of autonomous vehicles. The proposal adds an interim commercial phase with safety staff and a single federal approval route through transport authority KBA.",
+      "th": "เยอรมนีจัดทำร่างปฏิรูปเพื่อเร่งการอนุมัติรถยนต์ไร้คนขับ โดยเสนอช่วงทดลองเชิงพาณิชย์ที่มีเจ้าหน้าที่ความปลอดภัย และให้หน่วยงานขนส่ง KBA เป็นศูนย์กลางอนุมัติระดับประเทศ",
       "sources": [
-        "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/"
+        "https://www.reuters.com/business/germany-targets-faster-rollout-autonomous-vehicles-with-draft-reforms-2026-12-09/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-09T06:21:00+07:00",
-        "sourceUrl": "https://www.reuters.com/business/us-third-quarter-worker-productivity-revised-sharply-higher-2026-12-08/",
-        "summary": "Reuters exposed no public view, share or comment totals. The economic release had broad business relevance, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-10T06:50:00+07:00",
+        "sourceUrl": "https://www.reuters.com/business/germany-targets-faster-rollout-autonomous-vehicles-with-draft-reforms-2026-12-09/",
+        "summary": "Reuters exposed no public view, share or comment totals. The regulatory change had broad transport and technology relevance, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "09.12 · Таиланд",
+      "when": "10.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/daily",
-      "publishedAt": "2026-12-09",
-      "ru": "Метеорологический департамент Таиланда предупреждает о грозах и порывистом ветре на северо-востоке, востоке и местами в центральных провинциях, включая Бангкок. В Сиамском заливе и Андаманском море волны во время гроз могут превышать два метра.",
-      "en": "Thailand’s Meteorological Department warns of thunderstorms and gusty winds in the Northeast, East and parts of the Central region, including Bangkok. Waves in the Gulf and Andaman Sea may exceed two metres during storms.",
-      "th": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองและลมกระโชกแรงในภาคตะวันออกเฉียงเหนือ ภาคตะวันออก และบางพื้นที่ของภาคกลางรวมถึงกรุงเทพฯ ส่วนอ่าวไทยและทะเลอันดามันอาจมีคลื่นสูงกว่า 2 เมตรในบริเวณฝนฟ้าคะนอง",
+      "publishedAt": "2026-12-10",
+      "ru": "Метеорологический департамент Таиланда предупреждает о грозах и порывистом ветре на северо-востоке, востоке, в верхней части центрального региона и Бангкоке. Во время гроз волны в Сиамском заливе и Андаманском море могут превышать два метра.",
+      "en": "Thailand’s Meteorological Department warns of thunderstorms and gusty winds in the Northeast, East, upper Central region and Bangkok. Waves in the Gulf and Andaman Sea may exceed two metres during storms.",
+      "th": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองและลมกระโชกแรงในภาคตะวันออกเฉียงเหนือ ภาคตะวันออก ภาคกลางตอนบน และกรุงเทพฯ โดยบริเวณที่มีฝนฟ้าคะนองในอ่าวไทยและทะเลอันดามันอาจมีคลื่นสูงกว่า 2 เมตร",
       "sources": [
         "https://www.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-09T06:21:00+07:00",
+        "observedAt": "2026-12-10T06:50:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
         "summary": "The official TMD forecast exposed no public engagement totals. It was selected for current-date nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
@@ -39,52 +39,52 @@
     {
       "category": "thailand",
       "when": "09.12 · Таиланд",
-      "href": "https://www.pattayamail.com/latestnews/news/thailands-ev-boom-masks-weak-consumer-spending-as-pickup-sales-continue-to-slide-574331",
+      "href": "https://www.thailand.go.th/public/issue-focus-detail/cabinet-approves-thailands-bid-to-host-motogp-for-another-5-years",
       "publishedAt": "2026-12-09",
-      "ru": "Продажи новых автомобилей в Таиланде за первые девять месяцев 2026 года выросли на 16%, а доля электромобилей достигла 31%. KKP Research связывает рост прежде всего со снижением цен и слабой покупательной способностью, тогда как продажи пикапов продолжают падать.",
-      "en": "Thailand’s new-vehicle sales rose 16% in the first nine months of 2026, while battery-electric vehicles reached a 31% share. KKP Research links the growth mainly to lower prices and fragile purchasing power as pickup sales continue to decline.",
-      "th": "ยอดขายรถใหม่ในไทยช่วง 9 เดือนแรกของปี 2569 เพิ่มขึ้น 16% ขณะที่รถยนต์ไฟฟ้าแบตเตอรี่มีส่วนแบ่ง 31% KKP Research มองว่าแรงหนุนหลักมาจากราคาที่ลดลงและกำลังซื้อที่ยังเปราะบาง ส่วนยอดขายรถกระบะยังลดลงต่อเนื่อง",
+      "ru": "Кабинет министров одобрил заявку Таиланда на проведение этапа MotoGP ещё пять лет — с 2027 по 2031 год. На организацию предусмотрено до 3,99 млрд бат; власти рассчитывают поддержать спортивный туризм и связанные отрасли.",
+      "en": "Thailand’s Cabinet approved a bid to host MotoGP for five more years, from 2027 through 2031. Up to 3.99 billion baht is allocated for the event as the government seeks to support sports tourism and related industries.",
+      "th": "คณะรัฐมนตรีเห็นชอบให้ไทยเสนอตัวจัดการแข่งขัน MotoGP ต่ออีก 5 ปี ระหว่างปี 2570–2574 พร้อมกรอบงบประมาณไม่เกิน 3.99 พันล้านบาท เพื่อสนับสนุนการท่องเที่ยวเชิงกีฬาและธุรกิจที่เกี่ยวข้อง",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/thailands-ev-boom-masks-weak-consumer-spending-as-pickup-sales-continue-to-slide-574331"
+        "https://www.thailand.go.th/public/issue-focus-detail/cabinet-approves-thailands-bid-to-host-motogp-for-another-5-years"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-09T06:21:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/thailands-ev-boom-masks-weak-consumer-spending-as-pickup-sales-continue-to-slide-574331",
-        "summary": "Pattaya Mail displayed 349 views and 0 comments at observation time. The figure is comparable only with pages on the same publisher and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-10T06:50:00+07:00",
+        "sourceUrl": "https://www.thailand.go.th/public/issue-focus-detail/cabinet-approves-thailands-bid-to-host-motogp-for-another-5-years",
+        "summary": "Thailand.go.th displayed 2,970 views and 0 likes at observation time. The figures are comparable only within the government portal and do not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
       "when": "09.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-upgrades-railway-road-with-new-led-streetlights-574346",
+      "href": "https://www.pattayamail.com/news/steel-spills-across-highway-36-after-truck-collision-near-bira-circuit-off-pattaya-574363",
       "publishedAt": "2026-12-09",
-      "ru": "Вдоль железнодорожной дороги в Паттайе меняют старые фонари и устанавливают дополнительные светодиодные опоры. Город рассчитывает улучшить ночную видимость и безопасность для водителей, мотоциклистов и жителей района.",
-      "en": "Pattaya is replacing old lamps and adding LED poles along the railway road. The city expects the work to improve night-time visibility and safety for drivers, motorcyclists and nearby residents.",
-      "th": "พัทยากำลังเปลี่ยนโคมไฟเดิมและติดตั้งเสาไฟ LED เพิ่มเติมตามแนวถนนเลียบทางรถไฟ เพื่อเพิ่มทัศนวิสัยและความปลอดภัยในเวลากลางคืนสำหรับผู้ขับขี่ ผู้ใช้รถจักรยานยนต์ และประชาชนในพื้นที่",
+      "ru": "После столкновения грузовика и пикапа у разворота рядом с автодромом Bira Circuit стальные прутья рассыпались по шоссе №36. Движение в сторону Районга серьёзно замедлилось, пока дорожные службы убирали груз и освобождали полосы.",
+      "en": "Steel bars spilled across Highway 36 after a truck and pickup collided near the U-turn by Bira Circuit. Rayong-bound traffic slowed heavily while road crews removed the load and reopened the lanes.",
+      "th": "เหล็กเส้นกระจายเต็มทางหลวงหมายเลข 36 หลังรถบรรทุกชนกับรถกระบะใกล้จุดกลับรถบริเวณสนาม Bira Circuit ทำให้การจราจรมุ่งหน้าระยองติดขัดหนักระหว่างเจ้าหน้าที่เก็บกู้สิ่งของและเปิดช่องทาง",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-upgrades-railway-road-with-new-led-streetlights-574346"
+        "https://www.pattayamail.com/news/steel-spills-across-highway-36-after-truck-collision-near-bira-circuit-off-pattaya-574363"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-09T06:21:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-upgrades-railway-road-with-new-led-streetlights-574346",
-        "summary": "Pattaya Mail displayed 287 views and 0 comments at observation time, compared with 280 views and 0 comments for the selected Jomtien enforcement report. These early same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-10T06:50:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/steel-spills-across-highway-36-after-truck-collision-near-bira-circuit-off-pattaya-574363",
+        "summary": "Pattaya Mail displayed 1,802 views and 0 comments at observation time, compared with 3,017 views and 0 comments for the selected Bali Hai report. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
       "when": "09.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattayas-popular-fruit-trade-faces-jomtien-public-space-enforcement-574341",
+      "href": "https://www.pattayamail.com/news/pattaya-must-end-bali-hai-pier-speedboat-clashes-before-tourism-image-suffers-574360",
       "publishedAt": "2026-12-09",
-      "ru": "Муниципальные инспекторы Джомтьена оформили нарушения у продавцов, торговавших на общественной земле, и направили материалы для назначения штрафов. Проверка должна сохранить свободный доступ к дорогам и тротуарам, не запрещая уличную торговлю как таковую.",
-      "en": "Jomtien municipal officers recorded violations by vendors trading on public land and referred the cases for fines. The operation aims to keep roads and pavements accessible rather than prohibit street trade itself.",
-      "th": "เจ้าหน้าที่เทศกิจจอมเทียนบันทึกการกระทำผิดของผู้ค้าที่ขายสินค้าบนที่สาธารณะและส่งเรื่องเพื่อดำเนินการปรับ การตรวจครั้งนี้มุ่งรักษาทางสัญจรและทางเท้าให้ใช้งานได้ ไม่ได้เป็นการห้ามการค้าริมทางทั้งหมด",
+      "ru": "Pattaya Mail сообщил о видеозаписи конфликта между операторами скоростных катеров у пирса Бали Хай на глазах у туристов. Редакция призвала город проверить обстоятельства и усилить порядок на пирсе; ответственность участников официально не установлена.",
+      "en": "Pattaya Mail reported video footage of a confrontation between speedboat operators at Bali Hai Pier in front of tourists. Its editorial called for a city investigation and stronger pier management; no official finding of responsibility was reported.",
+      "th": "Pattaya Mail รายงานคลิปเหตุขัดแย้งระหว่างผู้ประกอบการเรือสปีดโบ๊ตที่ท่าเรือแหลมบาลีฮายต่อหน้านักท่องเที่ยว พร้อมเรียกร้องให้เมืองตรวจสอบข้อเท็จจริงและจัดระเบียบท่าเรือ โดยยังไม่มีข้อสรุปอย่างเป็นทางการว่าใครต้องรับผิดชอบ",
       "sources": [
-        "https://www.pattayamail.com/news/pattayas-popular-fruit-trade-faces-jomtien-public-space-enforcement-574341"
+        "https://www.pattayamail.com/news/pattaya-must-end-bali-hai-pier-speedboat-clashes-before-tourism-image-suffers-574360"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-09T06:21:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattayas-popular-fruit-trade-faces-jomtien-public-space-enforcement-574341",
-        "summary": "Pattaya Mail displayed 280 views and 0 comments at observation time, compared with 287 views and 0 comments for the selected railway-road lighting report. These early same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-10T06:50:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-must-end-bali-hai-pier-speedboat-clashes-before-tourism-image-suffers-574360",
+        "summary": "Pattaya Mail displayed 3,017 views and 0 comments at observation time, compared with 1,802 views and 0 comments for the selected Highway 36 report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-09 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 349 views and 0 comments for the Thailand EV report, 287 views and 0 comments for the railway-road lighting report, and 280 views and 0 comments for the Jomtien public-space report at 06:21 Bangkok time. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The anti-scam review found no additional official warning or reliably attributed investigation dated 8–9 December that met the publication threshold; all 12 active cards and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-10 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Thailand.go.th displayed 2,970 views and 0 likes for the MotoGP report; Pattaya Mail displayed 1,802 views and 0 comments for the Highway 36 report and 3,017 views and 0 comments for the Bali Hai report at 06:50 Bangkok time. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The anti-scam review found no additional official warning or reliably attributed investigation dated 9–10 December that met the publication threshold; all 12 active cards and their original verification dates are preserved. No Telegram sending."
 }
