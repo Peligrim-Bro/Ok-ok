@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-09",
   "decisions": [
     {
       "id": "hosting",
@@ -140,7 +140,7 @@
       "tags": [
         "channel"
       ],
-      "next": "7 Dec continuation: reviewed the stale channel-style exact count and updated it from 170 to the actual 206 entries; content/media unchanged. Synchronize PR #147 with fresh main, require green native build, full browser/payment checks and three Lighthouse audits, then merge and verify exact production deploy. Runtime delivery remains unknown until the expected numeric chat_id and positive message_id are observed.",
+      "next": "9 Dec lightweight check found four complete days through 12 Dec. Twelve reviewed entries and distinct media now prepare only 13–15 Dec: nine ordinary posts and Oki comics #55–57. Require ready:true offline audit, unchanged 33 MB gate, queue/payment tests, full browser suite and three Lighthouse audits in one PR; merge only green and verify exact live commit. Runtime delivery remains unknown until the expected numeric chat_id and positive message_id are observed.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
@@ -157,7 +157,8 @@
         "docs/CHANNEL_BUFFER_20261127.md",
         "docs/CHANNEL_BUFFER_20261130.md",
         "docs/CHANNEL_BUFFER_20261203.md",
-        "docs/CHANNEL_BUFFER_20261206.md"
+        "docs/CHANNEL_BUFFER_20261206.md",
+        "docs/CHANNEL_BUFFER_20261209.md"
       ]
     },
     {
