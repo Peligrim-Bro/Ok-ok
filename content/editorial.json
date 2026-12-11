@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-10",
+  "verifiedAt": "2026-12-11",
   "news": [
     {
       "category": "world",
-      "when": "09.12 · Мир",
-      "href": "https://www.reuters.com/business/germany-targets-faster-rollout-autonomous-vehicles-with-draft-reforms-2026-12-09/",
-      "publishedAt": "2026-12-09",
-      "ru": "Германия подготовила реформу для ускоренного допуска автономных автомобилей. Проект вводит промежуточный коммерческий режим с сотрудниками безопасности и единое федеральное согласование через транспортное ведомство KBA.",
-      "en": "Germany has drafted reforms to speed up the approval of autonomous vehicles. The proposal adds an interim commercial phase with safety staff and a single federal approval route through transport authority KBA.",
-      "th": "เยอรมนีจัดทำร่างปฏิรูปเพื่อเร่งการอนุมัติรถยนต์ไร้คนขับ โดยเสนอช่วงทดลองเชิงพาณิชย์ที่มีเจ้าหน้าที่ความปลอดภัย และให้หน่วยงานขนส่ง KBA เป็นศูนย์กลางอนุมัติระดับประเทศ",
+      "when": "10.12 · Мир",
+      "href": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/",
+      "publishedAt": "2026-12-10",
+      "ru": "Британский Институт безопасности ИИ представил первые проекты добровольных стандартов для наиболее продвинутых моделей. Они охватывают обнаружение сбоев и вмешательство человека, прозрачность развития систем и документирование рисков.",
+      "en": "Britain’s AI Security Institute released its first draft voluntary standards for the most advanced models. They cover detecting failures and enabling human intervention, transparency about system development and documenting risks.",
+      "th": "สถาบันความปลอดภัย AI ของสหราชอาณาจักรเผยร่างมาตรฐานสมัครใจชุดแรกสำหรับโมเดลขั้นสูง ครอบคลุมการตรวจจับความผิดพลาดและการแทรกแซงของมนุษย์ ความโปร่งใสในการพัฒนาระบบ และการบันทึกความเสี่ยง",
       "sources": [
-        "https://www.reuters.com/business/germany-targets-faster-rollout-autonomous-vehicles-with-draft-reforms-2026-12-09/"
+        "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-10T06:50:00+07:00",
-        "sourceUrl": "https://www.reuters.com/business/germany-targets-faster-rollout-autonomous-vehicles-with-draft-reforms-2026-12-09/",
-        "summary": "Reuters exposed no public view, share or comment totals. The regulatory change had broad transport and technology relevance, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-11T06:58:00+07:00",
+        "sourceUrl": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/",
+        "summary": "Reuters exposed no public view, share or comment totals. The standards had broad international policy and technology relevance, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
       "when": "10.12 · Таиланд",
-      "href": "https://www.tmd.go.th/en/forecast/daily",
+      "href": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%9B%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%99-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-10-11-%E0%B8%98%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B8%89%E0%B8%9A%E0%B8%9A%E0%B8%97-7-344-2570",
       "publishedAt": "2026-12-10",
-      "ru": "Метеорологический департамент Таиланда предупреждает о грозах и порывистом ветре на северо-востоке, востоке, в верхней части центрального региона и Бангкоке. Во время гроз волны в Сиамском заливе и Андаманском море могут превышать два метра.",
-      "en": "Thailand’s Meteorological Department warns of thunderstorms and gusty winds in the Northeast, East, upper Central region and Bangkok. Waves in the Gulf and Andaman Sea may exceed two metres during storms.",
-      "th": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองและลมกระโชกแรงในภาคตะวันออกเฉียงเหนือ ภาคตะวันออก ภาคกลางตอนบน และกรุงเทพฯ โดยบริเวณที่มีฝนฟ้าคะนองในอ่าวไทยและทะเลอันดามันอาจมีคลื่นสูงกว่า 2 เมตร",
+      "ru": "Метеорологический департамент предупреждает 10–11 декабря о грозах и порывистом ветре в верхней части Таиланда. С 12 по 15 декабря на нижнем юге ожидаются местами сильные дожди с риском внезапных паводков, разливов и оползней.",
+      "en": "Thailand’s Meteorological Department warns of thunderstorms and gusty winds across upper Thailand on 10–11 December. From 12–15 December, isolated heavy rain in the lower South may bring flash floods, overflows and landslides.",
+      "th": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองและลมกระโชกแรงในประเทศไทยตอนบนช่วงวันที่ 10–11 ธันวาคม และช่วงวันที่ 12–15 ธันวาคม ภาคใต้ตอนล่างอาจมีฝนตกหนักบางแห่ง เสี่ยงน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม",
       "sources": [
-        "https://www.tmd.go.th/en/forecast/daily"
+        "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%9B%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%99-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-10-11-%E0%B8%98%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B8%89%E0%B8%9A%E0%B8%9A%E0%B8%97-7-344-2570"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-10T06:50:00+07:00",
-        "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
-        "summary": "The official TMD forecast exposed no public engagement totals. It was selected for current-date nationwide safety relevance; no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-11T06:58:00+07:00",
+        "sourceUrl": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%9B%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%99-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-10-11-%E0%B8%98%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B8%89%E0%B8%9A%E0%B8%9A%E0%B8%97-7-344-2570",
+        "summary": "The official TMD advisory exposed no public engagement totals. It was selected for immediate nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "09.12 · Таиланд",
-      "href": "https://www.thailand.go.th/public/issue-focus-detail/cabinet-approves-thailands-bid-to-host-motogp-for-another-5-years",
-      "publishedAt": "2026-12-09",
-      "ru": "Кабинет министров одобрил заявку Таиланда на проведение этапа MotoGP ещё пять лет — с 2027 по 2031 год. На организацию предусмотрено до 3,99 млрд бат; власти рассчитывают поддержать спортивный туризм и связанные отрасли.",
-      "en": "Thailand’s Cabinet approved a bid to host MotoGP for five more years, from 2027 through 2031. Up to 3.99 billion baht is allocated for the event as the government seeks to support sports tourism and related industries.",
-      "th": "คณะรัฐมนตรีเห็นชอบให้ไทยเสนอตัวจัดการแข่งขัน MotoGP ต่ออีก 5 ปี ระหว่างปี 2570–2574 พร้อมกรอบงบประมาณไม่เกิน 3.99 พันล้านบาท เพื่อสนับสนุนการท่องเที่ยวเชิงกีฬาและธุรกิจที่เกี่ยวข้อง",
+      "when": "10.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thai-cyber-police-and-uk-agency-discuss-joint-action-against-online-fraud-574493",
+      "publishedAt": "2026-12-10",
+      "ru": "Киберполиция Таиланда и Национальное агентство по борьбе с преступностью Великобритании обсудили обмен данными и совместные меры против онлайн-мошенничества. Отдельно стороны затронули подмену госслужащих и проверку официальных документов.",
+      "en": "Thailand’s cyber police and the UK National Crime Agency discussed intelligence sharing and joint measures against online fraud. The talks also covered government-official impersonation and verification of official documents.",
+      "th": "ตำรวจไซเบอร์ไทยและสำนักงานอาชญากรรมแห่งชาติสหราชอาณาจักรหารือการแลกเปลี่ยนข่าวกรองและความร่วมมือต่อต้านการฉ้อโกงออนไลน์ รวมถึงการแอบอ้างเจ้าหน้าที่รัฐและการตรวจสอบเอกสารทางการ",
       "sources": [
-        "https://www.thailand.go.th/public/issue-focus-detail/cabinet-approves-thailands-bid-to-host-motogp-for-another-5-years"
+        "https://www.pattayamail.com/thailandnews/thai-cyber-police-and-uk-agency-discuss-joint-action-against-online-fraud-574493"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-10T06:50:00+07:00",
-        "sourceUrl": "https://www.thailand.go.th/public/issue-focus-detail/cabinet-approves-thailands-bid-to-host-motogp-for-another-5-years",
-        "summary": "Thailand.go.th displayed 2,970 views and 0 likes at observation time. The figures are comparable only within the government portal and do not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-11T06:58:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thai-cyber-police-and-uk-agency-discuss-joint-action-against-online-fraud-574493",
+        "summary": "Pattaya Mail displayed 29 views and 0 comments at observation time. The early same-site counter is not comparable with official-source pages and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "09.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/steel-spills-across-highway-36-after-truck-collision-near-bira-circuit-off-pattaya-574363",
-      "publishedAt": "2026-12-09",
-      "ru": "После столкновения грузовика и пикапа у разворота рядом с автодромом Bira Circuit стальные прутья рассыпались по шоссе №36. Движение в сторону Районга серьёзно замедлилось, пока дорожные службы убирали груз и освобождали полосы.",
-      "en": "Steel bars spilled across Highway 36 after a truck and pickup collided near the U-turn by Bira Circuit. Rayong-bound traffic slowed heavily while road crews removed the load and reopened the lanes.",
-      "th": "เหล็กเส้นกระจายเต็มทางหลวงหมายเลข 36 หลังรถบรรทุกชนกับรถกระบะใกล้จุดกลับรถบริเวณสนาม Bira Circuit ทำให้การจราจรมุ่งหน้าระยองติดขัดหนักระหว่างเจ้าหน้าที่เก็บกู้สิ่งของและเปิดช่องทาง",
+      "when": "11.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/tomorrowland-brings-24-hour-access-controls-to-east-pattaya-residents-offered-vehicle-stickers-574627",
+      "publishedAt": "2026-12-11",
+      "ru": "В районе Khao Mai Kaew на время Tomorrowland с 11 по 13 декабря круглосуточно работают временные дорожные КПП. Местным жителям выдают пропуска для машин; шоссе 36 и участок дороги 3240 остаются открытыми, но возможны заторы.",
+      "en": "Temporary road checkpoints in Khao Mai Kaew will operate around the clock from 11–13 December during Tomorrowland. Residents can obtain vehicle stickers; Highway 36 and part of Route 3240 remain open, though congestion is possible.",
+      "th": "พื้นที่เขาไม้แก้วตั้งจุดตรวจการเดินทางตลอด 24 ชั่วโมงระหว่างวันที่ 11–13 ธันวาคม ช่วงงาน Tomorrowland โดยประชาชนในพื้นที่ขอสติกเกอร์รถได้ ส่วนทางหลวง 36 และถนน 3240 บางช่วงยังเปิดตามปกติ แต่อาจมีการจราจรหนาแน่น",
       "sources": [
-        "https://www.pattayamail.com/news/steel-spills-across-highway-36-after-truck-collision-near-bira-circuit-off-pattaya-574363"
+        "https://www.pattayamail.com/latestnews/news/tomorrowland-brings-24-hour-access-controls-to-east-pattaya-residents-offered-vehicle-stickers-574627"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-10T06:50:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/steel-spills-across-highway-36-after-truck-collision-near-bira-circuit-off-pattaya-574363",
-        "summary": "Pattaya Mail displayed 1,802 views and 0 comments at observation time, compared with 3,017 views and 0 comments for the selected Bali Hai report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-11T06:58:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/tomorrowland-brings-24-hour-access-controls-to-east-pattaya-residents-offered-vehicle-stickers-574627",
+        "summary": "Pattaya Mail displayed 280 views and 0 comments at observation time, compared with 233 views and 0 comments for the selected Koh Larn bridge report. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "09.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-must-end-bali-hai-pier-speedboat-clashes-before-tourism-image-suffers-574360",
-      "publishedAt": "2026-12-09",
-      "ru": "Pattaya Mail сообщил о видеозаписи конфликта между операторами скоростных катеров у пирса Бали Хай на глазах у туристов. Редакция призвала город проверить обстоятельства и усилить порядок на пирсе; ответственность участников официально не установлена.",
-      "en": "Pattaya Mail reported video footage of a confrontation between speedboat operators at Bali Hai Pier in front of tourists. Its editorial called for a city investigation and stronger pier management; no official finding of responsibility was reported.",
-      "th": "Pattaya Mail รายงานคลิปเหตุขัดแย้งระหว่างผู้ประกอบการเรือสปีดโบ๊ตที่ท่าเรือแหลมบาลีฮายต่อหน้านักท่องเที่ยว พร้อมเรียกร้องให้เมืองตรวจสอบข้อเท็จจริงและจัดระเบียบท่าเรือ โดยยังไม่มีข้อสรุปอย่างเป็นทางการว่าใครต้องรับผิดชอบ",
+      "when": "11.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/koh-larn-closes-tawaen-beach-bridge-to-all-vehicles-during-repairs-574594",
+      "publishedAt": "2026-12-11",
+      "ru": "На Ко Лане мост у пляжа Таваен закрыт для всех транспортных средств с 10 декабря до завершения ремонта. Власти просят жителей и туристов выбирать другой маршрут; за нарушение временного запрета предусмотрен штраф.",
+      "en": "The bridge at Tawaen Beach on Koh Larn is closed to all vehicles from 10 December until repairs are completed. Authorities ask residents and visitors to use another route; violating the temporary ban may result in a fine.",
+      "th": "สะพานบริเวณหาดตาแหวน เกาะล้าน ปิดไม่ให้รถทุกชนิดเข้าใช้ตั้งแต่วันที่ 10 ธันวาคมจนกว่างานซ่อมจะเสร็จ เจ้าหน้าที่ขอให้ประชาชนและนักท่องเที่ยวใช้เส้นทางอื่น และผู้ฝ่าฝืนอาจถูกปรับ",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-must-end-bali-hai-pier-speedboat-clashes-before-tourism-image-suffers-574360"
+        "https://www.pattayamail.com/latestnews/news/koh-larn-closes-tawaen-beach-bridge-to-all-vehicles-during-repairs-574594"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-10T06:50:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-must-end-bali-hai-pier-speedboat-clashes-before-tourism-image-suffers-574360",
-        "summary": "Pattaya Mail displayed 3,017 views and 0 comments at observation time, compared with 1,802 views and 0 comments for the selected Highway 36 report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-11T06:58:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/koh-larn-closes-tawaen-beach-bridge-to-all-vehicles-during-repairs-574594",
+        "summary": "Pattaya Mail displayed 233 views and 0 comments at observation time, compared with 280 views and 0 comments for the selected Khao Mai Kaew traffic report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-cyber-police-tiktok-thailand-2026-12",
+      "title": {
+        "ru": "Поддельный TikTok-аккаунт киберполиции",
+        "en": "Fake cyber-police TikTok account",
+        "th": "บัญชี TikTok ปลอมแอบอ้างตำรวจไซเบอร์"
+      },
+      "text": {
+        "ru": "10 декабря Центр противодействия фейковым новостям сообщил о TikTok-аккаунте, который выдаёт себя за киберполицию. Королевская полиция Таиланда подтвердила, что Бюро расследования киберпреступлений не связано с этим каналом.",
+        "en": "On 10 December, Thailand’s Anti-Fake News Center warned about a TikTok account impersonating cyber police. The Royal Thai Police confirmed that the Cyber Crime Investigation Bureau is not connected with the channel.",
+        "th": "วันที่ 10 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนบัญชี TikTok ที่แอบอ้างเป็นตำรวจไซเบอร์ โดยสำนักงานตำรวจแห่งชาติยืนยันว่า กองบัญชาการตำรวจสืบสวนสอบสวนอาชญากรรมทางเทคโนโลยีไม่มีส่วนเกี่ยวข้องกับช่องดังกล่าว"
+      },
+      "do": {
+        "ru": "Не подписывайтесь и не выполняйте инструкции аккаунта до проверки через официальный сайт полиции. Не передавайте личные данные и коды, не переводите деньги; при ущербе обращайтесь в AOC 1441.",
+        "en": "Do not follow the account or act on its instructions before checking an official police website. Do not share personal data or codes or transfer money; if harmed, contact AOC 1441.",
+        "th": "อย่ากดติดตามหรือทำตามคำสั่งของบัญชีก่อนตรวจสอบผ่านเว็บไซต์ตำรวจทางการ อย่าให้ข้อมูลส่วนตัวหรือรหัส และอย่าโอนเงิน หากเสียหายให้ติดต่อ AOC 1441"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/tiktok-channel/"
+      ],
+      "verifiedAt": "2026-12-10"
+    },
     {
       "id": "fake-profile-video-call-blackmail-thailand-2026-12",
       "title": {
@@ -203,29 +226,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "fake-cib-asset-recovery-page-thailand-2026-10",
-      "title": {
-        "ru": "Фальшивая страница возврата активов CIB",
-        "en": "Fake CIB asset-recovery page",
-        "th": "เพจปลอมอ้าง CIB ติดตามคืนทรัพย์สิน"
-      },
-      "text": {
-        "ru": "27 октября официальный центр сообщил: страница возврата активов от имени CIB не принадлежит полиции и выманивает данные или деньги.",
-        "en": "On 27 October, the official centre said a CIB asset-recovery page is not a police channel and seeks data or money.",
-        "th": "27 ตุลาคม ศูนย์ทางการยืนยันว่าเพจอ้าง CIB คืนทรัพย์สินไม่ใช่ตำรวจ และหลอกข้อมูลหรือเงิน"
-      },
-      "do": {
-        "ru": "Проверяйте официальные каналы полиции и CIB; не передавайте данные и не платите за возврат.",
-        "en": "Check official police and CIB channels; do not share data or pay recovery fees.",
-        "th": "ตรวจช่องทางตำรวจและ CIB ทางการ อย่าให้ข้อมูลหรือจ่ายค่าติดตามทรัพย์สิน"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/asset-restitution-coordination-center/"
-      ],
-      "verifiedAt": "2026-10-28"
     },
     {
       "id": "fake-paotang-giveaway-thailand-2026-10",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-10 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Thailand.go.th displayed 2,970 views and 0 likes for the MotoGP report; Pattaya Mail displayed 1,802 views and 0 comments for the Highway 36 report and 3,017 views and 0 comments for the Bali Hai report at 06:50 Bangkok time. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. The anti-scam review found no additional official warning or reliably attributed investigation dated 9–10 December that met the publication threshold; all 12 active cards and their original verification dates are preserved. No Telegram sending."
+  "selection": "Reviewed 2026-12-11 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 29 views and 0 comments for the Thailand cyber-cooperation report, 280 views and 0 comments for the Khao Mai Kaew traffic report, and 233 views and 0 comments for the Koh Larn bridge report at 06:58 Bangkok time. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 10 December was added for a fake cyber-police TikTok account; the oldest overlapping October impersonation warning left the 12-card active set with its original date unchanged elsewhere. No Telegram sending."
 }
