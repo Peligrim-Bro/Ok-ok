@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-11",
+  "verifiedAt": "2026-12-12",
   "news": [
     {
       "category": "world",
-      "when": "10.12 · Мир",
-      "href": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/",
-      "publishedAt": "2026-12-10",
-      "ru": "Британский Институт безопасности ИИ представил первые проекты добровольных стандартов для наиболее продвинутых моделей. Они охватывают обнаружение сбоев и вмешательство человека, прозрачность развития систем и документирование рисков.",
-      "en": "Britain’s AI Security Institute released its first draft voluntary standards for the most advanced models. They cover detecting failures and enabling human intervention, transparency about system development and documenting risks.",
-      "th": "สถาบันความปลอดภัย AI ของสหราชอาณาจักรเผยร่างมาตรฐานสมัครใจชุดแรกสำหรับโมเดลขั้นสูง ครอบคลุมการตรวจจับความผิดพลาดและการแทรกแซงของมนุษย์ ความโปร่งใสในการพัฒนาระบบ และการบันทึกความเสี่ยง",
+      "when": "11.12 · Мир",
+      "href": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+      "publishedAt": "2026-12-11",
+      "ru": "Космический телескоп NASA Nancy Grace Roman прибыл на рабочую орбиту вокруг точки Лагранжа L2 после успешного шестисекундного манёвра. Запаса топлива может хватить более чем на два десятилетия работы при исправном аппарате и продлении миссии.",
+      "en": "NASA’s Nancy Grace Roman Space Telescope reached its operating orbit around the Sun–Earth L2 point after a successful six-second insertion burn. Its remaining fuel could support more than two decades of work if the spacecraft stays healthy and the mission is extended.",
+      "th": "กล้องโทรทรรศน์อวกาศ Nancy Grace Roman ของ NASA เข้าสู่วงโคจรปฏิบัติงานรอบจุดลากร็องจ์ L2 หลังการจุดเครื่องยนต์นาน 6 วินาที โดยเชื้อเพลิงที่เหลืออาจรองรับการทำงานได้นานกว่า 20 ปี หากยานยังทำงานปกติและมีการขยายภารกิจ",
       "sources": [
-        "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/"
+        "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-11T06:58:00+07:00",
-        "sourceUrl": "https://www.reuters.com/world/britain-publishes-draft-ai-safety-standards-before-g20-talks-2026-12-10/",
-        "summary": "Reuters exposed no public view, share or comment totals. The standards had broad international policy and technology relevance, but no directly comparable cross-outlet engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-12T06:56:00+07:00",
+        "sourceUrl": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
+        "summary": "NASA exposed no public view, share or comment totals. The mission milestone has broad international science relevance, but no comparable public engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "10.12 · Таиланд",
-      "href": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%9B%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%99-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-10-11-%E0%B8%98%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B8%89%E0%B8%9A%E0%B8%9A%E0%B8%97-7-344-2570",
-      "publishedAt": "2026-12-10",
-      "ru": "Метеорологический департамент предупреждает 10–11 декабря о грозах и порывистом ветре в верхней части Таиланда. С 12 по 15 декабря на нижнем юге ожидаются местами сильные дожди с риском внезапных паводков, разливов и оползней.",
-      "en": "Thailand’s Meteorological Department warns of thunderstorms and gusty winds across upper Thailand on 10–11 December. From 12–15 December, isolated heavy rain in the lower South may bring flash floods, overflows and landslides.",
-      "th": "กรมอุตุนิยมวิทยาเตือนฝนฟ้าคะนองและลมกระโชกแรงในประเทศไทยตอนบนช่วงวันที่ 10–11 ธันวาคม และช่วงวันที่ 12–15 ธันวาคม ภาคใต้ตอนล่างอาจมีฝนตกหนักบางแห่ง เสี่ยงน้ำท่วมฉับพลัน น้ำล้นตลิ่ง และดินถล่ม",
+      "when": "12.12 · Таиланд",
+      "href": "https://www.tmd.go.th/en/forecast/daily",
+      "publishedAt": "2026-12-12",
+      "ru": "Метеорологический департамент Таиланда прогнозирует местами сильные дожди на нижнем юге и грозы в отдельных районах страны. Судам в Сиамском заливе и Андаманском море рекомендуют соблюдать осторожность и обходить грозовые зоны.",
+      "en": "Thailand’s Meteorological Department forecasts isolated heavy rain in the lower South and scattered thunderstorms in parts of the country. Vessels in the Gulf of Thailand and Andaman Sea are advised to proceed cautiously and avoid storms.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่าภาคใต้ตอนล่างจะมีฝนตกหนักบางแห่ง และหลายพื้นที่ของประเทศมีฝนฟ้าคะนอง ขอให้เรือในอ่าวไทยและทะเลอันดามันเดินเรือด้วยความระมัดระวังและหลีกเลี่ยงบริเวณที่มีพายุฝน",
       "sources": [
-        "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%9B%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%99-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-10-11-%E0%B8%98%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B8%89%E0%B8%9A%E0%B8%9A%E0%B8%97-7-344-2570"
+        "https://www.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-11T06:58:00+07:00",
-        "sourceUrl": "https://www.tmd.go.th/warning-and-events/warning-storm/%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8%E0%B9%81%E0%B8%9B%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%A7%E0%B8%99%E0%B8%9A%E0%B8%A3%E0%B9%80%E0%B8%A7%E0%B8%93%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%95%E0%B8%AD%E0%B8%99%E0%B8%9A%E0%B8%99-%E0%B8%A1%E0%B8%9C%E0%B8%A5%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%97%E0%B8%9A%E0%B9%83%E0%B8%99%E0%B8%8A%E0%B8%A7%E0%B8%87%E0%B8%A7%E0%B8%99%E0%B8%97-10-11-%E0%B8%98%E0%B8%99%E0%B8%A7%E0%B8%B2%E0%B8%84%E0%B8%A1-2569-%E0%B8%89%E0%B8%9A%E0%B8%9A%E0%B8%97-7-344-2570",
-        "summary": "The official TMD advisory exposed no public engagement totals. It was selected for immediate nationwide safety relevance; no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-12T06:56:00+07:00",
+        "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
+        "summary": "The official TMD forecast exposed no public engagement totals. It was selected for immediate nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "10.12 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thai-cyber-police-and-uk-agency-discuss-joint-action-against-online-fraud-574493",
-      "publishedAt": "2026-12-10",
-      "ru": "Киберполиция Таиланда и Национальное агентство по борьбе с преступностью Великобритании обсудили обмен данными и совместные меры против онлайн-мошенничества. Отдельно стороны затронули подмену госслужащих и проверку официальных документов.",
-      "en": "Thailand’s cyber police and the UK National Crime Agency discussed intelligence sharing and joint measures against online fraud. The talks also covered government-official impersonation and verification of official documents.",
-      "th": "ตำรวจไซเบอร์ไทยและสำนักงานอาชญากรรมแห่งชาติสหราชอาณาจักรหารือการแลกเปลี่ยนข่าวกรองและความร่วมมือต่อต้านการฉ้อโกงออนไลน์ รวมถึงการแอบอ้างเจ้าหน้าที่รัฐและการตรวจสอบเอกสารทางการ",
+      "when": "11.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thailand-reports-370000-fewer-e-cigarette-users-and-95-7-drop-in-bangkok-school-area-shops-574581",
+      "publishedAt": "2026-12-11",
+      "ru": "Правительство Таиланда сообщило о снижении оценочного числа пользователей электронных сигарет с 900 тысяч в 2024 году до 530 тысяч в 2026-м. Из 70 ранее выявленных точек продажи возле школ Бангкока 67 закрылись; власти намерены усилить контроль онлайн-продаж.",
+      "en": "Thailand’s government reported that estimated e-cigarette use fell from 900,000 people in 2024 to 530,000 in 2026. Of 70 previously identified sellers near Bangkok schools, 67 had closed; authorities plan stronger enforcement against online sales.",
+      "th": "รัฐบาลไทยรายงานว่าจำนวนผู้ใช้บุหรี่ไฟฟ้าโดยประมาณลดจาก 900,000 คนในปี 2567 เหลือ 530,000 คนในปี 2569 และร้านใกล้โรงเรียนในกรุงเทพฯ ที่เคยพบ 70 แห่งปิดแล้ว 67 แห่ง โดยจะเพิ่มการตรวจสอบการขายออนไลน์",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thai-cyber-police-and-uk-agency-discuss-joint-action-against-online-fraud-574493"
+        "https://www.pattayamail.com/thailandnews/thailand-reports-370000-fewer-e-cigarette-users-and-95-7-drop-in-bangkok-school-area-shops-574581"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-11T06:58:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thai-cyber-police-and-uk-agency-discuss-joint-action-against-online-fraud-574493",
-        "summary": "Pattaya Mail displayed 29 views and 0 comments at observation time. The early same-site counter is not comparable with official-source pages and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-12T06:56:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-reports-370000-fewer-e-cigarette-users-and-95-7-drop-in-bangkok-school-area-shops-574581",
+        "summary": "Pattaya Mail displayed 1,056 views and 0 comments at observation time. The counter is comparable only with other Pattaya Mail pages and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
       "when": "11.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/tomorrowland-brings-24-hour-access-controls-to-east-pattaya-residents-offered-vehicle-stickers-574627",
+      "href": "https://www.pattayamail.com/news/monkeys-raid-food-from-cars-and-boats-at-bang-saray-beach-574634",
       "publishedAt": "2026-12-11",
-      "ru": "В районе Khao Mai Kaew на время Tomorrowland с 11 по 13 декабря круглосуточно работают временные дорожные КПП. Местным жителям выдают пропуска для машин; шоссе 36 и участок дороги 3240 остаются открытыми, но возможны заторы.",
-      "en": "Temporary road checkpoints in Khao Mai Kaew will operate around the clock from 11–13 December during Tomorrowland. Residents can obtain vehicle stickers; Highway 36 and part of Route 3240 remain open, though congestion is possible.",
-      "th": "พื้นที่เขาไม้แก้วตั้งจุดตรวจการเดินทางตลอด 24 ชั่วโมงระหว่างวันที่ 11–13 ธันวาคม ช่วงงาน Tomorrowland โดยประชาชนในพื้นที่ขอสติกเกอร์รถได้ ส่วนทางหลวง 36 และถนน 3240 บางช่วงยังเปิดตามปกติ แต่อาจมีการจราจรหนาแน่น",
+      "ru": "Посетителей пляжа Банг-Сарай предупреждают не оставлять еду на виду в машинах и лодках: обезьяны забирают доступные продукты. Животных советуют не кормить и не приближаться к ним, поскольку их поведение непредсказуемо.",
+      "en": "Visitors to Bang Saray Beach are being warned not to leave food visible in cars or boats after monkeys took accessible provisions. People are advised not to feed or approach the animals because their behaviour can be unpredictable.",
+      "th": "ผู้มาเยือนหาดบางเสร่ได้รับคำเตือนไม่ให้วางอาหารไว้ในรถหรือเรือในจุดที่มองเห็นได้ หลังลิงเข้ามาหยิบอาหาร และควรงดให้อาหารหรือเข้าใกล้ เพราะพฤติกรรมของสัตว์อาจคาดเดาไม่ได้",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/tomorrowland-brings-24-hour-access-controls-to-east-pattaya-residents-offered-vehicle-stickers-574627"
+        "https://www.pattayamail.com/news/monkeys-raid-food-from-cars-and-boats-at-bang-saray-beach-574634"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-11T06:58:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/tomorrowland-brings-24-hour-access-controls-to-east-pattaya-residents-offered-vehicle-stickers-574627",
-        "summary": "Pattaya Mail displayed 280 views and 0 comments at observation time, compared with 233 views and 0 comments for the selected Koh Larn bridge report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-12T06:56:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/monkeys-raid-food-from-cars-and-boats-at-bang-saray-beach-574634",
+        "summary": "Pattaya Mail displayed 2,559 views and 0 comments at observation time, compared with 1,266 views and 0 comments for the selected Koh Larn parking report. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
       "when": "11.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/koh-larn-closes-tawaen-beach-bridge-to-all-vehicles-during-repairs-574594",
+      "href": "https://www.pattayamail.com/news/out-of-hand-out-of-space-rental-bikes-wreak-havoc-at-koh-larns-na-baan-pier-574599",
       "publishedAt": "2026-12-11",
-      "ru": "На Ко Лане мост у пляжа Таваен закрыт для всех транспортных средств с 10 декабря до завершения ремонта. Власти просят жителей и туристов выбирать другой маршрут; за нарушение временного запрета предусмотрен штраф.",
-      "en": "The bridge at Tawaen Beach on Koh Larn is closed to all vehicles from 10 December until repairs are completed. Authorities ask residents and visitors to use another route; violating the temporary ban may result in a fine.",
-      "th": "สะพานบริเวณหาดตาแหวน เกาะล้าน ปิดไม่ให้รถทุกชนิดเข้าใช้ตั้งแต่วันที่ 10 ธันวาคมจนกว่างานซ่อมจะเสร็จ เจ้าหน้าที่ขอให้ประชาชนและนักท่องเที่ยวใช้เส้นทางอื่น และผู้ฝ่าฝืนอาจถูกปรับ",
+      "ru": "Муниципальные инспекторы Ко Лана потребовали убрать прокатные мотоциклы, которые занимают проезжую часть и мешают пешеходам у пирса На-Баан. Операторов предупредили: за повторные нарушения последуют меры по действующим правилам.",
+      "en": "Koh Larn municipal officers ordered rental motorcycles to be moved after they encroached on traffic lanes and obstructed pedestrians near Na Baan Pier. Operators were warned that repeat violations would bring action under existing rules.",
+      "th": "เจ้าหน้าที่เทศกิจเกาะล้านสั่งให้ผู้ประกอบการย้ายรถจักรยานยนต์เช่าที่จอดล้ำผิวจราจรและกีดขวางคนเดินเท้าบริเวณท่าเรือหน้าบ้าน พร้อมเตือนว่าหากฝ่าฝืนซ้ำจะดำเนินการตามกฎระเบียบ",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/koh-larn-closes-tawaen-beach-bridge-to-all-vehicles-during-repairs-574594"
+        "https://www.pattayamail.com/news/out-of-hand-out-of-space-rental-bikes-wreak-havoc-at-koh-larns-na-baan-pier-574599"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-11T06:58:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/koh-larn-closes-tawaen-beach-bridge-to-all-vehicles-during-repairs-574594",
-        "summary": "Pattaya Mail displayed 233 views and 0 comments at observation time, compared with 280 views and 0 comments for the selected Khao Mai Kaew traffic report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-12T06:56:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/out-of-hand-out-of-space-rental-bikes-wreak-havoc-at-koh-larns-na-baan-pier-574599",
+        "summary": "Pattaya Mail displayed 1,266 views and 0 comments at observation time, compared with 2,559 views and 0 comments for the selected Bang Saray monkey report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-baac-personal-loan-page-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивая страница с «кредитом» от BAAC",
+        "en": "Fake page offering a BAAC “personal loan”",
+        "th": "เพจปลอมเสนอ “สินเชื่อส่วนบุคคล” แอบอ้าง ธ.ก.ส."
+      },
+      "text": {
+        "ru": "11 декабря Центр противодействия фейковым новостям сообщил о странице «Атит», которая предлагает необеспеченный личный кредит от имени Банка сельского хозяйства и сельскохозяйственных кооперативов. BAAC подтвердил, что страница не относится к банку.",
+        "en": "On 11 December, Thailand’s Anti-Fake News Center warned about a page called “Athit” offering unsecured personal loans in the name of the Bank for Agriculture and Agricultural Cooperatives. BAAC confirmed that the page is not affiliated with the bank.",
+        "th": "วันที่ 11 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนเพจชื่อ “อาทิตย์” ที่เสนอสินเชื่อส่วนบุคคลแบบไม่ใช้หลักทรัพย์ค้ำประกันโดยแอบอ้าง ธ.ก.ส. ซึ่งธนาคารยืนยันว่าเพจดังกล่าวไม่มีความเกี่ยวข้องกับธนาคาร"
+      },
+      "do": {
+        "ru": "Не передавайте странице личные данные и не переводите деньги. Проверяйте кредитные предложения только через официальные каналы BAAC; если данные уже отправлены или возник ущерб, немедленно свяжитесь с AOC 1441.",
+        "en": "Do not share personal data with the page or transfer money. Verify loan offers only through official BAAC channels; if you already shared data or suffered harm, contact AOC 1441 immediately.",
+        "th": "อย่าให้ข้อมูลส่วนตัวหรือโอนเงินแก่เพจดังกล่าว ตรวจสอบข้อเสนอสินเชื่อผ่านช่องทางทางการของ ธ.ก.ส. เท่านั้น หากให้ข้อมูลไปแล้วหรือเกิดความเสียหาย ให้ติดต่อ AOC 1441 ทันที"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/personal-loan-2/"
+      ],
+      "verifiedAt": "2026-12-11"
+    },
     {
       "id": "fake-cyber-police-tiktok-thailand-2026-12",
       "title": {
@@ -226,29 +249,6 @@
         "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
       ],
       "verifiedAt": "2026-11-24"
-    },
-    {
-      "id": "fake-paotang-giveaway-thailand-2026-10",
-      "title": {
-        "ru": "Фальшивая раздача от имени Pao Tang",
-        "en": "Fake Pao Tang giveaway",
-        "th": "แจกเงินปลอมอ้างแอปเป๋าตัง"
-      },
-      "text": {
-        "ru": "29 октября официальный центр сообщил: Facebook-аккаунт с обещанием 3 000 бат от Pao Tang не связан с Krungthai Bank.",
-        "en": "On 29 October, the official centre said a Facebook account promising 3,000 baht from Pao Tang is not linked to Krungthai Bank.",
-        "th": "29 ตุลาคม ศูนย์ทางการยืนยันว่าบัญชี Facebook ที่อ้างแจก 3,000 บาทจากเป๋าตังไม่เกี่ยวกับธนาคารกรุงไทย"
-      },
-      "do": {
-        "ru": "Не переходите по ссылкам из такой рекламы; проверяйте акции в официальном приложении или у банка.",
-        "en": "Do not follow links in such adverts; verify offers in the official app or with the bank.",
-        "th": "อย่ากดลิงก์จากโฆษณา ตรวจสอบโปรโมชันในแอปทางการหรือกับธนาคาร"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/giving-away-money/"
-      ],
-      "verifiedAt": "2026-10-29"
     },
     {
       "id": "trending-product-transfer-scam-thailand-2026-10",
