@@ -2344,6 +2344,129 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #57 · Пляжная закладка\n\nВетер листал быстрее Оки, пока гладкие ракушки не удержали страницы и не пригласили краба в пляжный читальный зал.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_beach_bookmark_057"
+},
+{
+  "id": "okok-booking-snapshot-20261216",
+  "approved": true,
+  "publishAt": "2026-12-16T09:00:00+07:00",
+  "expiresAt": "2026-12-16T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-booking-snapshot-20261216.jpg",
+  "topics": ["Маршруты", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Подтверждение брони лучше сохранить до выхода\n\nСделай офлайн-снимок даты, адреса и условий бронирования, но не отправляй его в общий чат: там могут быть имя, телефон или код заказа. Перед поездкой сверь сохранённое с актуальным подтверждением — старый кадр сам не обновится.\n\nСюжетная иллюстрация создана с помощью ИИ; жильё и данные вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=booking_snapshot_20261216"
+},
+{
+  "id": "okok-picture-dish-20261216",
+  "approved": true,
+  "publishAt": "2026-12-16T14:00:00+07:00",
+  "expiresAt": "2026-12-16T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-picture-dish-20261216.jpg",
+  "topics": ["Фразы", "Английский", "Еда"],
+  "brandCTA": "share",
+  "text": "Когда блюдо проще сверить по картинке\n\nIs this the dish in the picture?\nЭто блюдо с картинки?\n\nПокажи одну фотографию в меню и дождись подтверждения. Затем отдельно уточни важные ингредиенты и остроту: похожий вид не гарантирует одинаковый состав.\n\nСюжетная иллюстрация создана с помощью ИИ; кафе и меню вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=picture_dish_20261216",
+  "copyButtons": [{"label": "Сверить блюдо с картинкой", "text": "Is this the dish in the picture?"}]
+},
+{
+  "id": "okok-product-label-frame-20261216",
+  "approved": true,
+  "publishAt": "2026-12-16T19:30:00+07:00",
+  "expiresAt": "2026-12-16T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-product-label-frame-20261216.jpg",
+  "topics": ["Бюджет", "Советы"],
+  "brandCTA": "share",
+  "text": "Ценник без товара легко перепутать\n\nЕсли сравниваешь несколько упаковок, сними выбранный товар и его ценник одним кадром. Проверь название, объём и строку на полке до оплаты. Старое фото не подтверждает текущую цену, поэтому итог всё равно сверь у кассы.\n\nСюжетная иллюстрация создана с помощью ИИ; магазин и товары вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=product_label_frame_20261216"
+},
+{
+  "id": "okok-oki-comic-058-icecream-compass-20261216",
+  "approved": true,
+  "publishAt": "2026-12-16T20:30:00+07:00",
+  "expiresAt": "2026-12-16T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-058-icecream-compass-20261216.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #58 · Мороженое-компас\n\nМороженое начало таять, но дорожка из капель подсказала Оки кратчайший путь к тени.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_icecream_compass_058"
+},
+{
+  "id": "okok-cool-ride-layer-20261217",
+  "approved": true,
+  "publishAt": "2026-12-17T09:00:00+07:00",
+  "expiresAt": "2026-12-17T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-cool-ride-layer-20261217.jpg",
+  "topics": ["Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Лёгкий слой лучше держать сверху\n\nВ транспорте кондиционер может ощущаться прохладнее улицы. Убери тонкую рубашку или накидку в верхний отсек ручной сумки, чтобы не разбирать багаж в проходе. Перед выходом проверь сиденье и карман рядом.\n\nСюжетная иллюстрация создана с помощью ИИ; перевозчик вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=cool_ride_layer_20261217"
+},
+{
+  "id": "okok-pack-separately-20261217",
+  "approved": true,
+  "publishAt": "2026-12-17T14:00:00+07:00",
+  "expiresAt": "2026-12-17T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-pack-separately-20261217.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Если одну покупку нужно упаковать отдельно\n\nCould you pack this separately, please?\nУпакуйте это, пожалуйста, отдельно.\n\nПокажи конкретный предмет до упаковки. Для хрупкой или протекающей вещи отдельно проверь, подходит ли пакет: сама фраза не обещает защиту содержимого.\n\nСюжетная иллюстрация создана с помощью ИИ; торговая точка вымышленная.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=pack_separately_20261217",
+  "copyButtons": [{"label": "Попросить отдельную упаковку", "text": "Could you pack this separately, please?"}]
+},
+{
+  "id": "okok-evening-pocket-kit-20261217",
+  "approved": true,
+  "publishAt": "2026-12-17T19:30:00+07:00",
+  "expiresAt": "2026-12-17T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-evening-pocket-kit-20261217.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Нужные мелочи не должны прятаться на дне\n\nПеред вечерней прогулкой положи телефон и маленький фонарик в разные доступные карманы, а резервные вещи оставь глубже. Проверь заряд заранее и застегни сумку. Искать свет среди всего багажа уже в темноте неудобно.\n\nСюжетная иллюстрация создана с помощью ИИ; место вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=evening_pocket_kit_20261217"
+},
+{
+  "id": "okok-oki-comic-059-crab-alarm-20261217",
+  "approved": true,
+  "publishAt": "2026-12-17T20:30:00+07:00",
+  "expiresAt": "2026-12-17T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-059-crab-alarm-20261217.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #59 · Крабий будильник\n\nОки задремал у пикника, а краб вовремя простучал ракушкой сигнал и помог перенести коврик подальше от воды.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_crab_alarm_059"
+},
+{
+  "id": "okok-cable-pouch-20261218",
+  "approved": true,
+  "publishAt": "2026-12-18T09:00:00+07:00",
+  "expiresAt": "2026-12-18T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-cable-pouch-20261218.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Один чехол избавляет провода от роли лианы\n\nСложи кабели отдельными петлями, а адаптер и пауэрбанк — в небольшой застёгивающийся чехол. Перед поездкой проверь разъёмы и убери повреждённый провод. Так мелочи проще пересчитать перед выездом.\n\nСюжетная иллюстрация создана с помощью ИИ; техника вымышленная.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=cable_pouch_20261218"
+},
+{
+  "id": "okok-tell-me-stop-20261218",
+  "approved": true,
+  "publishAt": "2026-12-18T14:00:00+07:00",
+  "expiresAt": "2026-12-18T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-tell-me-stop-20261218.jpg",
+  "topics": ["Фразы", "Английский", "Такси"],
+  "brandCTA": "share",
+  "text": "Когда нужно не пропустить остановку\n\nCould you tell me when to get off, please?\nПодскажите, пожалуйста, когда мне выходить.\n\nСначала покажи точку назначения и убедись, что водитель её понял. Следи за маршрутом сам и спрашивай, когда транспорт остановлен безопасно: просьба не заменяет проверку дороги.\n\nСюжетная иллюстрация создана с помощью ИИ; маршрут и перевозчик вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=tell_me_stop_20261218",
+  "copyButtons": [{"label": "Попросить подсказать остановку", "text": "Could you tell me when to get off, please?"}]
+},
+{
+  "id": "okok-meeting-plan-20261218",
+  "approved": true,
+  "publishAt": "2026-12-18T19:30:00+07:00",
+  "expiresAt": "2026-12-18T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-meeting-plan-20261218.jpg",
+  "topics": ["Маршруты", "Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Три детали сбора лучше хранить вместе\n\nДля экскурсии или трансфера сохрани дату и время, точную точку встречи и контакт организатора в одной офлайн-заметке. Номер брони держи отдельно от публичных переписок. Накануне сверь данные с актуальным подтверждением.\n\nСюжетная иллюстрация создана с помощью ИИ; организатор и маршрут вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=meeting_plan_20261218"
+},
+{
+  "id": "okok-oki-comic-060-windy-postcard-20261218",
+  "approved": true,
+  "publishAt": "2026-12-18T20:30:00+07:00",
+  "expiresAt": "2026-12-18T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-060-windy-postcard-20261218.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #60 · Открытка с ветром\n\nВетер унёс почти готовую открытку, но Оки поймал её шляпой и назначил ракушку ответственным якорем.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_windy_postcard_060"
 }
 ];
 
