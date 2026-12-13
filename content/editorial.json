@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-14",
   "news": [
     {
       "category": "world",
-      "when": "12.12 · Мир",
-      "href": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-      "publishedAt": "2026-12-12",
-      "ru": "NASA и Northrop Grumman разрабатывают дополнительную ступень CASTOR 30B для лунных миссий Artemis. Она должна помочь кораблю Orion выйти на низкую лунную орбиту, упростить стыковку с посадочным модулем и увеличить запас топлива для манёвров.",
-      "en": "NASA and Northrop Grumman are developing a CASTOR 30B kick stage for Artemis lunar missions. It could help Orion reach low lunar orbit, simplify rendezvous with a lander and improve propellant margins for manoeuvres.",
-      "th": "NASA และ Northrop Grumman กำลังพัฒนาท่อนขับดันเสริม CASTOR 30B สำหรับภารกิจ Artemis เพื่อช่วยให้ยาน Orion เข้าสู่วงโคจรต่ำรอบดวงจันทร์ ลดความซับซ้อนในการนัดพบกับยานลงจอด และเพิ่มสำรองเชื้อเพลิงสำหรับการควบคุมวิถี",
+      "when": "13.12 · Мир",
+      "href": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "publishedAt": "2026-12-13",
+      "ru": "Казахстан стал 79-м участником соглашений Artemis о безопасном, мирном и скоординированном освоении космоса. В 2026 году к принципам присоединились 20 стран — это самый высокий годовой показатель с момента запуска инициативы.",
+      "en": "Kazakhstan became the 79th signatory to the Artemis Accords on safe, peaceful and coordinated space exploration. Twenty countries joined the principles in 2026, the initiative’s highest annual total so far.",
+      "th": "คาซัคสถานเข้าเป็นประเทศที่ 79 ที่ลงนามในข้อตกลง Artemis ว่าด้วยการสำรวจอวกาศอย่างปลอดภัย สันติ และมีการประสานงาน โดยในปี 2569 มีประเทศเข้าร่วม 20 ประเทศ ซึ่งเป็นจำนวนสูงสุดต่อปีนับตั้งแต่เริ่มโครงการ",
       "sources": [
-        "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
+        "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-13T06:57:00+07:00",
-        "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
-        "summary": "NASA exposed no public view, share or comment totals. The Artemis architecture update has broad international science and spaceflight relevance, but no comparable public engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-14T06:45:00+07:00",
+        "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+        "summary": "NASA exposed no public view, share or comment totals. The expansion of a 79-country space-cooperation framework has broad international relevance, but no comparable public engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "12.12 · Таиланд",
-      "href": "https://www.thailand.go.th/issue-focus-detail/people-inivted-to-pay-final-tribute-to-the-queen-mother-in-royal-cremation-ceremony-15-19-december",
-      "publishedAt": "2026-12-12",
-      "ru": "Правительство Таиланда пригласило жителей принять участие в церемониях прощания с королевой-матерью Сирикит 15–19 декабря. В провинциях установлены копии королевского крематория, поэтому возложить сандаловые цветы можно без поездки в Бангкок.",
-      "en": "Thailand’s government invited the public to join final-tribute ceremonies for Queen Mother Sirikit on 15–19 December. Replica royal crematoria have been set up in every province so people can lay sandalwood flowers without travelling to Bangkok.",
-      "th": "รัฐบาลเชิญประชาชนร่วมถวายความอาลัยแด่สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชชนนีพันปีหลวง ระหว่างวันที่ 15–19 ธันวาคม โดยทุกจังหวัดมีพระเมรุมาศจำลองให้ประชาชนวางดอกไม้จันทน์ได้โดยไม่ต้องเดินทางเข้ากรุงเทพฯ",
+      "when": "13.12 · Таиланд",
+      "href": "https://tmd.go.th/en/forecast/sevenday",
+      "publishedAt": "2026-12-13",
+      "ru": "Метеорологический департамент Таиланда прогнозирует до 19 декабря прохладные утра на севере и северо-востоке, отдельные грозы в верхней части страны и сильные дожди местами на нижнем юге. В нижней части Сиамского залива волны могут превышать два метра во время гроз.",
+      "en": "Thailand’s Meteorological Department forecasts cool mornings in the North and Northeast through 19 December, isolated storms in upper Thailand and locally heavy rain in the lower South. Waves in the lower Gulf may exceed two metres during thunderstorms.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่าถึงวันที่ 19 ธันวาคม ภาคเหนือและภาคตะวันออกเฉียงเหนือจะมีอากาศเย็นในตอนเช้า ประเทศไทยตอนบนมีฝนฟ้าคะนองบางแห่ง และภาคใต้ตอนล่างมีฝนตกหนักบางพื้นที่ โดยคลื่นในอ่าวไทยตอนล่างอาจสูงเกิน 2 เมตรในบริเวณพายุฝน",
       "sources": [
-        "https://www.thailand.go.th/issue-focus-detail/people-inivted-to-pay-final-tribute-to-the-queen-mother-in-royal-cremation-ceremony-15-19-december"
+        "https://tmd.go.th/en/forecast/sevenday"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-13T06:57:00+07:00",
-        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/people-inivted-to-pay-final-tribute-to-the-queen-mother-in-royal-cremation-ceremony-15-19-december",
-        "summary": "Thailand.go.th displayed 155 views and 0 reactions at observation time. Its counters are not directly comparable with Pattaya Mail metrics, so no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-14T06:45:00+07:00",
+        "sourceUrl": "https://tmd.go.th/en/forecast/sevenday",
+        "summary": "The official TMD forecast exposed no public view, share or comment totals. It was selected for current nationwide safety relevance; no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "12.12 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thailand-updates-industrial-statistics-to-reflect-booming-electronics-and-technology-exports-574679",
-      "publishedAt": "2026-12-12",
-      "ru": "Министерство торговли Таиланда обновляет промышленную статистику с учётом роста электроники и технологического экспорта. Расширенный индекс производства показал рост на 3,9% за первые семь месяцев 2026 года вместо снижения на 0,1% по прежней методике.",
-      "en": "Thailand’s Commerce Ministry is updating industrial statistics to reflect the growing role of electronics and technology exports. The expanded production index showed 3.9% growth in the first seven months of 2026 instead of a 0.1% decline under the previous method.",
-      "th": "กระทรวงพาณิชย์กำลังปรับปรุงสถิติอุตสาหกรรมให้สะท้อนบทบาทที่เพิ่มขึ้นของอิเล็กทรอนิกส์และการส่งออกเทคโนโลยี โดยดัชนีการผลิตที่ขยายรายการแล้วแสดงการเติบโต 3.9% ในช่วง 7 เดือนแรกของปี 2569 แทนการหดตัว 0.1% ตามวิธีเดิม",
+      "when": "14.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thailand-bus-operator-offers-20-ticket-discounts-and-50-parcel-savings-for-new-year-574872",
+      "publishedAt": "2026-12-14",
+      "ru": "Государственная автобусная компания BKS предлагает скидку 20% на отдельные новогодние поездки при онлайн-бронировании до 15 декабря. Льгота действует на выезды 22–25 декабря и возвращение 6–8 января; такие билеты нельзя изменить или отменить.",
+      "en": "State-owned bus operator BKS is offering 20% off selected New Year journeys booked online by 15 December. The discount covers outbound travel on 22–25 December and returns on 6–8 January; promotional tickets cannot be changed or cancelled.",
+      "th": "บริษัท ขนส่ง จำกัด (บขส.) มอบส่วนลด 20% สำหรับการเดินทางช่วงปีใหม่บางเที่ยว เมื่อจองออนไลน์ภายในวันที่ 15 ธันวาคม ใช้ได้กับเที่ยวไปวันที่ 22–25 ธันวาคม และเที่ยวกลับวันที่ 6–8 มกราคม โดยตั๋วโปรโมชั่นไม่สามารถเปลี่ยนหรือยกเลิกได้",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-updates-industrial-statistics-to-reflect-booming-electronics-and-technology-exports-574679"
+        "https://www.pattayamail.com/thailandnews/thailand-bus-operator-offers-20-ticket-discounts-and-50-parcel-savings-for-new-year-574872"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-13T06:57:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-updates-industrial-statistics-to-reflect-booming-electronics-and-technology-exports-574679",
-        "summary": "Pattaya Mail displayed 632 views and 0 comments at observation time. The counter is comparable only with other Pattaya Mail pages and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-14T06:45:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-bus-operator-offers-20-ticket-discounts-and-50-parcel-savings-for-new-year-574872",
+        "summary": "Pattaya Mail displayed 148 views and 0 comments at observation time. The counter is comparable only with other Pattaya Mail pages and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "12.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/tomorrowland-thailand-opens-in-pattayas-backyard-hotel-bookings-reach-90-574660",
-      "publishedAt": "2026-12-12",
-      "ru": "Фестиваль Tomorrowland Thailand открылся в Wisdom Valley в Бангламунге, а загрузка отелей в центре Паттайи достигла 90%. Трёхдневное событие проходит 11–13 декабря; возле площадки временами возникали пробки.",
-      "en": "Tomorrowland Thailand opened at Wisdom Valley in Banglamung as central Pattaya hotels reached 90% occupancy. The three-day event runs from 11–13 December, with intermittent congestion reported near the venue.",
-      "th": "Tomorrowland Thailand เปิดงานที่ Wisdom Valley อำเภอบางละมุง ขณะที่โรงแรมในใจกลางพัทยามียอดเข้าพักถึง 90% งานจัดระหว่างวันที่ 11–13 ธันวาคม และมีการจราจรติดขัดเป็นช่วง ๆ รอบพื้นที่จัดงาน",
+      "when": "14.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/pattaya-tourist-police-tell-koh-larn-visitors-no-life-jacket-no-go-574831",
+      "publishedAt": "2026-12-14",
+      "ru": "Туристическая полиция Паттайи напомнила пассажирам катеров на Ко Лан надевать спасательные жилеты на весь морской переход. На фоне нестабильной погоды правило сформулировали прямо: без жилета — без поездки.",
+      "en": "Pattaya Tourist Police reminded boat passengers travelling to Koh Larn to keep life jackets on throughout the sea crossing. With unsettled weather affecting conditions, officers made the rule explicit: no life jacket, no trip.",
+      "th": "ตำรวจท่องเที่ยวพัทยาย้ำให้ผู้โดยสารเรือไปเกาะล้านสวมเสื้อชูชีพตลอดการเดินทางทางทะเล เนื่องจากสภาพอากาศแปรปรวน โดยย้ำชัดว่าไม่สวมเสื้อชูชีพก็ไม่ควรออกเดินทาง",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/tomorrowland-thailand-opens-in-pattayas-backyard-hotel-bookings-reach-90-574660"
+        "https://www.pattayamail.com/latestnews/news/pattaya-tourist-police-tell-koh-larn-visitors-no-life-jacket-no-go-574831"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-13T06:57:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/tomorrowland-thailand-opens-in-pattayas-backyard-hotel-bookings-reach-90-574660",
-        "summary": "Pattaya Mail displayed 1,421 views and 0 comments at observation time, compared with 1,006 views and 0 comments for the selected Chonburi PM2.5 report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-14T06:45:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-tourist-police-tell-koh-larn-visitors-no-life-jacket-no-go-574831",
+        "summary": "Pattaya Mail displayed 176 views and 0 comments at observation time, compared with 195 views and 0 comments for the selected lost-laptop recovery report. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "12.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/chonburi-faces-unhealthy-pm2-5-pollution-pattaya-residents-urged-to-take-care-574651",
-      "publishedAt": "2026-12-12",
-      "ru": "В Чонбури, включая Паттайю, концентрация PM2.5 превысила 150 в нескольких районах и достигла красного, опасного для здоровья уровня. Жителям советуют сократить нагрузки на улице, следить за качеством воздуха и при выходе использовать плотно прилегающий респиратор N95.",
-      "en": "PM2.5 readings exceeded 150 in several parts of Chonburi, including Pattaya, reaching the red unhealthy category. Residents are advised to limit strenuous outdoor activity, monitor air quality and wear a well-fitted N95 respirator when outside.",
-      "th": "ค่าฝุ่น PM2.5 ในหลายพื้นที่ของชลบุรีรวมถึงพัทยาสูงเกิน 150 และอยู่ในระดับสีแดงที่กระทบต่อสุขภาพ ประชาชนควรลดกิจกรรมหนักกลางแจ้ง ติดตามคุณภาพอากาศ และสวมหน้ากาก N95 ที่กระชับเมื่อต้องออกนอกอาคาร",
+      "when": "14.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/italian-tourist-reunited-with-macbook-forgotten-in-grabcar-after-pattaya-airport-trip-574837",
+      "publishedAt": "2026-12-14",
+      "ru": "Туристическая полиция помогла итальянскому путешественнику вернуть ноутбук, забытый в GrabCar после поездки из Паттайи в аэропорт Донмыанг. Машину нашли по данным поездки и записям камер, а водитель передал устройство в полицейский пункт.",
+      "en": "Tourist Police helped an Italian visitor recover a laptop left in a GrabCar after travelling from Pattaya to Don Mueang Airport. Officers traced the vehicle using trip details and CCTV, and the driver delivered the device to the police station.",
+      "th": "ตำรวจท่องเที่ยวช่วยนักท่องเที่ยวชาวอิตาลีรับคืนแล็ปท็อปที่ลืมไว้ใน GrabCar หลังเดินทางจากพัทยาไปสนามบินดอนเมือง เจ้าหน้าที่ติดตามรถจากข้อมูลการเดินทางและกล้องวงจรปิด ก่อนที่คนขับจะนำอุปกรณ์มาฝากไว้ที่สถานีตำรวจ",
       "sources": [
-        "https://www.pattayamail.com/news/chonburi-faces-unhealthy-pm2-5-pollution-pattaya-residents-urged-to-take-care-574651"
+        "https://www.pattayamail.com/latestnews/news/italian-tourist-reunited-with-macbook-forgotten-in-grabcar-after-pattaya-airport-trip-574837"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-13T06:57:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/chonburi-faces-unhealthy-pm2-5-pollution-pattaya-residents-urged-to-take-care-574651",
-        "summary": "Pattaya Mail displayed 1,006 views and 0 comments at observation time, compared with 1,421 views and 0 comments for the selected Tomorrowland report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-14T06:45:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/italian-tourist-reunited-with-macbook-forgotten-in-grabcar-after-pattaya-airport-trip-574837",
+        "summary": "Pattaya Mail displayed 195 views and 0 comments at observation time, compared with 176 views and 0 comments for the selected Koh Larn life-jacket report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-glo-online-lottery-page-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивая Facebook-страница онлайн-лотереи GLO",
+        "en": "Fake GLO online-lottery Facebook page",
+        "th": "เพจเฟซบุ๊กปลอมแอบอ้างขายสลากออนไลน์ของ GLO"
+      },
+      "text": {
+        "ru": "13 декабря Центр противодействия фейковым новостям сообщил о Facebook-странице, которая предлагает покупку государственной лотереи онлайн от имени GLO. Государственное лотерейное управление подтвердило, что не назначало онлайн-платформы или сайты своими продавцами и не связано с этим каналом.",
+        "en": "On 13 December, Thailand’s Anti-Fake News Center warned about a Facebook page offering online government-lottery purchases in the name of GLO. The Government Lottery Office confirmed that it has not appointed online platforms or websites as distributors and is not connected with the channel.",
+        "th": "วันที่ 13 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนเพจเฟซบุ๊กที่เสนอขายสลากกินแบ่งรัฐบาลออนไลน์โดยแอบอ้าง GLO สำนักงานสลากกินแบ่งรัฐบาลยืนยันว่าไม่ได้แต่งตั้งแพลตฟอร์มหรือเว็บไซต์ออนไลน์ใดเป็นตัวแทนจำหน่าย และไม่มีส่วนเกี่ยวข้องกับช่องทางดังกล่าว"
+      },
+      "do": {
+        "ru": "Не оплачивайте лотерейные билеты через неизвестные страницы и не передавайте им личные данные. Проверяйте информацию только на glo.or.th и в официальных аккаунтах GLO, адрес которых найден самостоятельно.",
+        "en": "Do not pay for lottery tickets through unknown pages or disclose personal data. Verify information only at glo.or.th and through official GLO accounts reached independently.",
+        "th": "อย่าชำระเงินซื้อสลากผ่านเพจที่ไม่รู้จักและอย่าให้ข้อมูลส่วนตัว ตรวจสอบข้อมูลเฉพาะที่ glo.or.th และบัญชีทางการของ GLO ที่ค้นหาและเข้าถึงด้วยตนเองเท่านั้น"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/fake-glo-lottery-page/"
+      ],
+      "verifiedAt": "2026-12-13"
+    },
     {
       "id": "fake-mea-meter-letter-thailand-2026-12",
       "title": {
@@ -274,29 +297,6 @@
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "fake-free-trip-prize-thailand-2026-11",
-      "title": {
-        "ru": "«Бесплатная поездка» с доплатой по SMS",
-        "en": "“Free trip” SMS with a payment demand",
-        "th": "SMS รางวัลเที่ยวฟรีที่เรียกให้จ่ายเงิน"
-      },
-      "text": {
-        "ru": "4 ноября официальный центр предупредил: SMS о выигрыше бесплатной поездки может вести на поддельный сайт, собирать данные и требовать небольшую «доплату» за несуществующий приз.",
-        "en": "On 4 November, the official centre warned that a “free trip” prize SMS may lead to a fake site, collect personal data and demand a small fee for a prize that does not exist.",
-        "th": "4 พฤศจิกายน ศูนย์ทางการเตือนว่า SMS อ้างรางวัลเที่ยวฟรีอาจพาไปเว็บปลอม เก็บข้อมูลส่วนตัว และเรียกเก็บเงินส่วนต่างสำหรับรางวัลที่ไม่มีจริง"
-      },
-      "do": {
-        "ru": "Не открывайте ссылку из неожиданного SMS; проверьте акцию у организатора по известному официальному каналу и ничего не платите за получение выигрыша.",
-        "en": "Do not open links in unexpected SMS messages; verify the promotion through a known official channel and do not pay to receive a prize.",
-        "th": "อย่ากดลิงก์ใน SMS ที่ไม่คาดคิด ตรวจสอบกิจกรรมผ่านช่องทางทางการที่รู้จัก และอย่าจ่ายเงินเพื่อรับรางวัล"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/free-trip-prize/"
-      ],
-      "verifiedAt": "2026-11-04"
-    },
-    {
       "id": "fake-police-cyber-unit-page-thailand-2026-11",
       "title": {
         "ru": "Фальшивая страница «спецподразделения киберполиции»",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-13 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the previous Bangkok calendar date. Public metrics observed at 06:57 Bangkok time were 155 views and 0 reactions on Thailand.go.th, plus Pattaya Mail counters of 632 views and 0 comments for the Thailand industrial-statistics report, 1,421 views and 0 comments for Tomorrowland, and 1,006 views and 0 comments for the Chonburi PM2.5 report. NASA exposed no comparable public engagement totals, and counters across sites are not directly comparable, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 12 December was added for a fake MEA meter-replacement letter; the oldest 30 October shopping-transfer warning was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-14 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters at 06:45 Bangkok time: 148 views and 0 comments for the Thailand bus-discount report, 176 views and 0 comments for the Koh Larn life-jacket report, and 195 views and 0 comments for the lost-laptop recovery report. NASA and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 13 December was added for a fake GLO online-lottery Facebook page; the oldest 4 November fake-prize warning was removed to keep the 12-card active set. No Telegram sending."
 }
