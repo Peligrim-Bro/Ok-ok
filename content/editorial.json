@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-12",
+  "verifiedAt": "2026-12-13",
   "news": [
     {
       "category": "world",
-      "when": "11.12 · Мир",
-      "href": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-      "publishedAt": "2026-12-11",
-      "ru": "Космический телескоп NASA Nancy Grace Roman прибыл на рабочую орбиту вокруг точки Лагранжа L2 после успешного шестисекундного манёвра. Запаса топлива может хватить более чем на два десятилетия работы при исправном аппарате и продлении миссии.",
-      "en": "NASA’s Nancy Grace Roman Space Telescope reached its operating orbit around the Sun–Earth L2 point after a successful six-second insertion burn. Its remaining fuel could support more than two decades of work if the spacecraft stays healthy and the mission is extended.",
-      "th": "กล้องโทรทรรศน์อวกาศ Nancy Grace Roman ของ NASA เข้าสู่วงโคจรปฏิบัติงานรอบจุดลากร็องจ์ L2 หลังการจุดเครื่องยนต์นาน 6 วินาที โดยเชื้อเพลิงที่เหลืออาจรองรับการทำงานได้นานกว่า 20 ปี หากยานยังทำงานปกติและมีการขยายภารกิจ",
+      "when": "12.12 · Мир",
+      "href": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+      "publishedAt": "2026-12-12",
+      "ru": "NASA и Northrop Grumman разрабатывают дополнительную ступень CASTOR 30B для лунных миссий Artemis. Она должна помочь кораблю Orion выйти на низкую лунную орбиту, упростить стыковку с посадочным модулем и увеличить запас топлива для манёвров.",
+      "en": "NASA and Northrop Grumman are developing a CASTOR 30B kick stage for Artemis lunar missions. It could help Orion reach low lunar orbit, simplify rendezvous with a lander and improve propellant margins for manoeuvres.",
+      "th": "NASA และ Northrop Grumman กำลังพัฒนาท่อนขับดันเสริม CASTOR 30B สำหรับภารกิจ Artemis เพื่อช่วยให้ยาน Orion เข้าสู่วงโคจรต่ำรอบดวงจันทร์ ลดความซับซ้อนในการนัดพบกับยานลงจอด และเพิ่มสำรองเชื้อเพลิงสำหรับการควบคุมวิถี",
       "sources": [
-        "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/"
+        "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-12T06:56:00+07:00",
-        "sourceUrl": "https://science.nasa.gov/blogs/roman/2026/12/11/nasas-roman-completes-orbital-insertion-burn-arrives-at-l2/",
-        "summary": "NASA exposed no public view, share or comment totals. The mission milestone has broad international science relevance, but no comparable public engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-13T06:57:00+07:00",
+        "sourceUrl": "https://www.nasa.gov/blogs/missions/2026/12/12/nasa-northrop-grumman-work-toward-extra-kick-for-artemis/",
+        "summary": "NASA exposed no public view, share or comment totals. The Artemis architecture update has broad international science and spaceflight relevance, but no comparable public engagement metric was available; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
       "when": "12.12 · Таиланд",
-      "href": "https://www.tmd.go.th/en/forecast/daily",
+      "href": "https://www.thailand.go.th/issue-focus-detail/people-inivted-to-pay-final-tribute-to-the-queen-mother-in-royal-cremation-ceremony-15-19-december",
       "publishedAt": "2026-12-12",
-      "ru": "Метеорологический департамент Таиланда прогнозирует местами сильные дожди на нижнем юге и грозы в отдельных районах страны. Судам в Сиамском заливе и Андаманском море рекомендуют соблюдать осторожность и обходить грозовые зоны.",
-      "en": "Thailand’s Meteorological Department forecasts isolated heavy rain in the lower South and scattered thunderstorms in parts of the country. Vessels in the Gulf of Thailand and Andaman Sea are advised to proceed cautiously and avoid storms.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่าภาคใต้ตอนล่างจะมีฝนตกหนักบางแห่ง และหลายพื้นที่ของประเทศมีฝนฟ้าคะนอง ขอให้เรือในอ่าวไทยและทะเลอันดามันเดินเรือด้วยความระมัดระวังและหลีกเลี่ยงบริเวณที่มีพายุฝน",
+      "ru": "Правительство Таиланда пригласило жителей принять участие в церемониях прощания с королевой-матерью Сирикит 15–19 декабря. В провинциях установлены копии королевского крематория, поэтому возложить сандаловые цветы можно без поездки в Бангкок.",
+      "en": "Thailand’s government invited the public to join final-tribute ceremonies for Queen Mother Sirikit on 15–19 December. Replica royal crematoria have been set up in every province so people can lay sandalwood flowers without travelling to Bangkok.",
+      "th": "รัฐบาลเชิญประชาชนร่วมถวายความอาลัยแด่สมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชชนนีพันปีหลวง ระหว่างวันที่ 15–19 ธันวาคม โดยทุกจังหวัดมีพระเมรุมาศจำลองให้ประชาชนวางดอกไม้จันทน์ได้โดยไม่ต้องเดินทางเข้ากรุงเทพฯ",
       "sources": [
-        "https://www.tmd.go.th/en/forecast/daily"
+        "https://www.thailand.go.th/issue-focus-detail/people-inivted-to-pay-final-tribute-to-the-queen-mother-in-royal-cremation-ceremony-15-19-december"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-12T06:56:00+07:00",
-        "sourceUrl": "https://www.tmd.go.th/en/forecast/daily",
-        "summary": "The official TMD forecast exposed no public engagement totals. It was selected for immediate nationwide safety relevance; no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-13T06:57:00+07:00",
+        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/people-inivted-to-pay-final-tribute-to-the-queen-mother-in-royal-cremation-ceremony-15-19-december",
+        "summary": "Thailand.go.th displayed 155 views and 0 reactions at observation time. Its counters are not directly comparable with Pattaya Mail metrics, so no nationwide popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "11.12 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thailand-reports-370000-fewer-e-cigarette-users-and-95-7-drop-in-bangkok-school-area-shops-574581",
-      "publishedAt": "2026-12-11",
-      "ru": "Правительство Таиланда сообщило о снижении оценочного числа пользователей электронных сигарет с 900 тысяч в 2024 году до 530 тысяч в 2026-м. Из 70 ранее выявленных точек продажи возле школ Бангкока 67 закрылись; власти намерены усилить контроль онлайн-продаж.",
-      "en": "Thailand’s government reported that estimated e-cigarette use fell from 900,000 people in 2024 to 530,000 in 2026. Of 70 previously identified sellers near Bangkok schools, 67 had closed; authorities plan stronger enforcement against online sales.",
-      "th": "รัฐบาลไทยรายงานว่าจำนวนผู้ใช้บุหรี่ไฟฟ้าโดยประมาณลดจาก 900,000 คนในปี 2567 เหลือ 530,000 คนในปี 2569 และร้านใกล้โรงเรียนในกรุงเทพฯ ที่เคยพบ 70 แห่งปิดแล้ว 67 แห่ง โดยจะเพิ่มการตรวจสอบการขายออนไลน์",
+      "when": "12.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thailand-updates-industrial-statistics-to-reflect-booming-electronics-and-technology-exports-574679",
+      "publishedAt": "2026-12-12",
+      "ru": "Министерство торговли Таиланда обновляет промышленную статистику с учётом роста электроники и технологического экспорта. Расширенный индекс производства показал рост на 3,9% за первые семь месяцев 2026 года вместо снижения на 0,1% по прежней методике.",
+      "en": "Thailand’s Commerce Ministry is updating industrial statistics to reflect the growing role of electronics and technology exports. The expanded production index showed 3.9% growth in the first seven months of 2026 instead of a 0.1% decline under the previous method.",
+      "th": "กระทรวงพาณิชย์กำลังปรับปรุงสถิติอุตสาหกรรมให้สะท้อนบทบาทที่เพิ่มขึ้นของอิเล็กทรอนิกส์และการส่งออกเทคโนโลยี โดยดัชนีการผลิตที่ขยายรายการแล้วแสดงการเติบโต 3.9% ในช่วง 7 เดือนแรกของปี 2569 แทนการหดตัว 0.1% ตามวิธีเดิม",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-reports-370000-fewer-e-cigarette-users-and-95-7-drop-in-bangkok-school-area-shops-574581"
+        "https://www.pattayamail.com/thailandnews/thailand-updates-industrial-statistics-to-reflect-booming-electronics-and-technology-exports-574679"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-12T06:56:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-reports-370000-fewer-e-cigarette-users-and-95-7-drop-in-bangkok-school-area-shops-574581",
-        "summary": "Pattaya Mail displayed 1,056 views and 0 comments at observation time. The counter is comparable only with other Pattaya Mail pages and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-13T06:57:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-updates-industrial-statistics-to-reflect-booming-electronics-and-technology-exports-574679",
+        "summary": "Pattaya Mail displayed 632 views and 0 comments at observation time. The counter is comparable only with other Pattaya Mail pages and does not establish a nationwide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "11.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/monkeys-raid-food-from-cars-and-boats-at-bang-saray-beach-574634",
-      "publishedAt": "2026-12-11",
-      "ru": "Посетителей пляжа Банг-Сарай предупреждают не оставлять еду на виду в машинах и лодках: обезьяны забирают доступные продукты. Животных советуют не кормить и не приближаться к ним, поскольку их поведение непредсказуемо.",
-      "en": "Visitors to Bang Saray Beach are being warned not to leave food visible in cars or boats after monkeys took accessible provisions. People are advised not to feed or approach the animals because their behaviour can be unpredictable.",
-      "th": "ผู้มาเยือนหาดบางเสร่ได้รับคำเตือนไม่ให้วางอาหารไว้ในรถหรือเรือในจุดที่มองเห็นได้ หลังลิงเข้ามาหยิบอาหาร และควรงดให้อาหารหรือเข้าใกล้ เพราะพฤติกรรมของสัตว์อาจคาดเดาไม่ได้",
+      "when": "12.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/tomorrowland-thailand-opens-in-pattayas-backyard-hotel-bookings-reach-90-574660",
+      "publishedAt": "2026-12-12",
+      "ru": "Фестиваль Tomorrowland Thailand открылся в Wisdom Valley в Бангламунге, а загрузка отелей в центре Паттайи достигла 90%. Трёхдневное событие проходит 11–13 декабря; возле площадки временами возникали пробки.",
+      "en": "Tomorrowland Thailand opened at Wisdom Valley in Banglamung as central Pattaya hotels reached 90% occupancy. The three-day event runs from 11–13 December, with intermittent congestion reported near the venue.",
+      "th": "Tomorrowland Thailand เปิดงานที่ Wisdom Valley อำเภอบางละมุง ขณะที่โรงแรมในใจกลางพัทยามียอดเข้าพักถึง 90% งานจัดระหว่างวันที่ 11–13 ธันวาคม และมีการจราจรติดขัดเป็นช่วง ๆ รอบพื้นที่จัดงาน",
       "sources": [
-        "https://www.pattayamail.com/news/monkeys-raid-food-from-cars-and-boats-at-bang-saray-beach-574634"
+        "https://www.pattayamail.com/latestnews/news/tomorrowland-thailand-opens-in-pattayas-backyard-hotel-bookings-reach-90-574660"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-12T06:56:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/monkeys-raid-food-from-cars-and-boats-at-bang-saray-beach-574634",
-        "summary": "Pattaya Mail displayed 2,559 views and 0 comments at observation time, compared with 1,266 views and 0 comments for the selected Koh Larn parking report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-13T06:57:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/tomorrowland-thailand-opens-in-pattayas-backyard-hotel-bookings-reach-90-574660",
+        "summary": "Pattaya Mail displayed 1,421 views and 0 comments at observation time, compared with 1,006 views and 0 comments for the selected Chonburi PM2.5 report. These same-site counters do not establish a citywide popularity ranking."
       }
     },
     {
       "category": "pattaya",
-      "when": "11.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/out-of-hand-out-of-space-rental-bikes-wreak-havoc-at-koh-larns-na-baan-pier-574599",
-      "publishedAt": "2026-12-11",
-      "ru": "Муниципальные инспекторы Ко Лана потребовали убрать прокатные мотоциклы, которые занимают проезжую часть и мешают пешеходам у пирса На-Баан. Операторов предупредили: за повторные нарушения последуют меры по действующим правилам.",
-      "en": "Koh Larn municipal officers ordered rental motorcycles to be moved after they encroached on traffic lanes and obstructed pedestrians near Na Baan Pier. Operators were warned that repeat violations would bring action under existing rules.",
-      "th": "เจ้าหน้าที่เทศกิจเกาะล้านสั่งให้ผู้ประกอบการย้ายรถจักรยานยนต์เช่าที่จอดล้ำผิวจราจรและกีดขวางคนเดินเท้าบริเวณท่าเรือหน้าบ้าน พร้อมเตือนว่าหากฝ่าฝืนซ้ำจะดำเนินการตามกฎระเบียบ",
+      "when": "12.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/chonburi-faces-unhealthy-pm2-5-pollution-pattaya-residents-urged-to-take-care-574651",
+      "publishedAt": "2026-12-12",
+      "ru": "В Чонбури, включая Паттайю, концентрация PM2.5 превысила 150 в нескольких районах и достигла красного, опасного для здоровья уровня. Жителям советуют сократить нагрузки на улице, следить за качеством воздуха и при выходе использовать плотно прилегающий респиратор N95.",
+      "en": "PM2.5 readings exceeded 150 in several parts of Chonburi, including Pattaya, reaching the red unhealthy category. Residents are advised to limit strenuous outdoor activity, monitor air quality and wear a well-fitted N95 respirator when outside.",
+      "th": "ค่าฝุ่น PM2.5 ในหลายพื้นที่ของชลบุรีรวมถึงพัทยาสูงเกิน 150 และอยู่ในระดับสีแดงที่กระทบต่อสุขภาพ ประชาชนควรลดกิจกรรมหนักกลางแจ้ง ติดตามคุณภาพอากาศ และสวมหน้ากาก N95 ที่กระชับเมื่อต้องออกนอกอาคาร",
       "sources": [
-        "https://www.pattayamail.com/news/out-of-hand-out-of-space-rental-bikes-wreak-havoc-at-koh-larns-na-baan-pier-574599"
+        "https://www.pattayamail.com/news/chonburi-faces-unhealthy-pm2-5-pollution-pattaya-residents-urged-to-take-care-574651"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-12T06:56:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/out-of-hand-out-of-space-rental-bikes-wreak-havoc-at-koh-larns-na-baan-pier-574599",
-        "summary": "Pattaya Mail displayed 1,266 views and 0 comments at observation time, compared with 2,559 views and 0 comments for the selected Bang Saray monkey report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-13T06:57:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/chonburi-faces-unhealthy-pm2-5-pollution-pattaya-residents-urged-to-take-care-574651",
+        "summary": "Pattaya Mail displayed 1,006 views and 0 comments at observation time, compared with 1,421 views and 0 comments for the selected Tomorrowland report. These same-site counters do not establish a citywide popularity ranking."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-mea-meter-letter-thailand-2026-12",
+      "title": {
+        "ru": "Поддельное письмо MEA о замене счётчика",
+        "en": "Fake MEA meter-replacement letter",
+        "th": "หนังสือปลอมแอบอ้าง กฟน. เรื่องเปลี่ยนมิเตอร์"
+      },
+      "text": {
+        "ru": "12 декабря Центр противодействия фейковым новостям сообщил о поддельном письме, которое обещает замену электросчётчика и права по несуществующей программе. Metropolitan Electricity Authority подтвердила, что не рассылает такие уведомления или сертификаты.",
+        "en": "On 12 December, Thailand’s Anti-Fake News Center warned about a fake letter promising an electricity-meter replacement and rights under a nonexistent programme. The Metropolitan Electricity Authority confirmed that it does not send such notices or certificates.",
+        "th": "วันที่ 12 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนหนังสือปลอมที่อ้างการเปลี่ยนมิเตอร์ไฟฟ้าและสิทธิประกันโครงการ โดยการไฟฟ้านครหลวงยืนยันว่าไม่มีนโยบายส่งหนังสือแจ้งหรือเอกสารรับรองลักษณะดังกล่าว"
+      },
+      "do": {
+        "ru": "Не переходите по ссылкам и не сканируйте QR-коды из такого письма, не раскрывайте личные или финансовые данные. Проверяйте уведомления напрямую через официальный сайт MEA или круглосуточный контактный центр 1130.",
+        "en": "Do not open links or scan QR codes in such a letter, and do not disclose personal or financial data. Verify notices directly through MEA’s official website or its 24-hour contact centre at 1130.",
+        "th": "อย่ากดลิงก์หรือสแกน QR Code ในหนังสือลักษณะนี้ และอย่าเปิดเผยข้อมูลส่วนบุคคลหรือข้อมูลทางการเงิน ให้ตรวจสอบผ่านเว็บไซต์ทางการของ MEA หรือ MEA Call Center 1130 ตลอด 24 ชั่วโมง"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/mea-document/"
+      ],
+      "verifiedAt": "2026-12-12"
+    },
     {
       "id": "fake-baac-personal-loan-page-thailand-2026-12",
       "title": {
@@ -251,29 +274,6 @@
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "trending-product-transfer-scam-thailand-2026-10",
-      "title": {
-        "ru": "Дешёвый трендовый товар — магазин исчезает после перевода",
-        "en": "Cheap trending product — shop vanishes after transfer",
-        "th": "ของฮิตราคาถูก ร้านหายหลังโอน"
-      },
-      "text": {
-        "ru": "30 октября официальный центр предупредил: мошенники используют ажиотаж и низкую цену, торопят с переводом, а затем закрывают магазин или не отправляют товар.",
-        "en": "On 30 October, the official centre warned that scammers exploit trends and low prices, rush bank transfers, then close the shop or never deliver.",
-        "th": "30 ตุลาคม ศูนย์ต่อต้านข่าวปลอมเตือนว่ามิจฉาชีพใช้กระแสสินค้าและราคาถูกเร่งให้โอน ก่อนปิดร้านหรือไม่ส่งของ"
-      },
-      "do": {
-        "ru": "Не переводите из-за фраз «осталось мало»; проверьте продавца и имя счёта, используйте защиту покупателя.",
-        "en": "Do not transfer because stock is “limited”; verify the seller and account name, and use buyer protection.",
-        "th": "อย่ารีบโอนเพราะคำว่าเหลือน้อย ตรวจชื่อบัญชีและผู้ขายผ่านแหล่งทางการ และใช้ระบบคุ้มครองผู้ซื้อ"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/trending-products/"
-      ],
-      "verifiedAt": "2026-10-30"
-    },
-    {
       "id": "fake-free-trip-prize-thailand-2026-11",
       "title": {
         "ru": "«Бесплатная поездка» с доплатой по SMS",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-11 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters: 29 views and 0 comments for the Thailand cyber-cooperation report, 280 views and 0 comments for the Khao Mai Kaew traffic report, and 233 views and 0 comments for the Koh Larn bridge report at 06:58 Bangkok time. Reuters and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 10 December was added for a fake cyber-police TikTok account; the oldest overlapping October impersonation warning left the 12-card active set with its original date unchanged elsewhere. No Telegram sending."
+  "selection": "Reviewed 2026-12-13 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the previous Bangkok calendar date. Public metrics observed at 06:57 Bangkok time were 155 views and 0 reactions on Thailand.go.th, plus Pattaya Mail counters of 632 views and 0 comments for the Thailand industrial-statistics report, 1,421 views and 0 comments for Tomorrowland, and 1,006 views and 0 comments for the Chonburi PM2.5 report. NASA exposed no comparable public engagement totals, and counters across sites are not directly comparable, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 12 December was added for a fake MEA meter-replacement letter; the oldest 30 October shopping-transfer warning was removed to keep the 12-card active set. No Telegram sending."
 }
