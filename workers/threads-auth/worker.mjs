@@ -21,6 +21,103 @@ async function threads(env, path, method = "GET") {
   return data;
 }
 
+const INSTAGRAM_API = "https://graph.instagram.com/v24.0";
+
+async function instagramRequest(token, path, body) {
+  const response = await fetch(INSTAGRAM_API + path, {
+    method: body ? "POST" : "GET",
+    headers: { Authorization: `Bearer ${token}` },
+    body,
+    signal: AbortSignal.timeout(12000),
+  });
+  const data = await response.json();
+  if (!response.ok) {
+    const code = Number.isInteger(data.error?.code) ? data.error.code : "unknown";
+    throw new Error(`Instagram HTTP ${response.status}, code ${code}`);
+  }
+  return data;
+}
+
+async function publishReel(storage, env, reel) {
+  const token = env.INSTAGRAM_ACCESS_TOKEN?.trim();
+  if (!token) return Response.json({ state: "missing_token" }, { status: 503 });
+
+  const key = `reel:${reel.id}`;
+  let receipt = await storage.get(key);
+  if (receipt && ["creating", "publishing", "published", "failed"].includes(receipt.state)) {
+    return Response.json(receipt);
+  }
+
+  if (!receipt) {
+    const account = await instagramRequest(token, "/me?fields=user_id,username");
+    const accountId = String(account.user_id);
+    if (account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(accountId)) {
+      return Response.json({ state: "account_mismatch" }, { status: 409 });
+    }
+    const claimed = await storage.transaction(async txn => {
+      if (await txn.get(key)) return false;
+      await txn.put(key, { state: "creating" });
+      return true;
+    });
+    if (!claimed) return Response.json({ state: "already_claimed" });
+
+    const form = new URLSearchParams({
+      media_type: "REELS", video_url: reel.videoUrl, caption: reel.caption,
+    });
+    const container = await instagramRequest(token, `/${accountId}/media`, form);
+    if (!/^\d+$/.test(String(container.id))) throw new Error("Instagram returned no container ID");
+    receipt = { state: "processing", containerId: String(container.id), accountId };
+    await storage.put(key, receipt);
+  }
+
+  const details = await instagramRequest(token, `/${receipt.containerId}?fields=status_code`);
+  if (["ERROR", "EXPIRED"].includes(details.status_code)) {
+    receipt.state = "failed";
+    await storage.put(key, receipt);
+    return Response.json(receipt);
+  }
+  if (details.status_code !== "FINISHED") return Response.json(receipt);
+
+  const claimed = await storage.transaction(async txn => {
+    const current = await txn.get(key);
+    if (current?.state !== "processing") return false;
+    await txn.put(key, { ...current, state: "publishing" });
+    return true;
+  });
+  if (!claimed) return Response.json({ state: "already_claimed" });
+
+  const result = await instagramRequest(token, `/${receipt.accountId}/media_publish`,
+    new URLSearchParams({ creation_id: receipt.containerId }));
+  if (!/^\d+$/.test(String(result.id))) throw new Error("Instagram returned no published media ID");
+  const published = { state: "published", id: String(result.id) };
+  await storage.put(key, published);
+  return Response.json(published);
+}
+
+async function runInstagramQueue(env, scheduledTime) {
+  const entries = JSON.parse(env.INSTAGRAM_REELS_QUEUE);
+  if (!Array.isArray(entries)) throw new Error("Instagram queue must be an array");
+
+  const ledger = env.THREADS_QUEUE.getByName("instagram");
+  for (const reel of entries) {
+    const age = scheduledTime - Date.parse(reel?.publishAt);
+    if (!(age >= 0 && age < 8 * 60 * 60 * 1000) || reel.reviewed !== true ||
+        typeof reel.id !== "string" || !/^[a-z0-9-]{1,100}$/.test(reel.id) ||
+        typeof reel.caption !== "string" || typeof reel.videoUrl !== "string" ||
+        !reel.videoUrl.startsWith("https://")) continue;
+
+    try {
+      const response = await ledger.fetch("https://queue.internal/instagram-reel", {
+        method: "POST", body: JSON.stringify(reel),
+      });
+      const result = await response.json();
+      console.log("Instagram Reel", reel.id, result.state);
+    } catch {
+      console.warn("Instagram Reel attempt requires review", reel.id);
+    }
+  }
+}
+
 export class ThreadsQueue {
   constructor(state, env) {
     this.storage = state.storage;
@@ -28,6 +125,14 @@ export class ThreadsQueue {
   }
 
   async fetch(request) {
+    if (request.method === "POST" && new URL(request.url).pathname === "/instagram-reel") {
+      try {
+        return await publishReel(this.storage, this.env, await request.json());
+      } catch (error) {
+        console.warn("Instagram Reel failed", error.message);
+        return Response.json({ state: "request_failed" }, { status: 502 });
+      }
+    }
     if (request.method === "GET") {
       const receipts = await this.storage.list({ prefix: "post:" });
       return Response.json(Array.from(receipts, ([key, value]) => ({
@@ -125,6 +230,11 @@ export class ThreadsQueue {
 
 export default {
   async scheduled(controller, env, ctx) {
+    if (env.INSTAGRAM_REELS_QUEUE) {
+      ctx.waitUntil(runInstagramQueue(env, controller.scheduledTime).catch(() => {
+        console.warn("Instagram queue configuration could not be read");
+      }));
+    }
     // Independent failure domain: reply processing cannot stop the post queue.
     // Owner21Nov: comments only at09:00,15:00,21:00 Asia/Bangkok.
     // Keep the existing cron for comment checks while the old post queue is paused.
