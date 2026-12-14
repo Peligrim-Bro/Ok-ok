@@ -199,6 +199,33 @@ export default {
       return Response.json({ receipts: await response.json() }, { headers });
     }
 
+    if (request.method === "GET" && url.pathname === "/instagram-check") {
+      if (!env.INSTAGRAM_ACCESS_TOKEN) return Response.json({ ok: false }, { status: 503, headers });
+
+      const options = {
+        headers: { Authorization: `Bearer ${env.INSTAGRAM_ACCESS_TOKEN}` },
+        signal: AbortSignal.timeout(8000),
+      };
+      try {
+        const profile = await fetch("https://graph.instagram.com/v24.0/me?fields=user_id,username", options);
+        const account = await profile.json();
+        if (!profile.ok || account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(String(account.user_id))) {
+          return Response.json({ ok: false, accountVerified: false }, { status: 502, headers });
+        }
+        const limit = await fetch(
+          `https://graph.instagram.com/v24.0/${account.user_id}/content_publishing_limit?fields=quota_usage,config`,
+          options,
+        );
+        const quota = await limit.json();
+        const publishingAccess = limit.ok && Array.isArray(quota.data) && quota.data.length > 0;
+        return Response.json({ ok: publishingAccess, accountVerified: true, publishingAccess }, {
+          status: publishingAccess ? 200 : 502, headers,
+        });
+      } catch {
+        return Response.json({ ok: false }, { status: 502, headers });
+      }
+    }
+
     if (request.method === "GET" && url.pathname === "/threads-check") {
       if (!env.THREADS_ACCESS_TOKEN) {
         return Response.json({ ok: false, reason: "missing_secret" }, { status: 503, headers });
