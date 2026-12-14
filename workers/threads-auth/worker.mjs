@@ -215,7 +215,7 @@ export class ThreadsQueue {
           // Keep the receipt even if the permalink is not available yet.
         }
       }
-      return Response.json({ state: receipt?.state ?? "queued", permalink: receipt?.permalink ?? null }, {
+      return Response.json({ state: receipt?.state ?? "paused", permalink: receipt?.permalink ?? null }, {
         headers: { "Cache-Control": "no-store" },
       });
     }
@@ -333,9 +333,6 @@ const FIRST_INSTAGRAM_REEL = {
 
 export default {
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([FIRST_INSTAGRAM_REEL])).catch(() => {
-      console.warn("Smart Socket Reel queue could not be read");
-    }));
     if (env.INSTAGRAM_REELS_QUEUE) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", env.INSTAGRAM_REELS_QUEUE).catch(() => {
         console.warn("Instagram queue configuration could not be read");
