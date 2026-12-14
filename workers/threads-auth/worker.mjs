@@ -202,6 +202,23 @@ export class ThreadsQueue {
 
   async fetch(request) {
     const path = new URL(request.url).pathname;
+    if (request.method === "GET" && path === "/instagram-first-reel") {
+      const receipt = await this.storage.get("reel:" + FIRST_INSTAGRAM_REEL.id);
+      if (receipt?.state === "published" && !receipt.permalink) {
+        try {
+          const media = await instagramRequest(this.env.INSTAGRAM_ACCESS_TOKEN.trim(), `/${receipt.id}?fields=permalink`);
+          if (media.permalink) {
+            receipt.permalink = media.permalink;
+            await this.storage.put("reel:" + FIRST_INSTAGRAM_REEL.id, receipt);
+          }
+        } catch {
+          // Keep the receipt even if the permalink is not available yet.
+        }
+      }
+      return Response.json({ state: receipt?.state ?? "queued", permalink: receipt?.permalink ?? null }, {
+        headers: { "Cache-Control": "no-store" },
+      });
+    }
     if (request.method === "POST" && ["/instagram-reel", "/facebook-reel"].includes(path)) {
       const publish = path === "/facebook-reel" ? publishFacebookReel : publishReel;
       try {
@@ -306,8 +323,19 @@ export class ThreadsQueue {
   }
 }
 
+const FIRST_INSTAGRAM_REEL = {
+  "id": "smart-socket-2026-12-14",
+  "publishAt": "2026-12-14T06:00:00Z",
+  "reviewed": true,
+  "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/2bd75a37b298f35ecf8abe0ec3c75ad58e1065a8/media/instagram/khan-smart-socket.mp4",
+  "caption": "Попросил умную розетку выключить свет. Она выбрала обновиться. 😏\n\nOK-OK.click · NOMADARO в Telegram: @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Стимпанк #УмныйДом"
+};
+
 export default {
   async scheduled(controller, env, ctx) {
+    ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([FIRST_INSTAGRAM_REEL])).catch(() => {
+      console.warn("Smart Socket Reel queue could not be read");
+    }));
     if (env.INSTAGRAM_REELS_QUEUE) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", env.INSTAGRAM_REELS_QUEUE).catch(() => {
         console.warn("Instagram queue configuration could not be read");
@@ -390,6 +418,11 @@ export default {
       const ledger = env.THREADS_QUEUE.getByName("production");
       const response = await ledger.fetch("https://queue.internal/receipts");
       return Response.json({ receipts: await response.json() }, { headers });
+    }
+
+    if (request.method === "GET" && url.pathname === "/instagram-first-reel") {
+      const ledger = env.THREADS_QUEUE.getByName("instagram");
+      return ledger.fetch("https://queue.internal/instagram-first-reel");
     }
 
     if (request.method === "GET" && url.pathname === "/facebook-check") {
