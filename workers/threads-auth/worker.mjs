@@ -53,7 +53,7 @@ async function publishReel(storage, env, reel) {
 
   const key = `reel:${reel.id}`;
   let receipt = await storage.get(key);
-  if (receipt && ["creating", "publishing", "published", "failed"].includes(receipt.state)) {
+  if (receipt && ["creating", "published", "failed"].includes(receipt.state)) {
     return Response.json(receipt);
   }
 
@@ -79,6 +79,15 @@ async function publishReel(storage, env, reel) {
   }
 
   const details = await instagramRequest(token, `/${receipt.containerId}?fields=status_code`);
+  if (receipt.state === "publishing" && details.status_code === "PUBLISHED") {
+    const recent = await instagramRequest(token, `/${receipt.accountId}/media?fields=id,caption,media_product_type,permalink&limit=25`);
+    const match = recent.data?.find(media => media.caption === reel.caption &&
+      (reel.imageUrl || media.media_product_type === "REELS"));
+    if (!match) return Response.json(receipt);
+    const published = { state: "published", id: String(match.id), permalink: match.permalink };
+    await storage.put(key, published);
+    return Response.json(published);
+  }
   if (["ERROR", "EXPIRED"].includes(details.status_code)) {
     receipt.state = "failed";
     await storage.put(key, receipt);
@@ -88,14 +97,31 @@ async function publishReel(storage, env, reel) {
 
   const claimed = await storage.transaction(async txn => {
     const current = await txn.get(key);
-    if (current?.state !== "processing") return false;
-    await txn.put(key, { ...current, state: "publishing" });
+    const canRetry = current?.state === "publishing" &&
+      Date.now() - (current.publishAttemptAt ?? 0) >= 10 * 60 * 1000 &&
+      (current.publishAttempts ?? 1) < 3;
+    if (current?.state !== "processing" && !canRetry) return false;
+    await txn.put(key, { ...current, state: "publishing", publishAttemptAt: Date.now(),
+      publishAttempts: (current.publishAttempts ?? (canRetry ? 1 : 0)) + 1 });
     return true;
   });
   if (!claimed) return Response.json({ state: "already_claimed" });
 
-  const result = await instagramRequest(token, `/${receipt.accountId}/media_publish`,
-    new URLSearchParams({ creation_id: receipt.containerId }));
+  let result;
+  try {
+    result = await instagramRequest(token, `/${receipt.accountId}/media_publish`,
+      new URLSearchParams({ creation_id: receipt.containerId }));
+  } catch (error) {
+    if (Number.isInteger(error.metaCode)) {
+      await storage.transaction(async txn => {
+        const current = await txn.get(key);
+        if (current?.state === "publishing") {
+          await txn.put(key, { ...current, metaCode: error.metaCode });
+        }
+      });
+    }
+    throw error;
+  }
   if (!/^\d+$/.test(String(result.id))) throw new Error("Instagram returned no published media ID");
   const published = { state: "published", id: String(result.id) };
   await storage.put(key, published);
@@ -219,7 +245,7 @@ export class ThreadsQueue {
           // Keep the receipt even if the permalink is not available yet.
         }
       }
-      return Response.json({ state: receipt?.state ?? (path === "/instagram-first-reel" ? "paused" : "queued"), permalink: receipt?.permalink ?? null }, {
+      return Response.json({ state: receipt?.state ?? (path === "/instagram-first-reel" ? "paused" : "queued"), permalink: receipt?.permalink ?? null, ...(receipt?.metaCode ? { metaCode: receipt.metaCode } : {}) }, {
         headers: { "Cache-Control": "no-store" },
       });
     }
