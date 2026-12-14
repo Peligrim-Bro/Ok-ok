@@ -203,8 +203,9 @@ export class ThreadsQueue {
 
   async fetch(request) {
     const path = new URL(request.url).pathname;
-    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic"].includes(path)) {
-      const post = path === "/instagram-first-comic" ? FIRST_INSTAGRAM_COMIC : FIRST_INSTAGRAM_REEL;
+    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription"].includes(path)) {
+      const post = path === "/instagram-charging-subscription" ? CHARGING_SUBSCRIPTION
+        : path === "/instagram-first-comic" ? FIRST_INSTAGRAM_COMIC : FIRST_INSTAGRAM_REEL;
       const receiptKey = "reel:" + post.id;
       const receipt = await this.storage.get(receiptKey);
       if (receipt?.state === "published" && !receipt.permalink) {
@@ -218,7 +219,7 @@ export class ThreadsQueue {
           // Keep the receipt even if the permalink is not available yet.
         }
       }
-      return Response.json({ state: receipt?.state ?? (path === "/instagram-first-comic" ? "queued" : "paused"), permalink: receipt?.permalink ?? null }, {
+      return Response.json({ state: receipt?.state ?? (path === "/instagram-first-reel" ? "paused" : "queued"), permalink: receipt?.permalink ?? null }, {
         headers: { "Cache-Control": "no-store" },
       });
     }
@@ -326,6 +327,14 @@ export class ThreadsQueue {
   }
 }
 
+const CHARGING_SUBSCRIPTION = {
+  "id": "charging-subscription-2026-12-14",
+  "publishAt": "2026-12-14T07:45:00Z",
+  "reviewed": true,
+  "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/863f8d3bf0832972ee7e4ddbe8e8a43a8215054a/media/instagram/charging-subscription-silent.mp4",
+  "caption": "Зарядка по подписке. Один процент до свободы.\nВымышленный гаджет. Знакомая бизнес-модель.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Стимпанк"
+};
+
 const FIRST_INSTAGRAM_COMIC = {
   "id": "smart-socket-comic-2026-12-14",
   "publishAt": "2026-12-14T06:30:00Z",
@@ -348,6 +357,12 @@ export default {
     if (comicAge >= 0 && comicAge < 8 * 60 * 60 * 1000) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([FIRST_INSTAGRAM_COMIC])).catch(() => {
         console.warn("Instagram comic queue could not be read");
+      }));
+    }
+    const subscriptionAge = controller.scheduledTime - Date.parse(CHARGING_SUBSCRIPTION.publishAt);
+    if (subscriptionAge >= 0 && subscriptionAge < 8 * 60 * 60 * 1000) {
+      ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([CHARGING_SUBSCRIPTION])).catch(() => {
+        console.warn("Charging Subscription Reel could not be queued");
       }));
     }
     if (env.INSTAGRAM_REELS_QUEUE) {
@@ -434,7 +449,7 @@ export default {
       return Response.json({ receipts: await response.json() }, { headers });
     }
 
-    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic"].includes(url.pathname)) {
+    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription"].includes(url.pathname)) {
       const ledger = env.THREADS_QUEUE.getByName("instagram");
       return ledger.fetch("https://queue.internal" + url.pathname);
     }
