@@ -102,11 +102,79 @@ async function publishReel(storage, env, reel) {
   return Response.json(published);
 }
 
-async function runInstagramQueue(env, scheduledTime) {
-  const entries = JSON.parse(env.INSTAGRAM_REELS_QUEUE);
+async function facebookPage(token, pageId) {
+  if (!/^\d+$/.test(pageId ?? "")) return false;
+  const page = await instagramRequest(token, "/me?fields=id");
+  return String(page.id) === pageId;
+}
+
+async function publishFacebookReel(storage, env, reel) {
+  const token = env.FACEBOOK_PAGE_ACCESS_TOKEN?.trim();
+  const pageId = env.FACEBOOK_PAGE_ID?.trim();
+  if (!token || !pageId) return Response.json({ state: "missing_page_config" }, { status: 503 });
+
+  const key = `reel:${reel.id}`;
+  let receipt = await storage.get(key);
+  if (receipt?.state === "submitted" && receipt.pageId === pageId) {
+    const video = await instagramRequest(token, `/${receipt.videoId}?fields=status,permalink_url`);
+    if (video.permalink_url && video.status?.publishing_phase?.status === "complete") {
+      receipt = { ...receipt, state: "published", permalink: video.permalink_url };
+      await storage.put(key, receipt);
+    }
+    return Response.json(receipt);
+  }
+  if (receipt && receipt.state !== "uploaded") return Response.json(receipt);
+
+  if (!receipt) {
+    if (!await facebookPage(token, pageId)) {
+      return Response.json({ state: "page_mismatch" }, { status: 409 });
+    }
+    const claimed = await storage.transaction(async txn => {
+      if (await txn.get(key)) return false;
+      await txn.put(key, { state: "creating" });
+      return true;
+    });
+    if (!claimed) return Response.json({ state: "already_claimed" });
+
+    const session = await instagramRequest(token, "/me/video_reels", new URLSearchParams({ upload_phase: "start" }));
+    const videoId = String(session.video_id);
+    if (!/^\d+$/.test(videoId)) throw new Error("Facebook returned no upload ID");
+    await storage.put(key, { state: "uploading", videoId, pageId });
+    const uploaded = await fetch(`https://rupload.facebook.com/video-upload/v24.0/${videoId}`, {
+      method: "POST",
+      redirect: "error",
+      headers: { Authorization: `OAuth ${token}`, file_url: reel.videoUrl },
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!uploaded.ok || (await uploaded.json()).success !== true) {
+      throw new Error(`Facebook hosted upload failed (HTTP ${uploaded.status})`);
+    }
+    receipt = { state: "uploaded", videoId, pageId };
+    await storage.put(key, receipt);
+  }
+
+  if (receipt.pageId !== pageId) return Response.json({ state: "page_mismatch" }, { status: 409 });
+  const claimed = await storage.transaction(async txn => {
+    const current = await txn.get(key);
+    if (current?.state !== "uploaded") return false;
+    await txn.put(key, { ...current, state: "publishing" });
+    return true;
+  });
+  if (!claimed) return Response.json({ state: "already_claimed" });
+  const finished = await instagramRequest(token, "/me/video_reels", new URLSearchParams({
+    upload_phase: "finish", video_id: receipt.videoId, video_state: "PUBLISHED", description: reel.caption,
+  }));
+  if (finished.success !== true) throw new Error("Facebook did not accept publication");
+  const submitted = { ...receipt, state: "submitted" };
+  await storage.put(key, submitted);
+  return Response.json(submitted);
+}
+
+async function runReelQueue(env, scheduledTime, platform, config) {
+  const entries = JSON.parse(config);
   if (!Array.isArray(entries)) throw new Error("Instagram queue must be an array");
 
-  const ledger = env.THREADS_QUEUE.getByName("instagram");
+  const ledger = env.THREADS_QUEUE.getByName(platform);
   for (const reel of entries) {
     const age = scheduledTime - Date.parse(reel?.publishAt);
     if (!(age >= 0 && age < 8 * 60 * 60 * 1000) || reel.reviewed !== true ||
@@ -115,13 +183,13 @@ async function runInstagramQueue(env, scheduledTime) {
         !reel.videoUrl.startsWith("https://")) continue;
 
     try {
-      const response = await ledger.fetch("https://queue.internal/instagram-reel", {
+      const response = await ledger.fetch(`https://queue.internal/${platform}-reel`, {
         method: "POST", body: JSON.stringify(reel),
       });
       const result = await response.json();
-      console.log("Instagram Reel", reel.id, result.state);
+      console.log(platform, "Reel", reel.id, result.state);
     } catch {
-      console.warn("Instagram Reel attempt requires review", reel.id);
+      console.warn(platform, "Reel attempt requires review", reel.id);
     }
   }
 }
@@ -133,11 +201,13 @@ export class ThreadsQueue {
   }
 
   async fetch(request) {
-    if (request.method === "POST" && new URL(request.url).pathname === "/instagram-reel") {
+    const path = new URL(request.url).pathname;
+    if (request.method === "POST" && ["/instagram-reel", "/facebook-reel"].includes(path)) {
+      const publish = path === "/facebook-reel" ? publishFacebookReel : publishReel;
       try {
-        return await publishReel(this.storage, this.env, await request.json());
+        return await publish(this.storage, this.env, await request.json());
       } catch (error) {
-        console.warn("Instagram Reel failed", error.message);
+        console.warn("Reel failed", error.message);
         return Response.json({ state: "request_failed" }, { status: 502 });
       }
     }
@@ -239,8 +309,13 @@ export class ThreadsQueue {
 export default {
   async scheduled(controller, env, ctx) {
     if (env.INSTAGRAM_REELS_QUEUE) {
-      ctx.waitUntil(runInstagramQueue(env, controller.scheduledTime).catch(() => {
+      ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", env.INSTAGRAM_REELS_QUEUE).catch(() => {
         console.warn("Instagram queue configuration could not be read");
+      }));
+    }
+    if (env.FACEBOOK_REELS_QUEUE) {
+      ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "facebook", env.FACEBOOK_REELS_QUEUE).catch(() => {
+        console.warn("Facebook queue configuration could not be read");
       }));
     }
     // Independent failure domain: reply processing cannot stop the post queue.
@@ -315,6 +390,18 @@ export default {
       const ledger = env.THREADS_QUEUE.getByName("production");
       const response = await ledger.fetch("https://queue.internal/receipts");
       return Response.json({ receipts: await response.json() }, { headers });
+    }
+
+    if (request.method === "GET" && url.pathname === "/facebook-check") {
+      const token = env.FACEBOOK_PAGE_ACCESS_TOKEN?.trim();
+      const pageId = env.FACEBOOK_PAGE_ID?.trim();
+      if (!token || !pageId) return Response.json({ pageVerified: false, configured: false }, { status: 503, headers });
+      try {
+        const pageVerified = await facebookPage(token, pageId);
+        return Response.json({ pageVerified, configured: true }, { status: pageVerified ? 200 : 502, headers });
+      } catch (error) {
+        return Response.json({ pageVerified: false, configured: true, metaCode: error.metaCode }, { status: 502, headers });
+      }
     }
 
     if (request.method === "GET" && url.pathname === "/instagram-check") {
