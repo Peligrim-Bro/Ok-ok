@@ -69,9 +69,9 @@ async function publishReel(storage, env, reel) {
     });
     if (!claimed) return Response.json({ state: "already_claimed" });
 
-    const form = new URLSearchParams({
-      media_type: "REELS", video_url: reel.videoUrl, caption: reel.caption,
-    });
+    const form = new URLSearchParams(reel.imageUrl
+      ? { image_url: reel.imageUrl, caption: reel.caption }
+      : { media_type: "REELS", video_url: reel.videoUrl, caption: reel.caption });
     const container = await instagramRequest(token, `/${accountId}/media`, form);
     if (!/^\d+$/.test(String(container.id))) throw new Error("Instagram returned no container ID");
     receipt = { state: "processing", containerId: String(container.id), accountId };
@@ -177,10 +177,11 @@ async function runReelQueue(env, scheduledTime, platform, config) {
   const ledger = env.THREADS_QUEUE.getByName(platform);
   for (const reel of entries) {
     const age = scheduledTime - Date.parse(reel?.publishAt);
+    const mediaUrl = platform === "instagram" ? reel?.imageUrl ?? reel?.videoUrl : reel?.videoUrl;
     if (!(age >= 0 && age < 8 * 60 * 60 * 1000) || reel.reviewed !== true ||
         typeof reel.id !== "string" || !/^[a-z0-9-]{1,100}$/.test(reel.id) ||
-        typeof reel.caption !== "string" || typeof reel.videoUrl !== "string" ||
-        !reel.videoUrl.startsWith("https://")) continue;
+        typeof reel.caption !== "string" || typeof mediaUrl !== "string" ||
+        !mediaUrl.startsWith("https://")) continue;
 
     try {
       const response = await ledger.fetch(`https://queue.internal/${platform}-reel`, {
@@ -202,20 +203,22 @@ export class ThreadsQueue {
 
   async fetch(request) {
     const path = new URL(request.url).pathname;
-    if (request.method === "GET" && path === "/instagram-first-reel") {
-      const receipt = await this.storage.get("reel:" + FIRST_INSTAGRAM_REEL.id);
+    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic"].includes(path)) {
+      const post = path === "/instagram-first-comic" ? FIRST_INSTAGRAM_COMIC : FIRST_INSTAGRAM_REEL;
+      const receiptKey = "reel:" + post.id;
+      const receipt = await this.storage.get(receiptKey);
       if (receipt?.state === "published" && !receipt.permalink) {
         try {
           const media = await instagramRequest(this.env.INSTAGRAM_ACCESS_TOKEN.trim(), `/${receipt.id}?fields=permalink`);
           if (media.permalink) {
             receipt.permalink = media.permalink;
-            await this.storage.put("reel:" + FIRST_INSTAGRAM_REEL.id, receipt);
+            await this.storage.put(receiptKey, receipt);
           }
         } catch {
           // Keep the receipt even if the permalink is not available yet.
         }
       }
-      return Response.json({ state: receipt?.state ?? "paused", permalink: receipt?.permalink ?? null }, {
+      return Response.json({ state: receipt?.state ?? (path === "/instagram-first-comic" ? "queued" : "paused"), permalink: receipt?.permalink ?? null }, {
         headers: { "Cache-Control": "no-store" },
       });
     }
@@ -323,6 +326,14 @@ export class ThreadsQueue {
   }
 }
 
+const FIRST_INSTAGRAM_COMIC = {
+  "id": "smart-socket-comic-2026-12-14",
+  "publishAt": "2026-12-14T06:30:00Z",
+  "reviewed": true,
+  "imageUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/614a48b97d502badef071948b377002a926c08aa/media/instagram/khan-smart-socket-comic.jpg",
+  "caption": "Хан: Да сука…\nЕва: Поздравляю. Тебя переиграла розетка.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Стимпанк #УмныйДом"
+};
+
 const FIRST_INSTAGRAM_REEL = {
   "id": "smart-socket-2026-12-14",
   "publishAt": "2026-12-14T06:00:00Z",
@@ -333,6 +344,9 @@ const FIRST_INSTAGRAM_REEL = {
 
 export default {
   async scheduled(controller, env, ctx) {
+    ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([FIRST_INSTAGRAM_COMIC])).catch(() => {
+      console.warn("Instagram comic queue could not be read");
+    }));
     if (env.INSTAGRAM_REELS_QUEUE) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", env.INSTAGRAM_REELS_QUEUE).catch(() => {
         console.warn("Instagram queue configuration could not be read");
@@ -417,9 +431,9 @@ export default {
       return Response.json({ receipts: await response.json() }, { headers });
     }
 
-    if (request.method === "GET" && url.pathname === "/instagram-first-reel") {
+    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic"].includes(url.pathname)) {
       const ledger = env.THREADS_QUEUE.getByName("instagram");
-      return ledger.fetch("https://queue.internal/instagram-first-reel");
+      return ledger.fetch("https://queue.internal" + url.pathname);
     }
 
     if (request.method === "GET" && url.pathname === "/facebook-check") {
