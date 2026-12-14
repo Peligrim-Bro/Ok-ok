@@ -229,6 +229,14 @@ export class ThreadsQueue {
 
   async fetch(request) {
     const path = new URL(request.url).pathname;
+    if (request.method === "GET" && path === "/instagram-khan-reels") {
+      const reels = await Promise.all([CHARGING_SUBSCRIPTION, ...KHAN_INSTAGRAM_REELS].map(async reel => {
+        const receipt = await this.storage.get("reel:" + reel.id);
+        return { id: reel.id, publishAt: reel.publishAt, state: receipt?.state ?? "queued",
+          permalink: receipt?.permalink ?? null };
+      }));
+      return Response.json(reels, { headers: { "Cache-Control": "no-store" } });
+    }
     if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription"].includes(path)) {
       const post = path === "/instagram-charging-subscription" ? CHARGING_SUBSCRIPTION
         : path === "/instagram-first-comic" ? FIRST_INSTAGRAM_COMIC : FIRST_INSTAGRAM_REEL;
@@ -361,6 +369,72 @@ const CHARGING_SUBSCRIPTION = {
   "caption": "Зарядка по подписке. Один процент до свободы.\nВымышленный гаджет. Знакомая бизнес-модель.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Стимпанк"
 };
 
+const KHAN_INSTAGRAM_REELS = [
+  {
+    "id": "khan-december-02-camera",
+    "publishAt": "2026-12-14T21:30:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/02-camera.mp4",
+    "caption": "Камера, которая следит слишком старательно\nКупил камеру для двери. Дверь вроде бы пока ни при чём.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #УмныйДом #Камеры"
+  },
+  {
+    "id": "khan-december-03-drone",
+    "publishAt": "2026-12-15T12:30:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/03-drone.mp4",
+    "caption": "Бесшумная доставка\nКофе прилетел. Тишина задерживается. Сатира про доставку дронами.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Дроны #Кофе"
+  },
+  {
+    "id": "khan-december-04-ai-fish",
+    "publishAt": "2026-12-15T19:00:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/04-ai-fish.mp4",
+    "caption": "Рыба мечты\nИИ улучшил улов. Рыбак говорит, что и сам так умеет.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #ИИ #Рыбалка"
+  },
+  {
+    "id": "khan-december-05-workspaces",
+    "publishAt": "2026-12-16T12:30:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/05-workspaces.mp4",
+    "caption": "Рабочий режим\nКогда у рабочего стола настроение бодрее, чем у тебя.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Работа"
+  },
+  {
+    "id": "khan-december-06-ai-coffee",
+    "publishAt": "2026-12-16T19:00:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/06-ai-coffee.mp4",
+    "caption": "ИИ и ложка кофе\nСатира. Спросил у ИИ про кофе. Получил повод выключить большой свет.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #ИИ #Технологии"
+  },
+  {
+    "id": "khan-december-07-sunset",
+    "publishAt": "2026-12-17T12:30:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/07-sunset.mp4",
+    "caption": "Закат на максималках\nВ игре сел аккумулятор. За окном ещё работает.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Игры #Гаджеты"
+  },
+  {
+    "id": "khan-december-08-folders",
+    "publishAt": "2026-12-17T19:00:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/08-folders.mp4",
+    "caption": "Сорок семь важных папок\nЗакрепил всё важное. Теперь попробуй найти важное.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Продуктивность #Технологии"
+  },
+  {
+    "id": "khan-december-09-notifications",
+    "publishAt": "2026-12-18T12:30:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/09-notifications.mp4",
+    "caption": "Краткое уведомление\nПопросил меньше уведомлений. О сокращении сообщили все устройства.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Уведомления"
+  },
+  {
+    "id": "khan-december-10-screen-protector",
+    "publishAt": "2026-12-18T19:00:00+07:00",
+    "reviewed": true,
+    "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/10-screen-protector.mp4",
+    "caption": "Идеальная пылинка\nЕсть люди, которые клеят стекло с первого раза. Хан сегодня почти один из них.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Смартфоны #Гаджеты"
+  }
+];
+
 const FIRST_INSTAGRAM_COMIC = {
   "id": "smart-socket-comic-2026-12-14",
   "publishAt": "2026-12-14T06:30:00Z",
@@ -389,6 +463,15 @@ export default {
     if (subscriptionAge >= 0 && subscriptionAge < 8 * 60 * 60 * 1000) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([CHARGING_SUBSCRIPTION])).catch(() => {
         console.warn("Charging Subscription Reel could not be queued");
+      }));
+    }
+    const dueKhanReels = KHAN_INSTAGRAM_REELS.filter(reel => {
+      const age = controller.scheduledTime - Date.parse(reel.publishAt);
+      return age >= 0 && age < 8 * 60 * 60 * 1000;
+    });
+    if (dueKhanReels.length) {
+      ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify(dueKhanReels)).catch(() => {
+        console.warn("Khan Instagram Reel queue could not be read");
       }));
     }
     if (env.INSTAGRAM_REELS_QUEUE) {
@@ -475,7 +558,7 @@ export default {
       return Response.json({ receipts: await response.json() }, { headers });
     }
 
-    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription"].includes(url.pathname)) {
+    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription", "/instagram-khan-reels"].includes(url.pathname)) {
       const ledger = env.THREADS_QUEUE.getByName("instagram");
       return ledger.fetch("https://queue.internal" + url.pathname);
     }
