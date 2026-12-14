@@ -21,7 +21,7 @@ async function threads(env, path, method = "GET") {
   return data;
 }
 
-const INSTAGRAM_API = "https://graph.instagram.com/v24.0";
+const INSTAGRAM_API = "https://graph.facebook.com/v24.0";
 
 async function instagramRequest(token, path, body) {
   const response = await fetch(INSTAGRAM_API + path, {
@@ -33,9 +33,18 @@ async function instagramRequest(token, path, body) {
   const data = await response.json();
   if (!response.ok) {
     const code = Number.isInteger(data.error?.code) ? data.error.code : "unknown";
-    throw new Error(`Instagram HTTP ${response.status}, code ${code}`);
+    const error = new Error(`Instagram HTTP ${response.status}, code ${code}`);
+    error.metaStatus = response.status;
+    error.metaCode = code;
+    throw error;
   }
   return data;
+}
+
+async function assignedInstagramAccount(token) {
+  const accounts = await instagramRequest(token, "/me/assigned_instagram_accounts?fields=id,username&limit=100");
+  const account = accounts.data?.find(item => item.username?.toLowerCase() === "cheerfultima");
+  return /^\d+$/.test(String(account?.id)) ? String(account.id) : null;
 }
 
 async function publishReel(storage, env, reel) {
@@ -49,9 +58,8 @@ async function publishReel(storage, env, reel) {
   }
 
   if (!receipt) {
-    const account = await instagramRequest(token, "/me?fields=user_id,username");
-    const accountId = String(account.user_id);
-    if (account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(accountId)) {
+    const accountId = await assignedInstagramAccount(token);
+    if (!accountId) {
       return Response.json({ state: "account_mismatch" }, { status: 409 });
     }
     const claimed = await storage.transaction(async txn => {
@@ -310,54 +318,22 @@ export default {
     }
 
     if (request.method === "GET" && url.pathname === "/instagram-check") {
-      if (!env.INSTAGRAM_ACCESS_TOKEN) return Response.json({ ok: false }, { status: 503, headers });
+      const token = env.INSTAGRAM_ACCESS_TOKEN?.trim();
+      const status = { login: "unified", ok: false, accountVerified: false, publishingAccess: false };
+      if (!token) return Response.json(status, { status: 503, headers });
 
-      const options = {
-        headers: { Authorization: `Bearer ${env.INSTAGRAM_ACCESS_TOKEN.trim()}` },
-        signal: AbortSignal.timeout(8000),
-      };
       try {
-        const profile = await fetch("https://graph.instagram.com/v24.0/me?fields=user_id,username", options);
-        const account = await profile.json();
-        if (!profile.ok) {
-          const message = String(account.error?.message ?? "");
-          const tokenIssue = /cannot parse|could not parse|malformed/i.test(message) ? "unreadable"
-            : /expired/i.test(message) ? "expired"
-            : /revoked|invalidat/i.test(message) ? "invalidated"
-            : "unspecified";
-          let facebookAcceptsToken = null;
-          if (account.error?.code === 190 && tokenIssue !== "expired" && tokenIssue !== "invalidated") {
-            try {
-              const facebook = await fetch("https://graph.facebook.com/v24.0/me?fields=id", {
-                ...options, signal: AbortSignal.timeout(5000),
-              });
-              const facebookProfile = await facebook.json();
-              if (facebook.ok && facebookProfile.id) facebookAcceptsToken = true;
-              else if (facebookProfile.error?.code === 190) facebookAcceptsToken = false;
-            } catch {
-              // The Instagram error remains available if the secondary check fails.
-            }
-          }
-          return Response.json({
-            ok: false, accountVerified: false, metaStatus: profile.status, tokenIssue, facebookAcceptsToken,
-            metaCode: Number.isInteger(account.error?.code) ? account.error.code : null,
-            metaSubcode: Number.isInteger(account.error?.error_subcode) ? account.error.error_subcode : null,
-          }, { status: 502, headers });
-        }
-        if (account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(String(account.user_id))) {
-          return Response.json({ ok: false, accountVerified: false }, { status: 502, headers });
-        }
-        const limit = await fetch(
-          `https://graph.instagram.com/v24.0/${account.user_id}/content_publishing_limit?fields=quota_usage,config`,
-          options,
-        );
-        const quota = await limit.json();
-        const publishingAccess = limit.ok && Array.isArray(quota.data) && quota.data.length > 0;
-        return Response.json({ ok: publishingAccess, accountVerified: true, publishingAccess }, {
-          status: publishingAccess ? 200 : 502, headers,
+        const accountId = await assignedInstagramAccount(token);
+        if (!accountId) return Response.json(status, { status: 502, headers });
+        status.accountVerified = true;
+        const quota = await instagramRequest(token, `/${accountId}/content_publishing_limit?fields=quota_usage,config`);
+        status.publishingAccess = Array.isArray(quota.data) && quota.data.length > 0;
+        status.ok = status.publishingAccess;
+        return Response.json(status, { status: status.ok ? 200 : 502, headers });
+      } catch (error) {
+        return Response.json({ ...status, metaStatus: error.metaStatus, metaCode: error.metaCode }, {
+          status: 502, headers,
         });
-      } catch {
-        return Response.json({ ok: false }, { status: 502, headers });
       }
     }
 
