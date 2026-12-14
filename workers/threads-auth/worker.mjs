@@ -331,7 +331,7 @@ const FIRST_INSTAGRAM_COMIC = {
   "publishAt": "2026-12-14T06:30:00Z",
   "reviewed": true,
   "imageUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/614a48b97d502badef071948b377002a926c08aa/media/instagram/khan-smart-socket-comic.jpg",
-  "caption": "Хан: Да сука…\nЕва: Поздравляю. Тебя переиграла розетка.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Стимпанк #УмныйДом"
+  "caption": "Хан: Да с…\nЕва: Поздравляю. Тебя переиграла розетка.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Стимпанк #УмныйДом"
 };
 
 const FIRST_INSTAGRAM_REEL = {
