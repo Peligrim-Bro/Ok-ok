@@ -210,8 +210,26 @@ export default {
         const profile = await fetch("https://graph.instagram.com/v24.0/me?fields=user_id,username", options);
         const account = await profile.json();
         if (!profile.ok) {
+          const message = String(account.error?.message ?? "");
+          const tokenIssue = /cannot parse|could not parse|malformed/i.test(message) ? "unreadable"
+            : /expired/i.test(message) ? "expired"
+            : /revoked|invalidat/i.test(message) ? "invalidated"
+            : "unspecified";
+          let facebookAcceptsToken = null;
+          if (account.error?.code === 190 && tokenIssue !== "expired" && tokenIssue !== "invalidated") {
+            try {
+              const facebook = await fetch("https://graph.facebook.com/v24.0/me?fields=id", {
+                ...options, signal: AbortSignal.timeout(5000),
+              });
+              const facebookProfile = await facebook.json();
+              if (facebook.ok && facebookProfile.id) facebookAcceptsToken = true;
+              else if (facebookProfile.error?.code === 190) facebookAcceptsToken = false;
+            } catch {
+              // The Instagram error remains available if the secondary check fails.
+            }
+          }
           return Response.json({
-            ok: false, accountVerified: false, metaStatus: profile.status,
+            ok: false, accountVerified: false, metaStatus: profile.status, tokenIssue, facebookAcceptsToken,
             metaCode: Number.isInteger(account.error?.code) ? account.error.code : null,
             metaSubcode: Number.isInteger(account.error?.error_subcode) ? account.error.error_subcode : null,
           }, { status: 502, headers });
