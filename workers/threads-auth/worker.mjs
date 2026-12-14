@@ -209,7 +209,13 @@ export default {
       try {
         const profile = await fetch("https://graph.instagram.com/v24.0/me?fields=user_id,username", options);
         const account = await profile.json();
-        if (!profile.ok || account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(String(account.user_id))) {
+        if (!profile.ok) {
+          return Response.json({
+            ok: false, accountVerified: false, metaStatus: profile.status,
+            metaCode: Number.isInteger(account.error?.code) ? account.error.code : null,
+          }, { status: 502, headers });
+        }
+        if (account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(String(account.user_id))) {
           return Response.json({ ok: false, accountVerified: false }, { status: 502, headers });
         }
         const limit = await fetch(
