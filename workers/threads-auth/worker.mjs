@@ -344,9 +344,12 @@ const FIRST_INSTAGRAM_REEL = {
 
 export default {
   async scheduled(controller, env, ctx) {
-    ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([FIRST_INSTAGRAM_COMIC])).catch(() => {
-      console.warn("Instagram comic queue could not be read");
-    }));
+    const comicAge = controller.scheduledTime - Date.parse(FIRST_INSTAGRAM_COMIC.publishAt);
+    if (comicAge >= 0 && comicAge < 8 * 60 * 60 * 1000) {
+      ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify([FIRST_INSTAGRAM_COMIC])).catch(() => {
+        console.warn("Instagram comic queue could not be read");
+      }));
+    }
     if (env.INSTAGRAM_REELS_QUEUE) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", env.INSTAGRAM_REELS_QUEUE).catch(() => {
         console.warn("Instagram queue configuration could not be read");
