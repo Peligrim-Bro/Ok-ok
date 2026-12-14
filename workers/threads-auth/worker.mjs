@@ -203,7 +203,7 @@ export default {
       if (!env.INSTAGRAM_ACCESS_TOKEN) return Response.json({ ok: false }, { status: 503, headers });
 
       const options = {
-        headers: { Authorization: `Bearer ${env.INSTAGRAM_ACCESS_TOKEN}` },
+        headers: { Authorization: `Bearer ${env.INSTAGRAM_ACCESS_TOKEN.trim()}` },
         signal: AbortSignal.timeout(8000),
       };
       try {
@@ -213,6 +213,7 @@ export default {
           return Response.json({
             ok: false, accountVerified: false, metaStatus: profile.status,
             metaCode: Number.isInteger(account.error?.code) ? account.error.code : null,
+            metaSubcode: Number.isInteger(account.error?.error_subcode) ? account.error.error_subcode : null,
           }, { status: 502, headers });
         }
         if (account.username?.toLowerCase() !== "cheerfultima" || !/^\d+$/.test(String(account.user_id))) {
