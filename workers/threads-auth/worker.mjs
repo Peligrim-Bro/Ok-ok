@@ -503,19 +503,6 @@ const KHAN_INSTAGRAM_CAROUSELS = [
     "caption": "Тренировка в гамаке\nМысленно прошёл десять тысяч. Это считается?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныеЧасы #Гаджеты"
   },
   {
-    "id": "khan-carousel-10-dec26",
-    "publishAt": "2026-12-19T16:30:00+07:00",
-    "reviewed": true,
-    "imageUrls": [
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/01.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/02.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/03.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/04.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/05.jpg"
-    ],
-    "caption": "Короткий путь\nКуда вас в последний раз завёл «самый быстрый маршрут»?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Путешествия"
-  },
-  {
     "id": "khan-carousel-08-dec26",
     "publishAt": "2026-12-18T16:30:00+07:00",
     "reviewed": true,
@@ -540,6 +527,32 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/05.jpg"
     ],
     "caption": "Датчик засухи\nУ кого умный полив слишком старается?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныйДом #Растения"
+  },
+  {
+    "id": "khan-carousel-10-dec26",
+    "publishAt": "2026-12-19T16:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/05.jpg"
+    ],
+    "caption": "Короткий путь\nКуда вас в последний раз завёл «самый быстрый маршрут»?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Путешествия"
+  },
+  {
+    "id": "khan-carousel-05-dec26",
+    "publishAt": "2026-12-17T10:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/fd5b8091f76ed496c5afd1b06210ab9d95251fc5/media/instagram/khan-carousels/05/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/fd5b8091f76ed496c5afd1b06210ab9d95251fc5/media/instagram/khan-carousels/05/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/fd5b8091f76ed496c5afd1b06210ab9d95251fc5/media/instagram/khan-carousels/05/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/fd5b8091f76ed496c5afd1b06210ab9d95251fc5/media/instagram/khan-carousels/05/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/fd5b8091f76ed496c5afd1b06210ab9d95251fc5/media/instagram/khan-carousels/05/05.jpg"
+    ],
+    "caption": "Острый перевод\nКакую дичь вам выдавал переводчик в путешествии?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Переводчик"
   }
 ];
 
