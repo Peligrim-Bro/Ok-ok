@@ -414,7 +414,7 @@ const CHARGING_SUBSCRIPTION = {
 const KHAN_INSTAGRAM_CAROUSELS = [
   {
     "id": "khan-carousel-01-dec26",
-    "publishAt": "2026-12-15T14:00:00+07:00",
+    "publishAt": "2026-12-15T13:30:00+07:00",
     "reviewed": true,
     "imageUrls": [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/01.jpg",
