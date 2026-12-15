@@ -424,19 +424,6 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/05.jpg"
     ],
     "caption": "Ручная кладь\nЧто вам приходилось надевать на себя, чтобы пройти по весу?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #РучнаяКладь #Путешествия"
-  },
-  {
-    "id": "khan-carousel-02-dec26",
-    "publishAt": "2026-12-15T21:00:00+07:00",
-    "reviewed": true,
-    "imageUrls": [
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/01.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/02.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/03.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/04.jpg",
-      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/05.jpg"
-    ],
-    "caption": "Подушка мечты\nКакой гаджет реально помог вам выспаться?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Гаджеты #Сон"
   }
 ];
 
