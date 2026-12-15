@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-14",
+  "verifiedAt": "2026-12-16",
   "news": [
     {
       "category": "world",
-      "when": "13.12 · Мир",
-      "href": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "publishedAt": "2026-12-13",
-      "ru": "Казахстан стал 79-м участником соглашений Artemis о безопасном, мирном и скоординированном освоении космоса. В 2026 году к принципам присоединились 20 стран — это самый высокий годовой показатель с момента запуска инициативы.",
-      "en": "Kazakhstan became the 79th signatory to the Artemis Accords on safe, peaceful and coordinated space exploration. Twenty countries joined the principles in 2026, the initiative’s highest annual total so far.",
-      "th": "คาซัคสถานเข้าเป็นประเทศที่ 79 ที่ลงนามในข้อตกลง Artemis ว่าด้วยการสำรวจอวกาศอย่างปลอดภัย สันติ และมีการประสานงาน โดยในปี 2569 มีประเทศเข้าร่วม 20 ประเทศ ซึ่งเป็นจำนวนสูงสุดต่อปีนับตั้งแต่เริ่มโครงการ",
+      "when": "15.12 · Мир",
+      "href": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+      "publishedAt": "2026-12-15",
+      "ru": "Страны Европейского космического агентства поручили подготовить собственные возможности доставки астронавтов на низкую околоземную орбиту и расширить роботизированные программы на Луне и Марсе. На подготовительные исследования и технологии перераспределят 260 млн евро; полноценную программу ещё предстоит утвердить.",
+      "en": "European Space Agency member states mandated preparations for an autonomous crew transport capability to low Earth orbit and broader robotic work on the Moon and Mars. A total of €260 million was reallocated for studies and technology, while the full programme still requires later approval.",
+      "th": "ประเทศสมาชิกองค์การอวกาศยุโรปมอบหมายให้เตรียมขีดความสามารถขนส่งนักบินอวกาศสู่วงโคจรต่ำของโลกด้วยตนเอง และขยายงานหุ่นยนต์บนดวงจันทร์กับดาวอังคาร มีการจัดสรรงบ 260 ล้านยูโรสำหรับการศึกษาและเทคโนโลยี โดยโครงการเต็มรูปแบบยังต้องรอการอนุมัติภายหลัง",
       "sources": [
-        "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+        "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-14T06:45:00+07:00",
-        "sourceUrl": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-        "summary": "NASA exposed no public view, share or comment totals. The expansion of a 79-country space-cooperation framework has broad international relevance, but no comparable public engagement metric was available; no global popularity ranking is claimed."
+        "observedAt": "2026-12-16T06:15:00+07:00",
+        "sourceUrl": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
+        "summary": "ESA displayed 0 favourites and 0 views on the page, but these counters are not comparable with other outlets and may not reflect total reach. The story was selected for the official multinational decision and practical funding detail; no global popularity ranking is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "13.12 · Таиланд",
-      "href": "https://tmd.go.th/en/forecast/sevenday",
-      "publishedAt": "2026-12-13",
-      "ru": "Метеорологический департамент Таиланда прогнозирует до 19 декабря прохладные утра на севере и северо-востоке, отдельные грозы в верхней части страны и сильные дожди местами на нижнем юге. В нижней части Сиамского залива волны могут превышать два метра во время гроз.",
-      "en": "Thailand’s Meteorological Department forecasts cool mornings in the North and Northeast through 19 December, isolated storms in upper Thailand and locally heavy rain in the lower South. Waves in the lower Gulf may exceed two metres during thunderstorms.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่าถึงวันที่ 19 ธันวาคม ภาคเหนือและภาคตะวันออกเฉียงเหนือจะมีอากาศเย็นในตอนเช้า ประเทศไทยตอนบนมีฝนฟ้าคะนองบางแห่ง และภาคใต้ตอนล่างมีฝนตกหนักบางพื้นที่ โดยคลื่นในอ่าวไทยตอนล่างอาจสูงเกิน 2 เมตรในบริเวณพายุฝน",
+      "when": "15.12 · Таиланд",
+      "href": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/568913",
+      "publishedAt": "2026-12-15",
+      "ru": "Королевский крематорий на Санам Луанг откроют для публики 20–22 декабря с 07:00 до 23:00. Вход будет в порядке живой очереди; посетителей просят одеться сдержанно и не приходить в сандалиях.",
+      "en": "The Royal Crematorium at Sanam Luang will open to the public from 20–22 December, 07:00–23:00. Entry will be first come, first served, and visitors are asked to dress respectfully and avoid sandals.",
+      "th": "พระเมรุมาศ ณ ท้องสนามหลวงจะเปิดให้ประชาชนเข้าชมวันที่ 20–22 ธันวาคม เวลา 07.00–23.00 น. เข้าชมตามลำดับก่อนหลัง และขอให้แต่งกายสุภาพโดยงดสวมรองเท้าแตะ",
       "sources": [
-        "https://tmd.go.th/en/forecast/sevenday"
+        "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/568913"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-14T06:45:00+07:00",
-        "sourceUrl": "https://tmd.go.th/en/forecast/sevenday",
-        "summary": "The official TMD forecast exposed no public view, share or comment totals. It was selected for current nationwide safety relevance; no nationwide popularity ranking is claimed."
+        "observedAt": "2026-12-16T06:15:00+07:00",
+        "sourceUrl": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/568913",
+        "summary": "The official PRD page displayed 110 views and a voting form, with no comparable public comment total. The practical public-access details were prioritised; the count is recorded only for this page and is not a cross-outlet ranking."
       }
     },
     {
       "category": "thailand",
-      "when": "14.12 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thailand-bus-operator-offers-20-ticket-discounts-and-50-parcel-savings-for-new-year-574872",
-      "publishedAt": "2026-12-14",
-      "ru": "Государственная автобусная компания BKS предлагает скидку 20% на отдельные новогодние поездки при онлайн-бронировании до 15 декабря. Льгота действует на выезды 22–25 декабря и возвращение 6–8 января; такие билеты нельзя изменить или отменить.",
-      "en": "State-owned bus operator BKS is offering 20% off selected New Year journeys booked online by 15 December. The discount covers outbound travel on 22–25 December and returns on 6–8 January; promotional tickets cannot be changed or cancelled.",
-      "th": "บริษัท ขนส่ง จำกัด (บขส.) มอบส่วนลด 20% สำหรับการเดินทางช่วงปีใหม่บางเที่ยว เมื่อจองออนไลน์ภายในวันที่ 15 ธันวาคม ใช้ได้กับเที่ยวไปวันที่ 22–25 ธันวาคม และเที่ยวกลับวันที่ 6–8 มกราคม โดยตั๋วโปรโมชั่นไม่สามารถเปลี่ยนหรือยกเลิกได้",
+      "when": "15.12 · Таиланд",
+      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/free-special-service/",
+      "publishedAt": "2026-12-15",
+      "ru": "Государственная железная дорога Таиланда назначила 23 бесплатных специальных рейса по северному, южному и восточному направлениям на 15–17 декабря. 16 декабря также бесплатно работают пригородные Красные линии и Airport Rail Link.",
+      "en": "The State Railway of Thailand scheduled 23 free special services on northern, southern and eastern routes for 15–17 December. The Red Line commuter services and Airport Rail Link are also free on 16 December.",
+      "th": "การรถไฟแห่งประเทศไทยจัดขบวนรถพิเศษฟรี 23 เที่ยวในเส้นทางสายเหนือ สายใต้ และสายตะวันออก ระหว่างวันที่ 15–17 ธันวาคม และวันที่ 16 ธันวาคม รถไฟชานเมืองสายสีแดงกับแอร์พอร์ต เรล ลิงก์ให้บริการฟรีด้วย",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-bus-operator-offers-20-ticket-discounts-and-50-parcel-savings-for-new-year-574872"
+        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/free-special-service/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-14T06:45:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-bus-operator-offers-20-ticket-discounts-and-50-parcel-savings-for-new-year-574872",
-        "summary": "Pattaya Mail displayed 148 views and 0 comments at observation time. The counter is comparable only with other Pattaya Mail pages and does not establish a nationwide popularity ranking."
+        "observedAt": "2026-12-16T06:15:00+07:00",
+        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/free-special-service/",
+        "summary": "The official AFNC verification page displayed 47 views. No comparable comment or share metric was exposed, so the item was selected for immediate transport usefulness rather than a claimed popularity rank."
       }
     },
     {
       "category": "pattaya",
-      "when": "14.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/pattaya-tourist-police-tell-koh-larn-visitors-no-life-jacket-no-go-574831",
-      "publishedAt": "2026-12-14",
-      "ru": "Туристическая полиция Паттайи напомнила пассажирам катеров на Ко Лан надевать спасательные жилеты на весь морской переход. На фоне нестабильной погоды правило сформулировали прямо: без жилета — без поездки.",
-      "en": "Pattaya Tourist Police reminded boat passengers travelling to Koh Larn to keep life jackets on throughout the sea crossing. With unsettled weather affecting conditions, officers made the rule explicit: no life jacket, no trip.",
-      "th": "ตำรวจท่องเที่ยวพัทยาย้ำให้ผู้โดยสารเรือไปเกาะล้านสวมเสื้อชูชีพตลอดการเดินทางทางทะเล เนื่องจากสภาพอากาศแปรปรวน โดยย้ำชัดว่าไม่สวมเสื้อชูชีพก็ไม่ควรออกเดินทาง",
+      "when": "16.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/",
+      "publishedAt": "2026-12-16",
+      "ru": "Вечером 15 декабря сильный ливень затопил несколько дорог Паттайи и Бангламунга; местами вода превысила 50 сантиметров. Городские службы просили объезжать железнодорожную дорогу у Wat Thammasamakki и район перекрёстка Mum Aroi, где глохли автомобили и пострадали мотоциклы.",
+      "en": "Heavy rain on the evening of 15 December flooded several roads in Pattaya and Banglamung, with water exceeding 50 centimetres in places. City officials warned drivers away from the railway-side road near Wat Thammasamakki and the Mum Aroi junction after cars stalled and motorcycles were damaged.",
+      "th": "ฝนตกหนักช่วงค่ำวันที่ 15 ธันวาคมทำให้หลายจุดในพัทยาและบางละมุงมีน้ำท่วม โดยบางแห่งสูงเกิน 50 เซนติเมตร เจ้าหน้าที่เมืองเตือนให้หลีกเลี่ยงถนนเลียบทางรถไฟหลังวัดธรรมสามัคคีและแยกมุมอร่อย หลังรถยนต์ดับและรถจักรยานยนต์ได้รับความเสียหาย",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/pattaya-tourist-police-tell-koh-larn-visitors-no-life-jacket-no-go-574831"
+        "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-14T06:45:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-tourist-police-tell-koh-larn-visitors-no-life-jacket-no-go-574831",
-        "summary": "Pattaya Mail displayed 176 views and 0 comments at observation time, compared with 195 views and 0 comments for the selected lost-laptop recovery report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-16T06:15:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/",
+        "summary": "The article exposed no public article-view or comment total. Its embedded channel showed 23.9K subscribers, which is not an item-level engagement metric. The topic was selected for direct local safety relevance; no comparative popularity claim is made."
       }
     },
     {
       "category": "pattaya",
-      "when": "14.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/italian-tourist-reunited-with-macbook-forgotten-in-grabcar-after-pattaya-airport-trip-574837",
-      "publishedAt": "2026-12-14",
-      "ru": "Туристическая полиция помогла итальянскому путешественнику вернуть ноутбук, забытый в GrabCar после поездки из Паттайи в аэропорт Донмыанг. Машину нашли по данным поездки и записям камер, а водитель передал устройство в полицейский пункт.",
-      "en": "Tourist Police helped an Italian visitor recover a laptop left in a GrabCar after travelling from Pattaya to Don Mueang Airport. Officers traced the vehicle using trip details and CCTV, and the driver delivered the device to the police station.",
-      "th": "ตำรวจท่องเที่ยวช่วยนักท่องเที่ยวชาวอิตาลีรับคืนแล็ปท็อปที่ลืมไว้ใน GrabCar หลังเดินทางจากพัทยาไปสนามบินดอนเมือง เจ้าหน้าที่ติดตามรถจากข้อมูลการเดินทางและกล้องวงจรปิด ก่อนที่คนขับจะนำอุปกรณ์มาฝากไว้ที่สถานีตำรวจ",
+      "when": "15.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/pattaya-estimates-tomorrowland-generated-6-billion-baht-prepares-for-2027-return-574894",
+      "publishedAt": "2026-12-15",
+      "ru": "Мэр Паттайи оценил экономическую активность от Tomorrowland Thailand 2026 минимум в 6 млрд бат и сообщил, что 80–90% посетителей прибыли из-за рубежа. Фестиваль подтвердил возвращение 10–12 декабря 2027 года; власти хотят улучшить транспорт и регистрацию мототакси у площадки.",
+      "en": "Pattaya’s mayor estimated Tomorrowland Thailand 2026 generated at least 6 billion baht in economic activity, with 80–90% of attendees coming from abroad. The festival is confirmed for 10–12 December 2027, while authorities plan transport and motorcycle-taxi registration improvements.",
+      "th": "นายกเมืองพัทยาประเมินว่า Tomorrowland Thailand 2026 สร้างกิจกรรมทางเศรษฐกิจอย่างน้อย 6 พันล้านบาท โดยผู้ร่วมงาน 80–90% มาจากต่างประเทศ งานยืนยันกลับมาในวันที่ 10–12 ธันวาคม 2027 และหน่วยงานเตรียมปรับปรุงการเดินทางกับการขึ้นทะเบียนวินรถจักรยานยนต์รับจ้างรอบพื้นที่",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/italian-tourist-reunited-with-macbook-forgotten-in-grabcar-after-pattaya-airport-trip-574837"
+        "https://www.pattayamail.com/latestnews/news/pattaya-estimates-tomorrowland-generated-6-billion-baht-prepares-for-2027-return-574894"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-14T06:45:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/italian-tourist-reunited-with-macbook-forgotten-in-grabcar-after-pattaya-airport-trip-574837",
-        "summary": "Pattaya Mail displayed 195 views and 0 comments at observation time, compared with 176 views and 0 comments for the selected Koh Larn life-jacket report. These same-site counters do not establish a citywide popularity ranking."
+        "observedAt": "2026-12-16T06:15:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-estimates-tomorrowland-generated-6-billion-baht-prepares-for-2027-return-574894",
+        "summary": "Pattaya Mail displayed 2,387 views and 0 comments. This was the strongest visible item-level metric among the selected local sources, but it is not directly comparable across publishers and does not establish an absolute popularity rank."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-kku-scholarship-line-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивое письмо о стипендии KKU через LINE",
+        "en": "Fake KKU scholarship letter sent through LINE",
+        "th": "หนังสือทุนการศึกษา KKU ปลอมส่งผ่าน LINE"
+      },
+      "text": {
+        "ru": "15 декабря Центр противодействия фейковым новостям сообщил о поддельном письме от имени College of Computing Университета Кхонкэн. Злоумышленники через личный LINE обещают участие в австралийской программе, запрашивают удостоверяющие и банковские документы и требуют «страховой» платёж; колледж подтвердил, что так результаты не сообщает и сбор не взимает.",
+        "en": "On 15 December, Thailand’s Anti-Fake News Center warned about a forged letter using the name of Khon Kaen University’s College of Computing. Personal LINE accounts offered an Australian exchange scholarship, requested identity and bank documents, and demanded an “insurance” payment; the college confirmed it does not notify results or collect fees this way.",
+        "th": "วันที่ 15 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนหนังสือปลอมที่แอบอ้างวิทยาลัยการคอมพิวเตอร์ มหาวิทยาลัยขอนแก่น บัญชี LINE ส่วนตัวเสนอทุนแลกเปลี่ยนที่ออสเตรเลีย ขอเอกสารยืนยันตัวตนและรายการเดินบัญชี พร้อมเรียกเก็บ “ค่าประกัน” โดยวิทยาลัยยืนยันว่าไม่แจ้งผลหรือเรียกเก็บเงินผ่านช่องทางดังกล่าว"
+      },
+      "do": {
+        "ru": "Не отправляйте удостоверения личности, банковские выписки и деньги личным аккаунтам LINE. Проверяйте предложение через официальный сайт и контакты KKU, найденные самостоятельно; при уже переданных данных сохраните доказательства и обратитесь в полицию.",
+        "en": "Do not send identity documents, bank statements or money to personal LINE accounts. Verify any offer through independently reached official KKU contacts; if data was already shared, preserve evidence and report it to police.",
+        "th": "อย่าส่งเอกสารประจำตัว รายการเดินบัญชี หรือเงินให้บัญชี LINE ส่วนตัว ตรวจสอบข้อเสนอผ่านเว็บไซต์และช่องทางทางการของ KKU ที่ค้นหาเอง หากส่งข้อมูลไปแล้วให้เก็บหลักฐานและแจ้งตำรวจ"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/khon-kaen-university/"
+      ],
+      "verifiedAt": "2026-12-15"
+    },
     {
       "id": "fake-glo-online-lottery-page-thailand-2026-12",
       "title": {
@@ -297,29 +320,6 @@
       "verifiedAt": "2026-11-24"
     },
     {
-      "id": "fake-police-cyber-unit-page-thailand-2026-11",
-      "title": {
-        "ru": "Фальшивая страница «спецподразделения киберполиции»",
-        "en": "Fake “special cyber-police unit” page",
-        "th": "เพจปลอมอ้างหน่วยปฏิบัติการพิเศษปราบปรามภัยไซเบอร์"
-      },
-      "text": {
-        "ru": "5 ноября официальный центр сообщил: Facebook-страница, называющая себя «специальным подразделением по борьбе с киберугрозами», не принадлежит полиции или её ведомствам. Страница использует образ госоргана, чтобы вызвать доверие и получить персональные данные.",
-        "en": "On 5 November, the official centre said a Facebook page calling itself a “special cyber-threat suppression unit” does not belong to the police or any affiliated agency. It uses a government identity to gain trust and seek personal data.",
-        "th": "5 พฤศจิกายน ศูนย์ทางการแจ้งว่าเพจเฟซบุ๊กที่ใช้ชื่อ “หน่วยปฏิบัติการพิเศษปราบปรามภัยไซเบอร์” ไม่ใช่เพจของตำรวจหรือหน่วยงานในสังกัด และอาศัยชื่อหน่วยงานรัฐสร้างความน่าเชื่อถือเพื่อขอข้อมูลส่วนตัว"
-      },
-      "do": {
-        "ru": "Не передавайте данные странице из рекламы или сообщения. Найдите официальный канал полиции самостоятельно и проверьте название и отметки аккаунта до любого обращения.",
-        "en": "Do not give personal data to a page reached through an ad or message. Find the police’s official channel independently and verify the account name and credentials before engaging.",
-        "th": "อย่าให้ข้อมูลส่วนตัวแก่เพจที่พบจากโฆษณาหรือข้อความ ค้นหาช่องทางทางการของตำรวจด้วยตนเอง และตรวจสอบชื่อกับข้อมูลรับรองของบัญชีก่อนติดต่อ"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/fake-page-5/"
-      ],
-      "verifiedAt": "2026-11-05"
-    },
-    {
       "id": "romance-investment-app-pattaya-2026-11",
       "title": {
         "ru": "Знакомство с переходом в фальшивые инвестиции",
@@ -367,5 +367,5 @@
       "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-14 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on the current or previous Bangkok calendar date. Pattaya Mail exposed comparable same-site counters at 06:45 Bangkok time: 148 views and 0 comments for the Thailand bus-discount report, 176 views and 0 comments for the Koh Larn life-jacket report, and 195 views and 0 comments for the lost-laptop recovery report. NASA and TMD exposed no directly comparable public engagement totals, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 13 December was added for a fake GLO online-lottery Facebook page; the oldest 4 November fake-prize warning was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-16 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on 15–16 December. At 06:15 Bangkok time, Pattaya Mail displayed 2,387 views and 0 comments for the selected Tomorrowland report, PRD displayed 110 views, and AFNC displayed 47 views for the special-train notice. ESA displayed 0 favourites and 0 views, while The Pattaya News exposed no item-level view or comment total; counters across publishers are not directly comparable, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 15 December was added for a forged KKU scholarship letter sent through personal LINE accounts; the 5 November fake cyber-police page was removed to keep the 12-card active set. No Telegram sending."
 }
