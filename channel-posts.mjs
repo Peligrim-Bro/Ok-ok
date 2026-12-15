@@ -2467,6 +2467,128 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #60 · Открытка с ветром\n\nВетер унёс почти готовую открытку, но Оки поймал её шляпой и назначил ракушку ответственным якорем.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_windy_postcard_060"
+},
+{
+  "id": "okok-document-copy-wallet-20261219",
+  "approved": true,
+  "publishAt": "2026-12-19T09:00:00+07:00",
+  "expiresAt": "2026-12-19T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-document-copy-wallet-20261219.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Копии документов лучше отделить от оригиналов\n\nХрани оригиналы в закрытом чехле, а бумажные копии — в другом кармане или конверте. Перед выходом бери только то, что действительно нужно для конкретной задачи. Фото и копия не всегда заменяют оригинал: требования уточняй у принимающей стороны.\n\nСюжетная иллюстрация создана с помощью ИИ; документы и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=document_copy_wallet_20261219"
+},
+{
+  "id": "okok-keep-original-20261219",
+  "approved": true,
+  "publishAt": "2026-12-19T14:00:00+07:00",
+  "expiresAt": "2026-12-19T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-keep-original-20261219.jpg",
+  "topics": ["Фразы", "Английский", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Если хочешь оставить оригинал у себя\n\nCould I keep the original, please?\nМожно я оставлю оригинал у себя?\n\nСначала уточни, подойдёт ли копия и нужна ли заверенная версия. Не спорь с обязательными правилами учреждения: эта фраза помогает задать вопрос, но не меняет требования.\n\nСюжетная иллюстрация создана с помощью ИИ; стойка и документы вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=keep_original_20261219",
+  "copyButtons": [{"label": "Попросить оставить оригинал", "text": "Could I keep the original, please?"}]
+},
+{
+  "id": "okok-empty-pockets-laundry-20261219",
+  "approved": true,
+  "publishAt": "2026-12-19T19:30:00+07:00",
+  "expiresAt": "2026-12-19T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-empty-pockets-laundry-20261219.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Перед стиркой устрой карманам перекличку\n\nВыложи ключи, монеты, чеки и наушники в одно заметное место, затем проверь карманы второй раз рукой. Мелкие вещи легко пропустить, особенно в шортах с внутренними отделениями. После стирки пересчитай всё до выхода из комнаты.\n\nСюжетная иллюстрация создана с помощью ИИ; вещи вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=empty_pockets_laundry_20261219"
+},
+{
+  "id": "okok-oki-comic-061-shell-telephone-20261219",
+  "approved": true,
+  "publishAt": "2026-12-19T20:30:00+07:00",
+  "expiresAt": "2026-12-19T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-061-shell-telephone-20261219.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #61 · Ракушка-телефон\n\nОки попытался дозвониться морю через ракушку, но абонентом оказался занятый краб. Настоящая волна ответила без ожидания.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_shell_telephone_061"
+},
+{
+  "id": "okok-shade-seat-20261220",
+  "approved": true,
+  "publishAt": "2026-12-20T09:00:00+07:00",
+  "expiresAt": "2026-12-20T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-shade-seat-20261220.jpg",
+  "topics": ["Советы", "Прогулки"],
+  "brandCTA": "share",
+  "text": "Тень лучше оценивать до заказа\n\nУличный стол может оказаться в тени только на несколько минут. Посмотри, куда движется край навеса, и проверь, не нагрелись ли сиденье и спинка. Если планируешь задержаться, сразу выбери место, где не придётся переставлять вещи.\n\nСюжетная иллюстрация создана с помощью ИИ; кафе вымышленное.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=shade_seat_20261220"
+},
+{
+  "id": "okok-same-floor-20261220",
+  "approved": true,
+  "publishAt": "2026-12-20T14:00:00+07:00",
+  "expiresAt": "2026-12-20T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-same-floor-20261220.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Если важны номера на одном этаже\n\nAre our rooms on the same floor?\nНаши номера на одном этаже?\n\nЗадай вопрос до получения ключей и покажи оба бронирования. Отель может подтвердить только доступный вариант, поэтому не считай просьбу гарантией размещения рядом.\n\nСюжетная иллюстрация создана с помощью ИИ; отель и гости вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=same_floor_20261220",
+  "copyButtons": [{"label": "Уточнить этаж номеров", "text": "Are our rooms on the same floor?"}]
+},
+{
+  "id": "okok-wet-dry-separate-20261220",
+  "approved": true,
+  "publishAt": "2026-12-20T19:30:00+07:00",
+  "expiresAt": "2026-12-20T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-wet-dry-separate-20261220.jpg",
+  "topics": ["Советы", "Прогулки"],
+  "brandCTA": "share",
+  "text": "Мокрое и сухое лучше развести сразу\n\nПоложи купальные вещи в отдельный закрывающийся пакет, а сухую одежду оставь в другой сумке. Перед долгой дорогой не держи влажные вещи герметично дольше необходимого: при первой возможности достань и просуши их.\n\nСюжетная иллюстрация создана с помощью ИИ; место и вещи вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=wet_dry_separate_20261220"
+},
+{
+  "id": "okok-oki-comic-062-mango-shadow-20261220",
+  "approved": true,
+  "publishAt": "2026-12-20T20:30:00+07:00",
+  "expiresAt": "2026-12-20T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-062-mango-shadow-20261220.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #62 · Манговая тень\n\nОки погнался за гигантским манго, а нашёл маленький фрукт рядом с лампой. Размер оказался вопросом света, а настроение — нет.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_mango_shadow_062"
+},
+{
+  "id": "okok-room-exit-scan-20261221",
+  "approved": true,
+  "publishAt": "2026-12-21T09:00:00+07:00",
+  "expiresAt": "2026-12-21T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-room-exit-scan-20261221.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Последний круг по номеру занимает минуту\n\nПеред выездом проверь розетки, тумбочки, сейф, ванную и место под кроватью в одном и том же порядке. После проверки поставь чемодан у двери и больше не раскладывай вещи. Так понятнее, что уже собрано, а что ещё используется.\n\nСюжетная иллюстрация создана с помощью ИИ; номер вымышленный.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=room_exit_scan_20261221"
+},
+{
+  "id": "okok-expense-note-20261221",
+  "approved": true,
+  "publishAt": "2026-12-21T14:00:00+07:00",
+  "expiresAt": "2026-12-21T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-expense-note-20261221.jpg",
+  "topics": ["Бюджет", "Советы"],
+  "brandCTA": "share",
+  "text": "Расходы проще записывать сразу тремя строками\n\nОтметь сумму, категорию и способ оплаты сразу после покупки. Если платили вдвоём, добавь, кто внёс деньги, не записывая лишние личные данные. Вечером сверь заметку с остатком, а спорный платёж не угадывай по памяти.\n\nСюжетная иллюстрация создана с помощью ИИ; записи и деньги вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=expense_note_20261221"
+},
+{
+  "id": "okok-departure-pouch-20261221",
+  "approved": true,
+  "publishAt": "2026-12-21T19:30:00+07:00",
+  "expiresAt": "2026-12-21T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-departure-pouch-20261221.jpg",
+  "topics": ["Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Один карман на день переезда\n\nСложи в доступный чехол только то, что понадобится до следующего заселения: кабель, ручку, транспортную карту и небольшой перекус. Документы и деньги держи отдельно и безопасно. Перед выходом проверь, что чехол закрыт и не остался рядом с розеткой.\n\nСюжетная иллюстрация создана с помощью ИИ; вещи и маршрут вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=departure_pouch_20261221"
+},
+{
+  "id": "okok-oki-comic-063-gecko-guide-20261221",
+  "approved": true,
+  "publishAt": "2026-12-21T20:30:00+07:00",
+  "expiresAt": "2026-12-21T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-063-gecko-guide-20261221.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #63 · Геккон-гид\n\nОки доверился уверенному геккону и пришёл к фруктовой тарелке. Маршрут оказался коротким, зато экскурсия — очень убедительной.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_gecko_guide_063"
 }
 ];
 
