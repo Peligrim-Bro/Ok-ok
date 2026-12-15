@@ -47,24 +47,43 @@ async function assignedInstagramAccount(token) {
   return /^\d+$/.test(String(account?.id)) ? String(account.id) : null;
 }
 
+async function createInstagramCarousel(token, accountId, reel) {
+  const url = `/${accountId}/media`;
+  const children = await Promise.all(reel.imageUrls.map(async imageUrl => {
+    const child = await instagramRequest(token, url, new URLSearchParams({
+      image_url: imageUrl, is_carousel_item: "true", is_ai_generated: "true",
+    }));
+    const childId = String(child.id);
+    if (!/^\d+$/.test(childId)) throw new Error("Instagram returned no carousel slide ID");
+    return childId;
+  }));
+  return instagramRequest(token, url, new URLSearchParams({
+    media_type: "CAROUSEL", children: children.join(","), caption: reel.caption, is_ai_generated: "true",
+  }));
+}
+
 async function publishReel(storage, env, reel) {
   const token = env.INSTAGRAM_ACCESS_TOKEN?.trim();
   if (!token) return Response.json({ state: "missing_token" }, { status: 503 });
 
   const key = `reel:${reel.id}`;
   let receipt = await storage.get(key);
-  if (receipt && ["creating", "published", "failed"].includes(receipt.state)) {
+  const isCarousel = Array.isArray(reel.imageUrls);
+  const canRetryCreation = current => isCarousel && current?.state === "creating" &&
+    Date.now() - current.createdAt >= 10 * 60 * 1000 && current.createAttempts < 3;
+  if (receipt && ["creating", "published", "failed"].includes(receipt.state) && !canRetryCreation(receipt)) {
     return Response.json(receipt);
   }
 
-  if (!receipt) {
+  if (!receipt || canRetryCreation(receipt)) {
     const accountId = await assignedInstagramAccount(token);
     if (!accountId) {
       return Response.json({ state: "account_mismatch" }, { status: 409 });
     }
     const claimed = await storage.transaction(async txn => {
-      if (await txn.get(key)) return false;
-      await txn.put(key, { state: "creating" });
+      const current = await txn.get(key);
+      if (current && !canRetryCreation(current)) return false;
+      await txn.put(key, { state: "creating", createdAt: Date.now(), createAttempts: (current?.createAttempts ?? 0) + 1 });
       return true;
     });
     if (!claimed) return Response.json({ state: "already_claimed" });
@@ -72,7 +91,9 @@ async function publishReel(storage, env, reel) {
     const form = new URLSearchParams(reel.imageUrl
       ? { image_url: reel.imageUrl, caption: reel.caption }
       : { media_type: "REELS", video_url: reel.videoUrl, caption: reel.caption });
-    const container = await instagramRequest(token, `/${accountId}/media`, form);
+    const container = isCarousel
+      ? await createInstagramCarousel(token, accountId, reel)
+      : await instagramRequest(token, `/${accountId}/media`, form);
     if (!/^\d+$/.test(String(container.id))) throw new Error("Instagram returned no container ID");
     receipt = { state: "processing", containerId: String(container.id), accountId };
     await storage.put(key, receipt);
@@ -80,9 +101,9 @@ async function publishReel(storage, env, reel) {
 
   const details = await instagramRequest(token, `/${receipt.containerId}?fields=status_code`);
   if (receipt.state === "publishing" && details.status_code === "PUBLISHED") {
-    const recent = await instagramRequest(token, `/${receipt.accountId}/media?fields=id,caption,media_product_type,permalink&limit=25`);
+    const recent = await instagramRequest(token, `/${receipt.accountId}/media?fields=id,caption,media_type,media_product_type,permalink&limit=25`);
     const match = recent.data?.find(media => media.caption === reel.caption &&
-      (reel.imageUrl || media.media_product_type === "REELS"));
+      (isCarousel ? media.media_type === "CAROUSEL_ALBUM" : reel.imageUrl || media.media_product_type === "REELS"));
     if (!match) return Response.json(receipt);
     const published = { state: "published", id: String(match.id), permalink: match.permalink };
     await storage.put(key, published);
@@ -125,6 +146,17 @@ async function publishReel(storage, env, reel) {
   if (!/^\d+$/.test(String(result.id))) throw new Error("Instagram returned no published media ID");
   const published = { state: "published", id: String(result.id) };
   await storage.put(key, published);
+  if (isCarousel) {
+    try {
+      const media = await instagramRequest(token, `/${published.id}?fields=permalink`);
+      if (media.permalink) {
+        published.permalink = media.permalink;
+        await storage.put(key, published);
+      }
+    } catch {
+      // Meta can take a moment to expose the link after publication.
+    }
+  }
   return Response.json(published);
 }
 
@@ -204,10 +236,13 @@ async function runReelQueue(env, scheduledTime, platform, config) {
   for (const reel of entries) {
     const age = scheduledTime - Date.parse(reel?.publishAt);
     const mediaUrl = platform === "instagram" ? reel?.imageUrl ?? reel?.videoUrl : reel?.videoUrl;
+    const isHttps = value => typeof value === "string" && value.startsWith("https://");
+    const hasMedia = platform === "instagram" && Array.isArray(reel?.imageUrls)
+      ? reel.imageUrls.length === 5 && new Set(reel.imageUrls).size === 5 && reel.imageUrls.every(isHttps)
+      : isHttps(mediaUrl);
     if (!(age >= 0 && age < 8 * 60 * 60 * 1000) || reel.reviewed !== true ||
         typeof reel.id !== "string" || !/^[a-z0-9-]{1,100}$/.test(reel.id) ||
-        typeof reel.caption !== "string" || typeof mediaUrl !== "string" ||
-        !mediaUrl.startsWith("https://")) continue;
+        typeof reel.caption !== "string" || !hasMedia) continue;
 
     try {
       const response = await ledger.fetch(`https://queue.internal/${platform}-reel`, {
@@ -229,6 +264,13 @@ export class ThreadsQueue {
 
   async fetch(request) {
     const path = new URL(request.url).pathname;
+    if (request.method === "GET" && path === "/instagram-khan-carousels") {
+      const posts = await Promise.all(KHAN_INSTAGRAM_CAROUSELS.map(async post => {
+        const receipt = await this.storage.get("reel:" + post.id);
+        return { id: post.id, publishAt: post.publishAt, state: receipt?.state ?? "queued", permalink: receipt?.permalink ?? null };
+      }));
+      return Response.json(posts, { headers: { "Cache-Control": "no-store" } });
+    }
     if (request.method === "GET" && path === "/instagram-khan-reels") {
       const reels = await Promise.all([CHARGING_SUBSCRIPTION, ...KHAN_INSTAGRAM_REELS].map(async reel => {
         const receipt = await this.storage.get("reel:" + reel.id);
@@ -369,6 +411,35 @@ const CHARGING_SUBSCRIPTION = {
   "caption": "Зарядка по подписке. Один процент до свободы.\nВымышленный гаджет. Знакомая бизнес-модель.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Стимпанк"
 };
 
+const KHAN_INSTAGRAM_CAROUSELS = [
+  {
+    "id": "khan-carousel-01-dec26",
+    "publishAt": "2026-12-15T14:00:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/05.jpg"
+    ],
+    "caption": "Ручная кладь\nЧто вам приходилось надевать на себя, чтобы пройти по весу?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #РучнаяКладь #Путешествия"
+  },
+  {
+    "id": "khan-carousel-02-dec26",
+    "publishAt": "2026-12-15T21:00:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/02/05.jpg"
+    ],
+    "caption": "Подушка мечты\nКакой гаджет реально помог вам выспаться?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Гаджеты #Сон"
+  }
+];
+
 const KHAN_INSTAGRAM_REELS = [
   {
     "id": "khan-december-02-camera",
@@ -474,6 +545,15 @@ export default {
         console.warn("Khan Instagram Reel queue could not be read");
       }));
     }
+    const dueCarousels = KHAN_INSTAGRAM_CAROUSELS.filter(post => {
+      const age = controller.scheduledTime - Date.parse(post.publishAt);
+      return age >= 0 && age < 8 * 60 * 60 * 1000;
+    });
+    if (dueCarousels.length) {
+      ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", JSON.stringify(dueCarousels)).catch(() => {
+        console.warn("Khan Instagram carousel queue could not be read");
+      }));
+    }
     if (env.INSTAGRAM_REELS_QUEUE) {
       ctx.waitUntil(runReelQueue(env, controller.scheduledTime, "instagram", env.INSTAGRAM_REELS_QUEUE).catch(() => {
         console.warn("Instagram queue configuration could not be read");
@@ -558,7 +638,7 @@ export default {
       return Response.json({ receipts: await response.json() }, { headers });
     }
 
-    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription", "/instagram-khan-reels"].includes(url.pathname)) {
+    if (request.method === "GET" && ["/instagram-first-reel", "/instagram-first-comic", "/instagram-charging-subscription", "/instagram-khan-reels", "/instagram-khan-carousels"].includes(url.pathname)) {
       const ledger = env.THREADS_QUEUE.getByName("instagram");
       return ledger.fetch("https://queue.internal" + url.pathname);
     }
