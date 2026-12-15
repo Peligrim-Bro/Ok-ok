@@ -424,6 +424,84 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/b6467cb359262ed70a09713c9537bdde26b90b4f/media/instagram/khan-carousels/01/05.jpg"
     ],
     "caption": "Ручная кладь\nЧто вам приходилось надевать на себя, чтобы пройти по весу?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #РучнаяКладь #Путешествия"
+  },
+  {
+    "id": "khan-carousel-02-dec26",
+    "publishAt": "2026-12-15T21:00:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/02/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/02/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/02/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/02/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/02/05.jpg"
+    ],
+    "caption": "Подушка мечты\nКакой гаджет реально помог вам выспаться?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Гаджеты #Сон"
+  },
+  {
+    "id": "khan-carousel-03-dec26",
+    "publishAt": "2026-12-16T10:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/03/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/03/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/03/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/03/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/03/05.jpg"
+    ],
+    "caption": "Умная кружка\nКакой прибор у вас внезапно сменил профессию?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Кофе #Гаджеты"
+  },
+  {
+    "id": "khan-carousel-04-dec26",
+    "publishAt": "2026-12-16T16:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/04/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/04/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/04/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/04/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/04/05.jpg"
+    ],
+    "caption": "Дом без шума\nЧто первым делом вы бы выключили в своём умном доме?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныйДом #ИИ"
+  },
+  {
+    "id": "khan-carousel-06-dec26",
+    "publishAt": "2026-12-17T16:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/06/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/06/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/06/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/06/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/06/05.jpg"
+    ],
+    "caption": "Зонт на автопилоте\nУ кого зонт выполняет свои обязанности вот так?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Гаджеты"
+  },
+  {
+    "id": "khan-carousel-07-dec26",
+    "publishAt": "2026-12-18T10:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/05.jpg"
+    ],
+    "caption": "Тренировка в гамаке\nМысленно прошёл десять тысяч. Это считается?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныеЧасы #Гаджеты"
+  },
+  {
+    "id": "khan-carousel-10-dec26",
+    "publishAt": "2026-12-19T16:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/05.jpg"
+    ],
+    "caption": "Короткий путь\nКуда вас в последний раз завёл «самый быстрый маршрут»?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Путешествия"
   }
 ];
 
