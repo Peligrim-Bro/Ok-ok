@@ -51,7 +51,7 @@ async function createInstagramCarousel(token, accountId, reel) {
   const url = `/${accountId}/media`;
   const children = await Promise.all(reel.imageUrls.map(async imageUrl => {
     const child = await instagramRequest(token, url, new URLSearchParams({
-      image_url: imageUrl, is_carousel_item: "true", is_ai_generated: "true",
+      image_url: imageUrl, is_carousel_item: "true",
     }));
     const childId = String(child.id);
     if (!/^\d+$/.test(childId)) throw new Error("Instagram returned no carousel slide ID");
@@ -91,9 +91,21 @@ async function publishReel(storage, env, reel) {
     const form = new URLSearchParams(reel.imageUrl
       ? { image_url: reel.imageUrl, caption: reel.caption }
       : { media_type: "REELS", video_url: reel.videoUrl, caption: reel.caption });
-    const container = isCarousel
-      ? await createInstagramCarousel(token, accountId, reel)
-      : await instagramRequest(token, `/${accountId}/media`, form);
+    let container;
+    try {
+      container = isCarousel ? await createInstagramCarousel(token, accountId, reel)
+        : await instagramRequest(token, `/${accountId}/media`, form);
+    } catch (error) {
+      if (isCarousel) {
+        await storage.transaction(async txn => {
+          const current = await txn.get(key);
+          if (current?.state === "creating") {
+            await txn.put(key, { ...current, metaCode: error.metaCode ?? null });
+          }
+        });
+      }
+      throw error;
+    }
     if (!/^\d+$/.test(String(container.id))) throw new Error("Instagram returned no container ID");
     receipt = { state: "processing", containerId: String(container.id), accountId };
     await storage.put(key, receipt);
@@ -267,7 +279,7 @@ export class ThreadsQueue {
     if (request.method === "GET" && path === "/instagram-khan-carousels") {
       const posts = await Promise.all(KHAN_INSTAGRAM_CAROUSELS.map(async post => {
         const receipt = await this.storage.get("reel:" + post.id);
-        return { id: post.id, publishAt: post.publishAt, state: receipt?.state ?? "queued", permalink: receipt?.permalink ?? null };
+        return { id: post.id, publishAt: post.publishAt, state: receipt?.state ?? "queued", permalink: receipt?.permalink ?? null, metaCode: receipt?.metaCode ?? null };
       }));
       return Response.json(posts, { headers: { "Cache-Control": "no-store" } });
     }
@@ -502,6 +514,32 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/05.jpg"
     ],
     "caption": "Короткий путь\nКуда вас в последний раз завёл «самый быстрый маршрут»?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Путешествия"
+  },
+  {
+    "id": "khan-carousel-08-dec26",
+    "publishAt": "2026-12-18T16:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/05.jpg"
+    ],
+    "caption": "Пылесос на премьере\nЧего больше боится ваш робот-пылесос — ковра или тапок?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #РоботПылесос #УмныйДом"
+  },
+  {
+    "id": "khan-carousel-09-dec26",
+    "publishAt": "2026-12-19T10:30:00+07:00",
+    "reviewed": true,
+    "imageUrls": [
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/01.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/02.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/03.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/04.jpg",
+      "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/05.jpg"
+    ],
+    "caption": "Датчик засухи\nУ кого умный полив слишком старается?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныйДом #Растения"
   }
 ];
 
