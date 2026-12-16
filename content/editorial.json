@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "news": [
     {
       "category": "world",
-      "when": "15.12 · Мир",
-      "href": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-      "publishedAt": "2026-12-15",
-      "ru": "Страны Европейского космического агентства поручили подготовить собственные возможности доставки астронавтов на низкую околоземную орбиту и расширить роботизированные программы на Луне и Марсе. На подготовительные исследования и технологии перераспределят 260 млн евро; полноценную программу ещё предстоит утвердить.",
-      "en": "European Space Agency member states mandated preparations for an autonomous crew transport capability to low Earth orbit and broader robotic work on the Moon and Mars. A total of €260 million was reallocated for studies and technology, while the full programme still requires later approval.",
-      "th": "ประเทศสมาชิกองค์การอวกาศยุโรปมอบหมายให้เตรียมขีดความสามารถขนส่งนักบินอวกาศสู่วงโคจรต่ำของโลกด้วยตนเอง และขยายงานหุ่นยนต์บนดวงจันทร์กับดาวอังคาร มีการจัดสรรงบ 260 ล้านยูโรสำหรับการศึกษาและเทคโนโลยี โดยโครงการเต็มรูปแบบยังต้องรอการอนุมัติภายหลัง",
+      "when": "16.12 · Мир",
+      "href": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "publishedAt": "2026-12-16",
+      "ru": "Телескоп Hubble наблюдает 100 сверхновых типа Ia в ультрафиолетовом, видимом и инфракрасном диапазонах. Сравнение снимков до и после угасания помогает отделить влияние пыли галактик и точнее использовать такие взрывы для измерения скорости расширения Вселенной.",
+      "en": "Hubble is observing 100 Type Ia supernovae in ultraviolet, visible and infrared light. Comparing images before and after each event fades helps separate the effects of galactic dust and improve these explosions as tools for measuring the universe’s expansion rate.",
+      "th": "กล้องโทรทรรศน์ Hubble กำลังสังเกตซูเปอร์โนวาประเภท Ia จำนวน 100 ดวงในช่วงแสงอัลตราไวโอเลต แสงที่มองเห็น และอินฟราเรด การเปรียบเทียบภาพก่อนและหลังการจางช่วยแยกผลของฝุ่นในกาแล็กซี และเพิ่มความแม่นยำในการใช้การระเบิดเหล่านี้วัดอัตราการขยายตัวของเอกภพ",
       "sources": [
-        "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration"
+        "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-16T06:15:00+07:00",
-        "sourceUrl": "https://www.esa.int/articles/esa-member-states-make-historic-decision-for-europe-s-future-in-space-exploration",
-        "summary": "ESA displayed 0 favourites and 0 views on the page, but these counters are not comparable with other outlets and may not reflect total reach. The story was selected for the official multinational decision and practical funding detail; no global popularity ranking is claimed."
+        "observedAt": "2026-12-17T06:41:00+07:00",
+        "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+        "summary": "NASA exposed no public article-view, comment or share total. The official report was selected for its fresh scientific result and international relevance; no global popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "15.12 · Таиланд",
-      "href": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/568913",
-      "publishedAt": "2026-12-15",
-      "ru": "Королевский крематорий на Санам Луанг откроют для публики 20–22 декабря с 07:00 до 23:00. Вход будет в порядке живой очереди; посетителей просят одеться сдержанно и не приходить в сандалиях.",
-      "en": "The Royal Crematorium at Sanam Luang will open to the public from 20–22 December, 07:00–23:00. Entry will be first come, first served, and visitors are asked to dress respectfully and avoid sandals.",
-      "th": "พระเมรุมาศ ณ ท้องสนามหลวงจะเปิดให้ประชาชนเข้าชมวันที่ 20–22 ธันวาคม เวลา 07.00–23.00 น. เข้าชมตามลำดับก่อนหลัง และขอให้แต่งกายสุภาพโดยงดสวมรองเท้าแตะ",
+      "when": "17.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/33-nationalities-eligible-for-faster-automated-immigration-at-suvarnabhumi-airport-575110",
+      "publishedAt": "2026-12-17",
+      "ru": "В аэропорту Суварнабхуми владельцы паспортов 33 стран и территорий могут пользоваться автоматическими пограничными воротами при безвизовом въезде. Нужны заранее заполненная TDAC и ранее зарегистрированные биометрические данные; с новым паспортом, визой или при первом въезде следует идти к обычной стойке.",
+      "en": "Passport holders from 33 countries and territories may use automated border-control gates at Suvarnabhumi Airport when entering visa-free. They need a completed TDAC and previously registered biometrics; first-time arrivals, new-passport holders and visa users should use staffed counters.",
+      "th": "ผู้ถือหนังสือเดินทางจาก 33 ประเทศและเขตเศรษฐกิจสามารถใช้ช่องตรวจคนเข้าเมืองอัตโนมัติที่สนามบินสุวรรณภูมิเมื่อเข้าเมืองด้วยการยกเว้นวีซ่า โดยต้องกรอก TDAC และเคยลงทะเบียนข้อมูลชีวมิติไว้แล้ว ผู้เดินทางครั้งแรก ผู้ใช้หนังสือเดินทางเล่มใหม่ หรือผู้มีวีซ่าควรใช้ช่องเจ้าหน้าที่",
       "sources": [
-        "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/568913"
+        "https://www.pattayamail.com/thailandnews/33-nationalities-eligible-for-faster-automated-immigration-at-suvarnabhumi-airport-575110"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-16T06:15:00+07:00",
-        "sourceUrl": "https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/568913",
-        "summary": "The official PRD page displayed 110 views and a voting form, with no comparable public comment total. The practical public-access details were prioritised; the count is recorded only for this page and is not a cross-outlet ranking."
+        "observedAt": "2026-12-17T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/33-nationalities-eligible-for-faster-automated-immigration-at-suvarnabhumi-airport-575110",
+        "summary": "Pattaya Mail displayed 169 views and 0 comments. The count is an item-level signal only and is not directly comparable with other publishers; the story was prioritised for immediate travel usefulness."
       }
     },
     {
       "category": "thailand",
-      "when": "15.12 · Таиланд",
-      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/free-special-service/",
-      "publishedAt": "2026-12-15",
-      "ru": "Государственная железная дорога Таиланда назначила 23 бесплатных специальных рейса по северному, южному и восточному направлениям на 15–17 декабря. 16 декабря также бесплатно работают пригородные Красные линии и Airport Rail Link.",
-      "en": "The State Railway of Thailand scheduled 23 free special services on northern, southern and eastern routes for 15–17 December. The Red Line commuter services and Airport Rail Link are also free on 16 December.",
-      "th": "การรถไฟแห่งประเทศไทยจัดขบวนรถพิเศษฟรี 23 เที่ยวในเส้นทางสายเหนือ สายใต้ และสายตะวันออก ระหว่างวันที่ 15–17 ธันวาคม และวันที่ 16 ธันวาคม รถไฟชานเมืองสายสีแดงกับแอร์พอร์ต เรล ลิงก์ให้บริการฟรีด้วย",
+      "when": "17.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thai-father-pays-just-135-baht-after-newborns-206077-baht-hospital-bill-575083",
+      "publishedAt": "2026-12-17",
+      "ru": "Отец новорождённого сообщил, что 24-дневное лечение ребёнка в реанимации стоило 206 077,50 бата, но по программе всеобщего медицинского страхования семья заплатила 135 батов. Название больницы не раскрыто, поэтому публикация показывает личный опыт, а не общую статистику программы.",
+      "en": "A newborn’s father said a 24-day intensive-care stay cost 206,077.50 baht, while Thailand’s Universal Coverage Scheme left the family to pay 135 baht. The hospital was not identified, so the report describes one family’s experience rather than system-wide statistics.",
+      "th": "พ่อของทารกแรกเกิดเล่าว่าการรักษาในหอผู้ป่วยวิกฤตนาน 24 วันมีค่าใช้จ่าย 206,077.50 บาท แต่ครอบครัวจ่าย 135 บาทภายใต้ระบบหลักประกันสุขภาพถ้วนหน้า โดยไม่ได้เปิดเผยชื่อโรงพยาบาล จึงเป็นประสบการณ์ของครอบครัวหนึ่ง ไม่ใช่สถิติของทั้งระบบ",
       "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/free-special-service/"
+        "https://www.pattayamail.com/thailandnews/thai-father-pays-just-135-baht-after-newborns-206077-baht-hospital-bill-575083"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-16T06:15:00+07:00",
-        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/free-special-service/",
-        "summary": "The official AFNC verification page displayed 47 views. No comparable comment or share metric was exposed, so the item was selected for immediate transport usefulness rather than a claimed popularity rank."
+        "observedAt": "2026-12-17T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thai-father-pays-just-135-baht-after-newborns-206077-baht-hospital-bill-575083",
+        "summary": "Pattaya Mail displayed 155 views and 0 comments. The article attributes the account to the father and Khaosod, while the hospital is unnamed; the visible count is not treated as a national popularity ranking."
       }
     },
     {
       "category": "pattaya",
       "when": "16.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/",
+      "href": "https://www.pattayamail.com/latestnews/news/pattaya-hospital-considers-smart-queue-system-to-cut-patient-waiting-times-574982",
       "publishedAt": "2026-12-16",
-      "ru": "Вечером 15 декабря сильный ливень затопил несколько дорог Паттайи и Бангламунга; местами вода превысила 50 сантиметров. Городские службы просили объезжать железнодорожную дорогу у Wat Thammasamakki и район перекрёстка Mum Aroi, где глохли автомобили и пострадали мотоциклы.",
-      "en": "Heavy rain on the evening of 15 December flooded several roads in Pattaya and Banglamung, with water exceeding 50 centimetres in places. City officials warned drivers away from the railway-side road near Wat Thammasamakki and the Mum Aroi junction after cars stalled and motorcycles were damaged.",
-      "th": "ฝนตกหนักช่วงค่ำวันที่ 15 ธันวาคมทำให้หลายจุดในพัทยาและบางละมุงมีน้ำท่วม โดยบางแห่งสูงเกิน 50 เซนติเมตร เจ้าหน้าที่เมืองเตือนให้หลีกเลี่ยงถนนเลียบทางรถไฟหลังวัดธรรมสามัคคีและแยกมุมอร่อย หลังรถยนต์ดับและรถจักรยานยนต์ได้รับความเสียหาย",
+      "ru": "Городская больница Паттайи рассматривает систему Smart Queue для сокращения ожидания и улучшения зон обслуживания. Комитет общественного здравоохранения также обсудил профилактику денге, контроль легионеллы в гостиничных системах воды и кондиционирования и санитарные требования к ресторанам.",
+      "en": "Pattaya City Hospital is considering a Smart Queue system to shorten waits and improve service areas. The public-health committee also reviewed dengue prevention, Legionella monitoring in hotel water and air-conditioning systems, and restaurant hygiene requirements.",
+      "th": "โรงพยาบาลเมืองพัทยากำลังพิจารณาระบบ Smart Queue เพื่อลดเวลารอและปรับปรุงพื้นที่บริการ คณะกรรมการสาธารณสุขยังหารือเรื่องการป้องกันไข้เลือดออก การเฝ้าระวังเชื้อลีจิโอเนลลาในระบบน้ำและเครื่องปรับอากาศของโรงแรม และมาตรฐานสุขาภิบาลร้านอาหาร",
       "sources": [
-        "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/"
+        "https://www.pattayamail.com/latestnews/news/pattaya-hospital-considers-smart-queue-system-to-cut-patient-waiting-times-574982"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-16T06:15:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/16/heavy-rain-floods-pattaya-roads-during-rare-december-dinner-time-storm-submerging-motorcycles-and-stalling-cars/",
-        "summary": "The article exposed no public article-view or comment total. Its embedded channel showed 23.9K subscribers, which is not an item-level engagement metric. The topic was selected for direct local safety relevance; no comparative popularity claim is made."
+        "observedAt": "2026-12-17T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-hospital-considers-smart-queue-system-to-cut-patient-waiting-times-574982",
+        "summary": "Pattaya Mail displayed 1,095 views and 0 comments, the strongest visible item-level count among today’s selected local reports. Publisher metrics are not cross-site comparable, so no citywide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "15.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/pattaya-estimates-tomorrowland-generated-6-billion-baht-prepares-for-2027-return-574894",
-      "publishedAt": "2026-12-15",
-      "ru": "Мэр Паттайи оценил экономическую активность от Tomorrowland Thailand 2026 минимум в 6 млрд бат и сообщил, что 80–90% посетителей прибыли из-за рубежа. Фестиваль подтвердил возвращение 10–12 декабря 2027 года; власти хотят улучшить транспорт и регистрацию мототакси у площадки.",
-      "en": "Pattaya’s mayor estimated Tomorrowland Thailand 2026 generated at least 6 billion baht in economic activity, with 80–90% of attendees coming from abroad. The festival is confirmed for 10–12 December 2027, while authorities plan transport and motorcycle-taxi registration improvements.",
-      "th": "นายกเมืองพัทยาประเมินว่า Tomorrowland Thailand 2026 สร้างกิจกรรมทางเศรษฐกิจอย่างน้อย 6 พันล้านบาท โดยผู้ร่วมงาน 80–90% มาจากต่างประเทศ งานยืนยันกลับมาในวันที่ 10–12 ธันวาคม 2027 และหน่วยงานเตรียมปรับปรุงการเดินทางกับการขึ้นทะเบียนวินรถจักรยานยนต์รับจ้างรอบพื้นที่",
+      "when": "17.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/turkish-woman-rescued-from-seventh-floor-pattaya-condo-balcony-over-8000-baht-dispute-575047",
+      "publishedAt": "2026-12-17",
+      "ru": "Полиция и спасатели Паттайи более 30 минут убеждали 29-летнюю гражданку Турции вернуться с внешней стороны балкона седьмого этажа в Джомтьене. Женщину вывели в безопасное место; полиция опрашивает участников и подчёркивает, что дальнейшие действия зависят от результатов проверки.",
+      "en": "Pattaya police and rescuers spent more than 30 minutes persuading a 29-year-old Turkish woman to return from the outside of a seventh-floor balcony in Jomtien. She was brought to safety; police are questioning those involved and say any further action depends on the investigation.",
+      "th": "ตำรวจและกู้ภัยพัทยาใช้เวลากว่า 30 นาทีเกลี้ยกล่อมหญิงชาวตุรกีวัย 29 ปีให้กลับเข้ามาจากด้านนอกระเบียงชั้น 7 ในจอมเทียน ก่อนนำตัวลงมาอย่างปลอดภัย ตำรวจกำลังสอบปากคำผู้เกี่ยวข้องและระบุว่าการดำเนินการต่อไปขึ้นอยู่กับผลสอบสวน",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/pattaya-estimates-tomorrowland-generated-6-billion-baht-prepares-for-2027-return-574894"
+        "https://www.pattayamail.com/news/turkish-woman-rescued-from-seventh-floor-pattaya-condo-balcony-over-8000-baht-dispute-575047"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-16T06:15:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-estimates-tomorrowland-generated-6-billion-baht-prepares-for-2027-return-574894",
-        "summary": "Pattaya Mail displayed 2,387 views and 0 comments. This was the strongest visible item-level metric among the selected local sources, but it is not directly comparable across publishers and does not establish an absolute popularity rank."
+        "observedAt": "2026-12-17T06:41:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/turkish-woman-rescued-from-seventh-floor-pattaya-condo-balcony-over-8000-baht-dispute-575047",
+        "summary": "Pattaya Mail displayed 183 views and 0 comments. The report attributes operational details to police, rescuers and condominium staff; allegations remain under investigation and the count is not a citywide rank."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-police-money-recovery-page-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивая страница полиции по возврату денег",
+        "en": "Fake police money-recovery page",
+        "th": "เพจตำรวจปลอมอ้างช่วยติดตามเงินคืน"
+      },
+      "text": {
+        "ru": "16 декабря Центр противодействия фейковым новостям и Королевская полиция Таиланда предупредили о странице «Нปง.หน่วยประสานงานติดตามเงินคืน». Она выдаёт себя за полицейское подразделение по возврату денег и может использовать доверие уже пострадавших людей для кражи данных или повторного выманивания средств.",
+        "en": "On 16 December, Thailand’s Anti-Fake News Center and Royal Thai Police warned about a page named “นปง.หน่วยประสานงานติดตามเงินคืน.” It impersonates a police money-recovery unit and may exploit people who have already been scammed to steal data or obtain further payments.",
+        "th": "วันที่ 16 ธันวาคม ศูนย์ต่อต้านข่าวปลอมและสำนักงานตำรวจแห่งชาติเตือนเพจชื่อ “นปง.หน่วยประสานงานติดตามเงินคืน” ซึ่งแอบอ้างเป็นหน่วยตำรวจช่วยติดตามเงินคืน และอาจใช้ความไว้วางใจของผู้ที่เคยตกเป็นเหยื่อเพื่อขโมยข้อมูลหรือหลอกให้จ่ายเงินซ้ำ"
+      },
+      "do": {
+        "ru": "Не подписывайтесь на страницу, не передавайте ей личные данные и не переводите деньги. Ищите контакты полиции самостоятельно на официальных сайтах; если уже взаимодействовали со страницей, сохраните доказательства и обратитесь в AOC 1441.",
+        "en": "Do not follow the page, share personal information or make payments. Find police contacts independently through official websites; if you already interacted with the page, preserve evidence and contact AOC 1441.",
+        "th": "อย่าติดตามเพจ อย่าให้ข้อมูลส่วนตัว และอย่าทำธุรกรรม ค้นหาช่องทางตำรวจจากเว็บไซต์ทางการด้วยตนเอง หากเคยติดต่อเพจแล้วให้เก็บหลักฐานและติดต่อ AOC 1441"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/police-page/"
+      ],
+      "verifiedAt": "2026-12-16"
+    },
     {
       "id": "fake-kku-scholarship-line-thailand-2026-12",
       "title": {
@@ -342,30 +365,7 @@
         "https://thepattayanews.com/2026/11/18/royal-thai-immigration-continues-pattaya-romance-scam-and-call-center-crackdown-arrests-four-people-including-taiwanese-suspect-with-multiple-warrants/"
       ],
       "verifiedAt": "2026-11-18"
-    },
-    {
-      "id": "illegal-loan-app-data-access-thailand-2026-11",
-      "title": {
-        "ru": "Нелегальные кредитные приложения запрашивают данные телефона",
-        "en": "Illegal loan apps seeking phone-data access",
-        "th": "แอปเงินกู้นอกระบบขอเข้าถึงข้อมูลในโทรศัพท์"
-      },
-      "text": {
-        "ru": "DSI сообщило о расследовании приложений мгновенных займов без необходимого разрешения. По поступившим сообщениям, некоторые приложения требовали доступ к контактам и фотографиям, а затем могли использовать эти данные для угроз, давления и публичного унижения. DSI попросило Google и Apple сверять приложения со списком лицензированных операторов Банка Таиланда; описанные действия остаются предметом проверки.",
-        "en": "Thailand’s DSI reported an investigation into instant-loan apps operating without required authorisation. According to complaints, some apps demanded access to contacts and photos, then allegedly used that data for threats, harassment or public shaming. DSI asked Google and Apple to compare apps with the Bank of Thailand’s licensed-operator list; the reported conduct remains under investigation.",
-        "th": "DSI รายงานการตรวจสอบแอปเงินกู้ด่วนที่อาจดำเนินการโดยไม่ได้รับอนุญาต โดยมีข้อมูลร้องเรียนว่าแอปบางรายขอเข้าถึงรายชื่อผู้ติดต่อและรูปภาพ แล้วอาจนำข้อมูลไปข่มขู่ รบกวน หรือประจานผู้กู้ DSI ขอให้ Google และ Apple ตรวจสอบแอปกับรายชื่อผู้ประกอบการที่ได้รับอนุญาตจากธนาคารแห่งประเทศไทย ทั้งนี้พฤติการณ์ดังกล่าวยังอยู่ระหว่างการตรวจสอบ"
-      },
-      "do": {
-        "ru": "Перед установкой проверьте кредитора в официальном списке Банка Таиланда. Не давайте неизвестному приложению доступ к контактам и фотографиям; сохраните доказательства подозрительных требований и сообщите о приложении через официальные каналы DSI, Банка Таиланда или магазина приложений.",
-        "en": "Before installing, verify the lender on the Bank of Thailand’s official list. Do not give an unknown loan app access to contacts or photos; preserve evidence of suspicious demands and report the app through official DSI, Bank of Thailand or app-store channels.",
-        "th": "ก่อนติดตั้ง ให้ตรวจสอบผู้ให้กู้กับรายชื่อทางการของธนาคารแห่งประเทศไทย อย่าอนุญาตให้แอปเงินกู้ที่ไม่รู้จักเข้าถึงรายชื่อผู้ติดต่อหรือรูปภาพ เก็บหลักฐานคำขอที่น่าสงสัย และรายงานผ่านช่องทางทางการของ DSI ธนาคารแห่งประเทศไทย หรือร้านแอป"
-      },
-      "status": "reported-investigation",
-      "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-asks-google-and-apple-to-remove-illegal-loan-apps-from-their-stores-572000"
-      ],
-      "verifiedAt": "2026-11-16"
     }
   ],
-  "selection": "Reviewed 2026-12-16 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on 15–16 December. At 06:15 Bangkok time, Pattaya Mail displayed 2,387 views and 0 comments for the selected Tomorrowland report, PRD displayed 110 views, and AFNC displayed 47 views for the special-train notice. ESA displayed 0 favourites and 0 views, while The Pattaya News exposed no item-level view or comment total; counters across publishers are not directly comparable, so no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 15 December was added for a forged KKU scholarship letter sent through personal LINE accounts; the 5 November fake cyber-police page was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-17 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, published on 16–17 December. At 06:41 Bangkok time, Pattaya Mail displayed 1,095 views and 0 comments for the selected Smart Queue report, 183 views and 0 comments for the Jomtien rescue, 169 views and 0 comments for automated immigration, and 155 views and 0 comments for the healthcare account. NASA exposed no public item-level engagement total. These publisher metrics are not directly comparable, and no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 16 December was added for a fake police money-recovery page; the 16 November illegal-loan-app investigation card was removed to keep the 12-card active set. No Telegram sending."
 }
