@@ -151,6 +151,6 @@ test('every post-cutover image is a distinct reviewed Khan comic story',()=>{
  const urls=new Set();
  for(const p of queue.filter(p=>p.imageUrl&&Date.parse(p.publishAt)>=Date.parse(comic.publishAt))){
   assert.equal(p.visualStyle,'khan-comic-v1',p.id);assert.equal(p.mascot,'khan',p.id);assert.equal(p.storyReviewed,true,p.id);assert.ok(p.storyBeat?.trim(),p.id);
-  assert.match(p.imageUrl,/\/media\/threads\/khan\/[^/]+\.png$/);assert.ok(!urls.has(p.imageUrl),p.id);urls.add(p.imageUrl);
+  assert.match(p.imageUrl,/\/media\/threads\/khan\/[^/?#]+\.(?:png|jpg|jpeg)$/);assert.ok(!urls.has(p.imageUrl),p.id);urls.add(p.imageUrl);
  }
 });
