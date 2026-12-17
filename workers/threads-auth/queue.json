@@ -903,16 +903,16 @@
   {
     "id": "2026-12-18-1230",
     "publishAt": "2026-12-18T12:30:00+07:00",
-    "text": "— Хан, это точно твой чемодан?\n— Чёрный. Колёсико скрипит. Мой.\n— А это что?\n— Платье.\n— Твоё?\n— Подожди. Я пока на стадии «чемодан мой».",
-    "imageUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a08ab00404f1828d703fccca33b8700b115596e4/media/threads/khan/2026-12-18-1230.png",
+    "text": "Adobe добавила в Photoshop 28.1 настройку, которая выключает генеративный ИИ.\n\nЯ столько ждал ИИ-функцию, которой буду пользоваться каждый день. Нашлась.\n\nhttps://helpx.adobe.com/photoshop/desktop/whats-new/photoshop-on-desktop-release-notes.html",
+    "imageUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/580e51baf0da42f29710c4dd3d3f5be89f120785/media/threads/khan/photoshop-ai-off-meme.jpg",
     "imageReviewed": true,
-    "altText": "Рисованный комикс с Ханом: Хан берёт одинаковый чемодан и открывает чужую розовую вселенную.",
+    "altText": "Хан с сединой в бороде тянет огромный латунный рубильник «ВЫКЛ». Рядом робот закатывает глаза. Надпись «Лучшая ИИ-функция года».",
     "editorialFormat": "personal-blog",
     "editorialReviewed": true,
     "visualStyle": "khan-comic-v1",
     "mascot": "khan",
     "storyReviewed": true,
-    "storyBeat": "Хан берёт одинаковый чемодан и открывает чужую розовую вселенную."
+    "storyBeat": "Хан радостно выключает ИИ огромным рубильником, а робот рядом смотрит с укором."
   },
   {
     "id": "2026-12-18-1600",
@@ -983,5 +983,19 @@
     "mascot": "khan",
     "storyReviewed": true,
     "storyBeat": "Хан уверенно кивает, воображает гигантский договор и решает переспросить."
+  },
+  {
+    "id": "2026-12-20-1230",
+    "publishAt": "2026-12-20T12:30:00+07:00",
+    "text": "— Хан, это точно твой чемодан?\n— Чёрный. Колёсико скрипит. Мой.\n— А это что?\n— Платье.\n— Твоё?\n— Подожди. Я пока на стадии «чемодан мой».",
+    "imageUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a08ab00404f1828d703fccca33b8700b115596e4/media/threads/khan/2026-12-18-1230.png",
+    "imageReviewed": true,
+    "altText": "Рисованный комикс с Ханом: Хан берёт одинаковый чемодан и открывает чужую розовую вселенную.",
+    "editorialFormat": "personal-blog",
+    "editorialReviewed": true,
+    "visualStyle": "khan-comic-v1",
+    "mascot": "khan",
+    "storyReviewed": true,
+    "storyBeat": "Хан берёт одинаковый чемодан и открывает чужую розовую вселенную."
   }
 ]
