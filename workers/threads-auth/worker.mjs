@@ -500,7 +500,7 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/04.jpg",
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/07/05.jpg"
     ],
-    "caption": "Тренировка в гамаке\nМысленно прошёл десять тысяч. Это считается?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныеЧасы #Гаджеты"
+    "caption": "Часы только что поздравили меня с пробежкой. Я даже из гамака не вылез. Листай, там тренер.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныеЧасы #Гаджеты"
   },
   {
     "id": "khan-carousel-08-dec26",
@@ -513,7 +513,7 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/04.jpg",
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/08/05.jpg"
     ],
-    "caption": "Пылесос на премьере\nЧего больше боится ваш робот-пылесос — ковра или тапок?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #РоботПылесос #УмныйДом"
+    "caption": "Робот-пылесос отказался выходить. Пришлось организовать премьеру.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #РоботПылесос #УмныйДом"
   },
   {
     "id": "khan-carousel-09-dec26",
@@ -526,7 +526,7 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/04.jpg",
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/cf44214543dd91145703361c0afd0a332365e075/media/instagram/khan-carousels/09/05.jpg"
     ],
-    "caption": "Датчик засухи\nУ кого умный полив слишком старается?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныйДом #Растения"
+    "caption": "Идёт тропический ливень. Датчик засухи просит не отвлекать его от работы.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #УмныйДом #Растения"
   },
   {
     "id": "khan-carousel-10-dec26",
@@ -539,7 +539,7 @@ const KHAN_INSTAGRAM_CAROUSELS = [
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/04.jpg",
       "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/3c97282ab4c0d1c50101e1d8e5727af893c11f95/media/instagram/khan-carousels/10/05.jpg"
     ],
-    "caption": "Короткий путь\nКуда вас в последний раз завёл «самый быстрый маршрут»?\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Путешествия"
+    "caption": "Навигатор нашёл короткий путь к морю. Осталось решить, кто из нас пролезет.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #NOMADARO #OKOKclick #Паттайя #Путешествия"
   },
   {
     "id": "khan-carousel-05-dec26",
@@ -611,14 +611,14 @@ const KHAN_INSTAGRAM_REELS = [
     "publishAt": "2026-12-18T12:30:00+07:00",
     "reviewed": true,
     "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/09-notifications.mp4",
-    "caption": "Краткое уведомление\nПопросил меньше уведомлений. О сокращении сообщили все устройства.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Уведомления"
+    "caption": "Попросил телефон посылать меньше уведомлений. Часы и ноутбук уже в курсе.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Гаджеты #Уведомления"
   },
   {
     "id": "khan-december-10-screen-protector",
     "publishAt": "2026-12-18T19:00:00+07:00",
     "reviewed": true,
     "videoUrl": "https://raw.githubusercontent.com/Peligrim-Bro/Ok-ok/a2d27bbcb49d150fdc4a2967c1b027a43a619f53/media/instagram/10-screen-protector.mp4",
-    "caption": "Идеальная пылинка\nЕсть люди, которые клеят стекло с первого раза. Хан сегодня почти один из них.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Смартфоны #Гаджеты"
+    "caption": "Я клеил стекло в ванной, после душа, с фонариком. Пылинка просто пришла.\n\nOK-OK.click · NOMADARO @ThaiWalletBot\n#ХанБезФильтров #OKOKclick #NOMADARO #Смартфоны #Гаджеты"
   }
 ];
 
