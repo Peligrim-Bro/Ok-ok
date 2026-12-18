@@ -90,6 +90,29 @@
   ],
   "scams": [
     {
+      "id": "fake-nhso-hospital-choice-email-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивое письмо NHSO о выборе больницы",
+        "en": "Fake NHSO hospital-choice email",
+        "th": "อีเมลปลอมแอบอ้าง สปสช. ให้เลือกโรงพยาบาล"
+      },
+      "text": {
+        "ru": "18 декабря Центр противодействия фейковым новостям и Национальное управление безопасности здравоохранения Таиланда предупредили о письме, которое предлагает срочно выбрать частную больницу по вложенной ссылке и ссылается на ограниченную квоту. NHSO подтвердило, что такого опроса не проводит и письмо не отправляло.",
+        "en": "On 18 December, Thailand’s Anti-Fake News Center and National Health Security Office warned about an email urging recipients to choose a private hospital through an attached link before a supposedly limited quota runs out. NHSO confirmed that it did not send the message or conduct such a survey.",
+        "th": "วันที่ 18 ธันวาคม ศูนย์ต่อต้านข่าวปลอมและสำนักงานหลักประกันสุขภาพแห่งชาติเตือนอีเมลที่เร่งให้ผู้รับเลือกโรงพยาบาลเอกชนผ่านลิงก์ โดยอ้างว่าโควตามีจำกัด สปสช. ยืนยันว่าไม่ได้ส่งอีเมลดังกล่าวและไม่มีการสำรวจในลักษณะนี้"
+      },
+      "do": {
+        "ru": "Не переходите по ссылке, не отвечайте и не вводите личные, банковские данные, пароли или OTP. Не устанавливайте приложения из письма; проверяйте информацию через самостоятельно найденные официальные каналы NHSO 1330 или Social Security Office 1506.",
+        "en": "Do not open the link, reply, enter personal or banking details, passwords or OTP codes, or install applications from the email. Verify independently through NHSO’s official 1330 hotline or the Social Security Office at 1506.",
+        "th": "อย่ากดลิงก์ อย่าตอบกลับ อย่ากรอกข้อมูลส่วนตัว ข้อมูลบัญชี รหัสผ่าน หรือ OTP และอย่าดาวน์โหลดแอปจากอีเมล ให้ตรวจสอบผ่านสายด่วน สปสช. 1330 หรือสำนักงานประกันสังคม 1506 ที่ค้นหาจากช่องทางทางการด้วยตนเอง"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/social-security-office-sends-an-email/"
+      ],
+      "verifiedAt": "2026-12-18"
+    },
+    {
       "id": "fake-pea-deposit-refund-sms-thailand-2026-12",
       "title": {
         "ru": "Фальшивое SMS PEA о возврате депозита",
@@ -341,30 +364,7 @@
         "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%9B/"
       ],
       "verifiedAt": "2026-11-28"
-    },
-    {
-      "id": "fake-hospital-police-gold-inspection-thailand-2026-11",
-      "title": {
-        "ru": "Лжебольница и «полиция» требуют ценности на проверку",
-        "en": "Fake hospital and police demand valuables for inspection",
-        "th": "มิจฉาชีพแอบอ้างโรงพยาบาลและตำรวจ ขอทรัพย์สินไปตรวจสอบ"
-      },
-      "text": {
-        "ru": "Киберполиция расследует схему: звонящий представляется сотрудником больницы, затем переводит человека в поддельный LINE «полицейского участка». Лжесотрудники полиции и AMLO обвиняют собеседника в отмывании денег и требуют передать ценности для «проверки». По сообщению Pattaya Mail со ссылкой на киберполицию, предполагаемый курьер задержан; организаторов и роли участников ещё устанавливают.",
-        "en": "Cyber police are investigating a scheme in which a caller poses as hospital staff and directs the target to a fake police-station LINE account. Impersonators claiming to be police and AMLO officials allege money laundering and demand valuables for “inspection.” Pattaya Mail, citing cyber police, reported an alleged courier’s arrest; organizers and participants’ roles remain under investigation.",
-        "th": "ตำรวจไซเบอร์กำลังสอบสวนกลโกงที่ผู้โทรแอบอ้างเป็นเจ้าหน้าที่โรงพยาบาล ก่อนพาเป้าหมายไปยังบัญชี LINE ปลอมของสถานีตำรวจ ผู้แอบอ้างเป็นตำรวจและเจ้าหน้าที่ ปปง. กล่าวหาว่าเกี่ยวข้องกับการฟอกเงินและขอให้ส่งมอบทรัพย์สินเพื่อ “ตรวจสอบ” Pattaya Mail รายงานโดยอ้างตำรวจไซเบอร์ว่ามีการจับกุมผู้ต้องสงสัยว่าเป็นผู้รับทรัพย์แล้ว ส่วนผู้จัดการขบวนการและบทบาทของผู้เกี่ยวข้องยังอยู่ระหว่างการสอบสวน"
-      },
-      "do": {
-        "ru": "Не передавайте деньги, золото или другие ценности для доказательства невиновности. Завершите звонок и самостоятельно свяжитесь с ведомством по официальному номеру; консультация киберполиции — 1441.",
-        "en": "Never hand over money, gold or other valuables to prove innocence. End the call and contact the agency through an independently verified official number; Thailand’s cybercrime hotline is 1441.",
-        "th": "อย่าส่งมอบเงิน ทองคำ หรือทรัพย์สินเพื่อพิสูจน์ความบริสุทธิ์ วางสายแล้วติดต่อหน่วยงานผ่านหมายเลขทางการที่ตรวจสอบเอง หากต้องการคำปรึกษาเรื่องอาชญากรรมออนไลน์ โทร 1441"
-      },
-      "status": "reported-investigation",
-      "sources": [
-        "https://www.pattayamail.com/news/teen-posing-as-police-officer-arrested-in-bangkok-gold-scam-sting-572783"
-      ],
-      "verifiedAt": "2026-11-24"
     }
   ],
-  "selection": "Reviewed 2026-12-18 Asia/Bangkok: exactly one non-war world story, two Thailand and two Pattaya stories, all published on 17 December. At 06:23 Bangkok time, AFNC displayed 110 views for the verified public-service law item, while ESA displayed 0 favourites and 0 views. The TMD bulletin and both Pattaya reports exposed no comparable item-level engagement totals; therefore freshness, official public-safety value and direct local relevance were used, and no global, national or citywide popularity ranking is claimed. One new official anti-scam warning dated 17 December was added for a fake PEA electricity-deposit refund SMS; the 18 November romance-investment investigation card was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-19 Asia/Bangkok: a complete fresh 1 world / 2 Thailand / 2 Pattaya selection for the 18–19 December window could not be verified. The only Pattaya items found for 18 December were explicitly sponsored event promotions, so they were not used as substitutes for fresh local news. The previous five-story selection, all dated 17 December, was preserved and verifiedAt remains 2026-12-18; this is an incomplete news update, not a successful fresh daily issue. One new official anti-scam warning dated 18 December was added for a fake NHSO hospital-choice email, and the 24 November gold-inspection impersonation card was removed to keep the 12-card active set. No Telegram sending."
 }
