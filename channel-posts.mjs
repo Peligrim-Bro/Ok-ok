@@ -2589,6 +2589,129 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #63 · Геккон-гид\n\nОки доверился уверенному геккону и пришёл к фруктовой тарелке. Маршрут оказался коротким, зато экскурсия — очень убедительной.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_gecko_guide_063"
+},
+{
+  "id": "okok-clean-used-pouches-20261222",
+  "approved": true,
+  "publishAt": "2026-12-22T09:00:00+07:00",
+  "expiresAt": "2026-12-22T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-clean-used-pouches-20261222.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Чистые мелочи и использованные лучше не смешивать\n\nРазложи кабели, беруши и другие чистые аксессуары в один чехол, а уже использованные мелочи — в другой. Перед повторным использованием проверь, что вещь сухая и чистая. Цветные чехлы помогают не открывать оба в дороге.\n\nСюжетная иллюстрация создана с помощью ИИ; вещи и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=clean_used_pouches_20261222"
+},
+{
+  "id": "okok-queue-direction-20261222",
+  "approved": true,
+  "publishAt": "2026-12-22T14:00:00+07:00",
+  "expiresAt": "2026-12-22T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-queue-direction-20261222.jpg",
+  "topics": ["Фразы", "Английский", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Если непонятно, где начинается очередь\n\nCould you show me where to queue, please?\nПокажите, пожалуйста, где очередь.\n\nСпроси сотрудника до того, как занимать место, и проверь, относится ли очередь к твоему рейсу, кассе или стойке. Фраза помогает найти линию, но не подтверждает порядок обслуживания.\n\nСюжетная иллюстрация создана с помощью ИИ; терминал и перевозчик вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=queue_direction_20261222",
+  "copyButtons": [{"label": "Уточнить место очереди", "text": "Could you show me where to queue, please?"}]
+},
+{
+  "id": "okok-upright-bottle-pouch-20261222",
+  "approved": true,
+  "publishAt": "2026-12-22T19:30:00+07:00",
+  "expiresAt": "2026-12-22T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-upright-bottle-pouch-20261222.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Флакон лучше поставить, а не положить\n\nЗакрой крышку, поставь флакон вертикально в отдельный герметичный пакет и не прижимай его тяжёлыми вещами. Перед дорогой слегка надави на крышку и проверь пакет на следы жидкости. Упаковка снижает риск протечки, но не делает его нулевым.\n\nСюжетная иллюстрация создана с помощью ИИ; флакон и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=upright_bottle_pouch_20261222"
+},
+{
+  "id": "okok-oki-comic-064-leaf-express-20261222",
+  "approved": true,
+  "publishAt": "2026-12-22T20:30:00+07:00",
+  "expiresAt": "2026-12-22T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-064-leaf-express-20261222.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #64 · Лист-экспресс\n\nОки сел на большой лист ради поездки, но круговой маршрут вернул его к тому же берегу. Зато прибытие оказалось точным.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_leaf_express_064"
+},
+{
+  "id": "okok-city-link-labels-20261223",
+  "approved": true,
+  "publishAt": "2026-12-23T09:00:00+07:00",
+  "expiresAt": "2026-12-23T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-city-link-labels-20261223.jpg",
+  "topics": ["Карты", "Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Подпиши город в каждой сохранённой ссылке\n\nЕсли поездка включает несколько городов, сохраняй карту как «город — задача»: например, «Бангкок — вокзал» или «Паттайя — жильё». Перед отправлением открой ссылку и сверь город, район и точку назначения. Похожее название не гарантирует, что метка находится там, где ты ожидаешь.\n\nСюжетная иллюстрация создана с помощью ИИ; карты и точки вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=city_link_labels_20261223"
+},
+{
+  "id": "okok-charging-point-20261223",
+  "approved": true,
+  "publishAt": "2026-12-23T14:00:00+07:00",
+  "expiresAt": "2026-12-23T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-charging-point-20261223.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Если нужно найти место для зарядки\n\nIs there a charging point nearby?\nЗдесь поблизости есть место для зарядки?\n\nУточни, можно ли пользоваться розеткой, и не оставляй устройство без присмотра. Перед подключением проверь разъём и кабель; найденная розетка не означает, что она доступна посетителям.\n\nСюжетная иллюстрация создана с помощью ИИ; помещение и люди вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=charging_point_20261223",
+  "copyButtons": [{"label": "Спросить о зарядке", "text": "Is there a charging point nearby?"}]
+},
+{
+  "id": "okok-two-alarms-20261223",
+  "approved": true,
+  "publishAt": "2026-12-23T19:30:00+07:00",
+  "expiresAt": "2026-12-23T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-two-alarms-20261223.jpg",
+  "topics": ["Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Два будильника решают разные задачи\n\nДля раннего выезда поставь первый сигнал на подъём, а второй — на момент, когда пора закрыть сумку и выходить. Оставь между ними время на проверку комнаты. Телефон подключи к зарядке, но держи так, чтобы сигнал было слышно.\n\nСюжетная иллюстрация создана с помощью ИИ; время и маршрут вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=two_alarms_20261223"
+},
+{
+  "id": "okok-oki-comic-065-snail-lift-20261223",
+  "approved": true,
+  "publishAt": "2026-12-23T20:30:00+07:00",
+  "expiresAt": "2026-12-23T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-065-snail-lift-20261223.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #65 · Лифт для улитки\n\nОки превратил лист в подъёмник для улитки. Экспресс вышел неторопливым, зато нужный этаж нашёлся.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_snail_lift_065"
+},
+{
+  "id": "okok-balanced-luggage-20261224",
+  "approved": true,
+  "publishAt": "2026-12-24T09:00:00+07:00",
+  "expiresAt": "2026-12-24T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-balanced-luggage-20261224.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Чемодан стоит проверить за центральную ручку\n\nРаспредели тяжёлые вещи по обеим сторонам и закрепи внутренние ремни. Затем ненадолго приподними закрытый чемодан за центральную ручку: сильный перекос заметен сразу. Это не заменяет взвешивание и проверку правил перевозчика.\n\nСюжетная иллюстрация создана с помощью ИИ; багаж и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=balanced_luggage_20261224"
+},
+{
+  "id": "okok-circle-total-20261224",
+  "approved": true,
+  "publishAt": "2026-12-24T14:00:00+07:00",
+  "expiresAt": "2026-12-24T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-circle-total-20261224.jpg",
+  "topics": ["Фразы", "Английский", "Бюджет"],
+  "brandCTA": "share",
+  "text": "Если итог в чеке трудно найти\n\nCould you circle the total, please?\nОбведите, пожалуйста, итоговую сумму.\n\nПокажи сам чек и дождись, пока сотрудник отметит нужную строку. Затем сверь валюту, способ оплаты и сумму самостоятельно: круг на бумаге не заменяет проверку счёта.\n\nСюжетная иллюстрация создана с помощью ИИ; чек и кафе вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=circle_total_20261224",
+  "copyButtons": [{"label": "Попросить отметить итог", "text": "Could you circle the total, please?"}]
+},
+{
+  "id": "okok-shoe-airflow-20261224",
+  "approved": true,
+  "publishAt": "2026-12-24T19:30:00+07:00",
+  "expiresAt": "2026-12-24T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-shoe-airflow-20261224.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Мокрой обуви нужен воздух, а не сильный жар\n\nДостань стельки, ослабь шнурки и поставь обувь в проветриваемом месте, где вода не повредит пол. Не прижимай её к нагревателю и не оставляй под прямым горячим солнцем: материал может деформироваться. Перед упаковкой проверь обувь внутри рукой.\n\nСюжетная иллюстрация создана с помощью ИИ; обувь и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=shoe_airflow_20261224"
+},
+{
+  "id": "okok-oki-comic-066-firefly-lantern-20261224",
+  "approved": true,
+  "publishAt": "2026-12-24T20:30:00+07:00",
+  "expiresAt": "2026-12-24T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-066-firefly-lantern-20261224.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #66 · Фонарик-светлячок\n\nОки пошёл за маленьким живым фонариком и помог вернуть упавший цветок к краю дорожки. Свет есть, порядок тоже.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_firefly_lantern_066"
 }
 ];
 
