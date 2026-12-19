@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-18",
+  "verifiedAt": "2026-12-20",
   "news": [
     {
       "category": "world",
-      "when": "17.12 · Мир",
-      "href": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-      "publishedAt": "2026-12-17",
-      "ru": "Аппарат ESA Hera приблизился к астероидам Дидим и Диморф и передал самые детальные на сегодня изображения системы. С расстояния около 17 км камера получила разрешение примерно 1,7 метра на пиксель; в январе миссия выпустит два малых спутника для ещё более близких наблюдений.",
-      "en": "ESA’s Hera spacecraft moved closer to the Didymos–Dimorphos asteroid system and returned its most detailed views so far. From about 17 km away, the camera achieved roughly 1.7 metres per pixel; two small companion satellites are due to be deployed in January for closer observations.",
-      "th": "ยาน Hera ของ ESA เข้าใกล้ระบบดาวเคราะห์น้อย Didymos–Dimorphos และส่งภาพที่ละเอียดที่สุดของภารกิจจนถึงขณะนี้ จากระยะประมาณ 17 กิโลเมตร กล้องให้ความละเอียดราว 1.7 เมตรต่อพิกเซล และในเดือนมกราคมจะปล่อยดาวเทียมขนาดเล็กสองดวงเพื่อสำรวจระยะใกล้ยิ่งขึ้น",
+      "when": "19.12 · Мир",
+      "href": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "publishedAt": "2026-12-19",
+      "ru": "NASA опубликовало панорамную соларографию, которая сжала 354 дня движения Солнца над Санкт-Петербургом в один кадр. Изображение получили четырьмя камерами-обскурами с непрерывной экспозицией с февраля 2025-го по январь 2026 года.",
+      "en": "NASA published a panoramic solargraph compressing 354 days of the Sun’s path over Saint Petersburg into one frame. Four pinhole-camera sections recorded the continuous exposure from February 2025 to January 2026.",
+      "th": "NASA เผยแพร่ภาพโซลาร์กราฟแบบพาโนรามาที่รวมเส้นทางการเคลื่อนของดวงอาทิตย์เหนือเมืองเซนต์ปีเตอร์สเบิร์กตลอด 354 วันไว้ในภาพเดียว โดยใช้กล้องรูเข็มสี่ส่วนบันทึกภาพต่อเนื่องตั้งแต่กุมภาพันธ์ 2025 ถึงมกราคม 2026",
       "sources": [
-        "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion"
+        "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-18T06:23:00+07:00",
-        "sourceUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
-        "summary": "ESA displayed 0 favourites and 0 views on the official page. These counters may be incomplete and are not comparable with other publishers; the item was selected for a fresh mission milestone, and no global popularity rank is claimed."
+        "observedAt": "2026-12-20T06:09:00+07:00",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+        "summary": "The NASA page exposed no public view, comment or share total. The item was selected as a dated official science feature; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "17.12 · Таиланд",
-      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/new-law/",
-      "publishedAt": "2026-12-17",
-      "ru": "С 4 января 2027 года в Таиланде вступает в силу правило для государственных разрешений и услуг: ведомство должно сразу перечислить недостающие документы. После подачи полного комплекта чиновники не смогут повторно требовать другие бумаги или отклонять заявление как неполное, кроме предусмотренных процедурой уточнений.",
-      "en": "From 4 January 2027, Thai agencies handling permits and public services must identify missing documents at the initial check. Once the required set is complete, officials may not demand additional papers or reject the application as incomplete, apart from clarifications allowed by the published procedure.",
-      "th": "ตั้งแต่วันที่ 4 มกราคม 2570 หน่วยงานรัฐที่พิจารณาคำขออนุญาตและบริการประชาชนต้องแจ้งรายการเอกสารที่ขาดตั้งแต่การตรวจครั้งแรก เมื่อยื่นครบแล้ว เจ้าหน้าที่จะเรียกเอกสารอื่นเพิ่มหรือปฏิเสธว่าเอกสารไม่ครบไม่ได้ ยกเว้นการขอคำชี้แจงตามขั้นตอนที่ประกาศไว้",
+      "when": "19.12 · Таиланд",
+      "href": "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-20-24-december-2026-no-7-353-2026",
+      "publishedAt": "2026-12-19",
+      "ru": "Метеодепартамент Таиланда предупредил о похолодании и сильном ветре 20–24 декабря: на северо-востоке температура может снизиться на 4–6 °C, в других районах верхнего Таиланда — на 2–5 °C. В Сиамском заливе ожидаются волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department warned of cooler, windy weather from 20–24 December: temperatures may fall 4–6°C in the Northeast and 2–5°C elsewhere in upper Thailand. Gulf waves are forecast at 2–3 metres and higher in thunderstorms, with small vessels advised to remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาเตือนอากาศเย็นลงและลมแรงช่วง 20–24 ธันวาคม โดยภาคตะวันออกเฉียงเหนืออุณหภูมิอาจลดลง 4–6 องศาเซลเซียส และพื้นที่อื่นของประเทศไทยตอนบนลดลง 2–5 องศา คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
       "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/new-law/"
+        "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-20-24-december-2026-no-7-353-2026"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-18T06:23:00+07:00",
-        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/new-law/",
-        "summary": "The official AFNC verification page displayed 110 views and identified the Office of the Public Sector Development Commission as the verifying agency. No comparable public comment total was exposed, so this is not treated as a national popularity ranking."
+        "observedAt": "2026-12-20T06:09:00+07:00",
+        "sourceUrl": "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-20-24-december-2026-no-7-353-2026",
+        "summary": "The official TMD bulletin exposed no public view, comment or share total. It was selected for nationwide and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "17.12 · Таиланд",
-      "href": "https://www.tmd.go.th/media/forecast/7-day/e_2612017.pdf",
-      "publishedAt": "2026-12-17",
-      "ru": "Метеодепартамент Таиланда прогнозирует на 20–23 декабря похолодание на 4–6 °C на северо-востоке и на 2–5 °C в других районах верхней части страны. В Сиамском заливе ожидаются волны 2–3 метра, выше во время гроз; малым судам советуют оставаться у берега 21–23 декабря.",
-      "en": "Thailand’s Meteorological Department forecasts a 4–6°C temperature drop in the Northeast and 2–5°C elsewhere in upper Thailand during 20–23 December. Gulf waves may reach 2–3 metres and higher in thunderstorms, with small boats advised to remain ashore from 21–23 December.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่า ระหว่างวันที่ 20–23 ธันวาคม อุณหภูมิภาคตะวันออกเฉียงเหนือจะลดลง 4–6 องศาเซลเซียส และพื้นที่อื่นของประเทศไทยตอนบนลดลง 2–5 องศา คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง โดยเรือเล็กควรงดออกจากฝั่งวันที่ 21–23 ธันวาคม",
+      "when": "19.12 · Таиланд",
+      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/bridge-across-the-pak-phanang-river-2/",
+      "publishedAt": "2026-12-19",
+      "ru": "В Накхонситхаммарате открыли мост Пак-Пхрэк — Банг-Сала через реку Пак-Пхананг. По данным Департамента сельских дорог, он сокращает путь более чем на 40 км и улучшает доступ к больницам, госслужбам и перевозке сельхозпродукции примерно для 4 000 жителей.",
+      "en": "The Pak Phraek–Bang Sala bridge across the Pak Phanang River has opened in Nakhon Si Thammarat. Thailand’s Department of Rural Roads says it cuts journeys by more than 40 km and improves access to hospitals, public services and agricultural transport for about 4,000 residents.",
+      "th": "สะพานปากแพรก–บางศาลาข้ามแม่น้ำปากพนังในจังหวัดนครศรีธรรมราชเปิดใช้งานแล้ว กรมทางหลวงชนบทระบุว่าสะพานช่วยร่นระยะทางมากกว่า 40 กิโลเมตร และเพิ่มความสะดวกในการเดินทางไปโรงพยาบาล ติดต่อหน่วยงานรัฐ และขนส่งผลผลิตทางการเกษตรให้ประชาชนราว 4,000 คน",
       "sources": [
-        "https://www.tmd.go.th/media/forecast/7-day/e_2612017.pdf"
+        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/bridge-across-the-pak-phanang-river-2/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-18T06:23:00+07:00",
-        "sourceUrl": "https://www.tmd.go.th/media/forecast/7-day/e_2612017.pdf",
-        "summary": "The official TMD bulletin exposed no public view, share or comment total. It was selected for nationwide public-safety relevance and the dated marine warning; no comparative popularity claim is made."
+        "observedAt": "2026-12-20T06:09:00+07:00",
+        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/bridge-across-the-pak-phanang-river-2/",
+        "summary": "The official verification page displayed the number 7 for the article but did not label the metric clearly. No comparable comment or share total was exposed, so no national popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "17.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/17/pattaya-holds-community-forum-to-gather-input-for-local-development-plan-2028-2032/",
-      "publishedAt": "2026-12-17",
-      "ru": "Мэрия Паттайи провела общественный форум для подготовки плана развития города на 2028–2032 годы. Предложения бизнеса, школ, сообществ и государственных организаций должны пройти анализ и отбор перед включением в проекты и распределение бюджета.",
-      "en": "Pattaya City held a public forum to prepare its 2028–2032 local development plan. Input from businesses, schools, community groups and public agencies will be analysed and prioritised before it can shape projects and budget allocations.",
-      "th": "เมืองพัทยาจัดเวทีรับฟังความคิดเห็นเพื่อจัดทำแผนพัฒนาท้องถิ่นปี 2571–2575 ข้อเสนอจากธุรกิจ โรงเรียน ชุมชน และหน่วยงานรัฐจะถูกวิเคราะห์และจัดลำดับความสำคัญก่อนนำไปพิจารณาเป็นโครงการและกรอบงบประมาณ",
+      "when": "19.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/19/pattaya-city-council-reviews-fire-service-response-targets-underground-power-lines-and-major-city-development-issues/",
+      "publishedAt": "2026-12-19",
+      "ru": "Городской совет Паттайи обсудил предварительную цель: первый пожарный расчёт должен прибывать в течение восьми минут после вызова. Мэрия также планирует убрать неиспользуемые столбы и воздушные линии на Третьей улице ко второму кварталу 2027 года.",
+      "en": "Pattaya City Council discussed a preliminary target for the first fire crew to arrive within eight minutes of an emergency call. The city also plans to remove redundant poles and overhead lines along Third Road by the second quarter of 2027.",
+      "th": "สภาเมืองพัทยาหารือเป้าหมายเบื้องต้นให้ทีมดับเพลิงชุดแรกถึงจุดเกิดเหตุภายในแปดนาทีหลังรับแจ้ง พร้อมแผนรื้อถอนเสาและสายไฟฟ้าเหนือดินที่เลิกใช้งานบนถนนสายสามภายในไตรมาสสองของปี 2570",
       "sources": [
-        "https://thepattayanews.com/2026/12/17/pattaya-holds-community-forum-to-gather-input-for-local-development-plan-2028-2032/"
+        "https://thepattayanews.com/2026/12/19/pattaya-city-council-reviews-fire-service-response-targets-underground-power-lines-and-major-city-development-issues/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-18T06:23:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/17/pattaya-holds-community-forum-to-gather-input-for-local-development-plan-2028-2032/",
-        "summary": "The article exposed a Facebook-like control but no public numeric view, comment or share total. The topic was selected for direct city-planning relevance and freshness; comparable local engagement metrics were unavailable."
+        "observedAt": "2026-12-20T06:09:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/19/pattaya-city-council-reviews-fire-service-response-targets-underground-power-lines-and-major-city-development-issues/",
+        "summary": "The article exposed a Facebook-like control but no public numeric view, comment or share total. It was selected for direct city safety and infrastructure relevance; no Pattaya-wide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "17.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/17/pattaya-mayor-chairs-meeting-on-enhancing-international-fireworks-festival-with-possible-drone-shows-over-the-bay/",
-      "publishedAt": "2026-12-17",
-      "ru": "Мэрия Паттайи рассматривает добавление шоу дронов над заливом к Международному фестивалю фейерверков. Пока это предложение: город должен оценить формат, безопасность проведения, бюджет и согласовать осуществимость с подрядчиком.",
-      "en": "Pattaya City is considering adding drone displays over the bay to the International Fireworks Festival. The idea is still under review: officials must assess the format, operational suitability and budget before discussing feasibility with the event contractor.",
-      "th": "เมืองพัทยากำลังพิจารณาเพิ่มการแสดงโดรนเหนืออ่าวพัทยาในเทศกาลพลุนานาชาติ แนวคิดนี้ยังอยู่ระหว่างการศึกษา โดยต้องประเมินรูปแบบ ความเหมาะสมในการดำเนินงาน และงบประมาณ ก่อนหารือความเป็นไปได้กับผู้รับจัดงาน",
+      "when": "19.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/19/pattaya-officials-join-national-meeting-on-new-year-road-safety-pm2-5-and-illegal-waste/",
+      "publishedAt": "2026-12-19",
+      "ru": "Представители Паттайи подключились к совещанию МВД по подготовке к новогодним поездкам и сезонным рискам. В повестку вошли безопасность на дорогах, меры против PM2.5 и лесных пожаров, а также контроль незаконных электронных и химических отходов.",
+      "en": "Pattaya officials joined an Interior Ministry meeting on New Year travel preparations and seasonal risks. The agenda covered road safety, measures against PM2.5 and forest fires, and enforcement concerning illegal electronic and chemical waste.",
+      "th": "ผู้บริหารเมืองพัทยาเข้าร่วมการประชุมกระทรวงมหาดไทยเพื่อเตรียมรับการเดินทางช่วงปีใหม่และความเสี่ยงตามฤดูกาล โดยมีวาระด้านความปลอดภัยทางถนน การรับมือ PM2.5 และไฟป่า รวมถึงการควบคุมขยะอิเล็กทรอนิกส์และสารเคมีที่ผิดกฎหมาย",
       "sources": [
-        "https://thepattayanews.com/2026/12/17/pattaya-mayor-chairs-meeting-on-enhancing-international-fireworks-festival-with-possible-drone-shows-over-the-bay/"
+        "https://thepattayanews.com/2026/12/19/pattaya-officials-join-national-meeting-on-new-year-road-safety-pm2-5-and-illegal-waste/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-18T06:23:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/17/pattaya-mayor-chairs-meeting-on-enhancing-international-fireworks-festival-with-possible-drone-shows-over-the-bay/",
-        "summary": "The article exposed a Facebook-like control but no public numeric view, comment or share total. It was selected as a fresh city tourism-planning story; no claim is made that it is Pattaya’s most discussed item."
+        "observedAt": "2026-12-20T06:09:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/19/pattaya-officials-join-national-meeting-on-new-year-road-safety-pm2-5-and-illegal-waste/",
+        "summary": "No comparable public numeric view, comment or share total was available. The item was selected for immediate holiday-road, air-quality and waste-control relevance; no Pattaya-wide popularity rank is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-baac-debt-relief-loan-page-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивая страница с «кредитом на погашение долгов» от BAAC",
+        "en": "Fake BAAC “debt-relief loan” page",
+        "th": "เพจปลอมแอบอ้าง ธ.ก.ส. ให้สินเชื่อปลดหนี้นอกระบบ"
+      },
+      "text": {
+        "ru": "19 декабря Центр противодействия фейковым новостям и Банк сельского хозяйства и сельскохозяйственных кооперативов предупредили о Facebook-странице, которая выдаёт себя за представителя BAAC и предлагает кредит для погашения неформальных долгов. Банк подтвердил, что страница действует без разрешения и связана с онлайн-мошенничеством.",
+        "en": "On 19 December, Thailand’s Anti-Fake News Center and Bank for Agriculture and Agricultural Cooperatives warned about a Facebook page impersonating a BAAC representative and offering loans to clear informal debt. The bank confirmed that the page is unauthorised and linked to online fraud.",
+        "th": "วันที่ 19 ธันวาคม ศูนย์ต่อต้านข่าวปลอมและธนาคารเพื่อการเกษตรและสหกรณ์การเกษตรเตือนเพจเฟซบุ๊กที่แอบอ้างเป็นตัวแทน ธ.ก.ส. และเสนอสินเชื่อปลดหนี้นอกระบบ ธนาคารยืนยันว่าเพจดังกล่าวไม่ได้รับอนุญาตและเข้าข่ายมิจฉาชีพออนไลน์"
+      },
+      "do": {
+        "ru": "Не отправляйте странице личные или банковские данные и не переводите комиссии или залоги. Проверяйте кредитные предложения через самостоятельно найденные официальные каналы BAAC; если данные или деньги уже переданы, сохраните доказательства и сразу обратитесь в AOC 1441.",
+        "en": "Do not send personal or banking data to the page or transfer fees or deposits. Verify loan offers through independently reached official BAAC channels; if data or money was already shared, preserve evidence and contact AOC 1441 immediately.",
+        "th": "อย่าส่งข้อมูลส่วนตัวหรือข้อมูลธนาคารให้เพจ และอย่าโอนค่าธรรมเนียมหรือเงินประกัน ตรวจสอบข้อเสนอสินเชื่อผ่านช่องทางทางการของ ธ.ก.ส. ที่ค้นหาเอง หากส่งข้อมูลหรือเงินไปแล้ว ให้เก็บหลักฐานและติดต่อ AOC 1441 ทันที"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/nong-min-facebook-page/"
+      ],
+      "verifiedAt": "2026-12-19"
+    },
     {
       "id": "fake-nhso-hospital-choice-email-thailand-2026-12",
       "title": {
@@ -341,30 +364,7 @@
         "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571"
       ],
       "verifiedAt": "2026-11-30"
-    },
-    {
-      "id": "exposed-credentials-session-tokens-thailand-2026-11",
-      "title": {
-        "ru": "Утечка паролей, cookie и токенов сессий",
-        "en": "Exposed passwords, cookies and session tokens",
-        "th": "ข้อมูลรหัสผ่าน Cookie และ Session Token รั่วไหล"
-      },
-      "text": {
-        "ru": "28 ноября ThaiCERT предупредил об открытой базе с большим объёмом учётных данных, включая пароли, cookie и токены сессий. Владелец и назначение базы не установлены; доступ уже ограничен, но ранее скопированные данные всё ещё могут использоваться для захвата аккаунтов.",
-        "en": "On 28 November, ThaiCERT warned about an exposed database containing a large volume of credentials, including passwords, cookies and session tokens. The database owner and purpose remain unknown; access has been restricted, but previously copied data may still be used for account takeover.",
-        "th": "วันที่ 28 พฤศจิกายน ThaiCERT เตือนพบฐานข้อมูลที่เปิดเผยข้อมูลรับรองจำนวนมาก รวมถึงรหัสผ่าน Cookie และ Session Token โดยยังไม่ทราบเจ้าของหรือวัตถุประสงค์ของฐานข้อมูล แม้จะจำกัดการเข้าถึงแล้ว แต่ข้อมูลที่อาจถูกคัดลอกก่อนหน้านี้ยังเสี่ยงถูกใช้ยึดบัญชี"
-      },
-      "do": {
-        "ru": "При уведомлении об утечке или подозрительном входе смените пароль с доверенного устройства, завершите все активные сессии, включите MFA и проверьте устройство на инфостилер. Не вводите пароль или OTP по ссылке из сообщения об «утечке».",
-        "en": "If alerted to a leak or suspicious login, change the password from a trusted device, revoke all active sessions, enable MFA and scan the device for infostealers. Do not enter a password or OTP through a link in a “breach” message.",
-        "th": "หากได้รับแจ้งข้อมูลรั่วไหลหรือพบการเข้าสู่ระบบผิดปกติ ให้เปลี่ยนรหัสผ่านจากอุปกรณ์ที่เชื่อถือได้ ออกจากระบบทุก Session เปิด MFA และตรวจหา Infostealer อย่ากรอกรหัสผ่านหรือ OTP ผ่านลิงก์ในข้อความที่อ้างว่าแจ้งข้อมูลรั่วไหล"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.thaicert.or.th/2026/11/28/%E0%B9%81%E0%B8%88%E0%B9%89%E0%B8%87%E0%B9%80%E0%B8%95%E0%B8%B7%E0%B8%AD%E0%B8%99-%E0%B8%9E%E0%B8%9A%E0%B8%90%E0%B8%B2%E0%B8%99%E0%B8%82%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%B9%E0%B8%A5%E0%B9%80%E0%B8%9B/"
-      ],
-      "verifiedAt": "2026-11-28"
     }
   ],
-  "selection": "Reviewed 2026-12-19 Asia/Bangkok: a complete fresh 1 world / 2 Thailand / 2 Pattaya selection for the 18–19 December window could not be verified. The only Pattaya items found for 18 December were explicitly sponsored event promotions, so they were not used as substitutes for fresh local news. The previous five-story selection, all dated 17 December, was preserved and verifiedAt remains 2026-12-18; this is an incomplete news update, not a successful fresh daily issue. One new official anti-scam warning dated 18 December was added for a fake NHSO hospital-choice email, and the 24 November gold-inspection impersonation card was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-20 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 19 December. Public engagement metrics were not comparable: the official bridge verification page displayed an unlabeled article number of 7, while NASA and TMD exposed no public totals and the readable Pattaya article exposed only a Facebook-like control without a numeric count. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 19 December was added for a fake BAAC debt-relief loan page, and the oldest 28 November exposed-credentials card was removed to keep the 12-card active set. No Telegram sending."
 }
