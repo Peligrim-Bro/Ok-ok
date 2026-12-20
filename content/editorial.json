@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-21",
   "news": [
     {
       "category": "world",
-      "when": "19.12 · Мир",
-      "href": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-      "publishedAt": "2026-12-19",
-      "ru": "NASA опубликовало панорамную соларографию, которая сжала 354 дня движения Солнца над Санкт-Петербургом в один кадр. Изображение получили четырьмя камерами-обскурами с непрерывной экспозицией с февраля 2025-го по январь 2026 года.",
-      "en": "NASA published a panoramic solargraph compressing 354 days of the Sun’s path over Saint Petersburg into one frame. Four pinhole-camera sections recorded the continuous exposure from February 2025 to January 2026.",
-      "th": "NASA เผยแพร่ภาพโซลาร์กราฟแบบพาโนรามาที่รวมเส้นทางการเคลื่อนของดวงอาทิตย์เหนือเมืองเซนต์ปีเตอร์สเบิร์กตลอด 354 วันไว้ในภาพเดียว โดยใช้กล้องรูเข็มสี่ส่วนบันทึกภาพต่อเนื่องตั้งแต่กุมภาพันธ์ 2025 ถึงมกราคม 2026",
+      "when": "20.12 · Мир",
+      "href": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "publishedAt": "2026-12-20",
+      "ru": "NASA опубликовало серию закатов, снятых каждый месяц с декабря 2024-го по декабрь 2025 года в Санта-Монике. Снимки показывают, как точка захода Солнца смещается между декабрьским и июньским солнцестояниями.",
+      "en": "NASA published a sequence of sunsets photographed each month from December 2024 to December 2025 in Santa Monica. The images show how the sunset point shifts between the December and June solstices.",
+      "th": "NASA เผยแพร่ชุดภาพพระอาทิตย์ตกที่ถ่ายทุกเดือนตั้งแต่ธันวาคม 2024 ถึงธันวาคม 2025 ที่ซานตาโมนิกา ภาพแสดงให้เห็นว่าตำแหน่งดวงอาทิตย์ลับขอบฟ้าเคลื่อนระหว่างวันเหมายันและวันครีษมายันอย่างไร",
       "sources": [
-        "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+        "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-20T06:09:00+07:00",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-        "summary": "The NASA page exposed no public view, comment or share total. The item was selected as a dated official science feature; no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-21T06:18:00+07:00",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+        "summary": "The official NASA page exposed no public view, comment or share total. It was selected as a dated, broadly accessible science feature; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "19.12 · Таиланд",
-      "href": "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-20-24-december-2026-no-7-353-2026",
-      "publishedAt": "2026-12-19",
-      "ru": "Метеодепартамент Таиланда предупредил о похолодании и сильном ветре 20–24 декабря: на северо-востоке температура может снизиться на 4–6 °C, в других районах верхнего Таиланда — на 2–5 °C. В Сиамском заливе ожидаются волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
-      "en": "Thailand’s Meteorological Department warned of cooler, windy weather from 20–24 December: temperatures may fall 4–6°C in the Northeast and 2–5°C elsewhere in upper Thailand. Gulf waves are forecast at 2–3 metres and higher in thunderstorms, with small vessels advised to remain ashore.",
-      "th": "กรมอุตุนิยมวิทยาเตือนอากาศเย็นลงและลมแรงช่วง 20–24 ธันวาคม โดยภาคตะวันออกเฉียงเหนืออุณหภูมิอาจลดลง 4–6 องศาเซลเซียส และพื้นที่อื่นของประเทศไทยตอนบนลดลง 2–5 องศา คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
+      "when": "20.12 · Таиланд",
+      "href": "https://www5.tmd.go.th/en/forecast/daily",
+      "publishedAt": "2026-12-20",
+      "ru": "Метеодепартамент Таиланда прогнозирует прохладную и ветреную погоду в верхней части страны: на северо-востоке температура может снизиться на 4–6 °C, в остальных районах — на 2–5 °C. В Сиамском заливе ожидаются волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department forecasts cooler, windy weather across upper Thailand, with temperatures falling 4–6°C in the Northeast and 2–5°C elsewhere. Gulf waves may reach 2–3 metres and higher in thunderstorms, and small vessels are advised to remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่าประเทศไทยตอนบนจะมีอากาศเย็นลงและลมแรง โดยภาคตะวันออกเฉียงเหนืออุณหภูมิลดลง 4–6 องศาเซลเซียส และพื้นที่อื่นลดลง 2–5 องศา คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
       "sources": [
-        "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-20-24-december-2026-no-7-353-2026"
+        "https://www5.tmd.go.th/en/forecast/daily"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-20T06:09:00+07:00",
-        "sourceUrl": "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-20-24-december-2026-no-7-353-2026",
-        "summary": "The official TMD bulletin exposed no public view, comment or share total. It was selected for nationwide and marine-safety relevance; no national popularity rank is claimed."
+        "observedAt": "2026-12-21T06:18:00+07:00",
+        "sourceUrl": "https://www5.tmd.go.th/en/forecast/daily",
+        "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "19.12 · Таиланд",
-      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/bridge-across-the-pak-phanang-river-2/",
-      "publishedAt": "2026-12-19",
-      "ru": "В Накхонситхаммарате открыли мост Пак-Пхрэк — Банг-Сала через реку Пак-Пхананг. По данным Департамента сельских дорог, он сокращает путь более чем на 40 км и улучшает доступ к больницам, госслужбам и перевозке сельхозпродукции примерно для 4 000 жителей.",
-      "en": "The Pak Phraek–Bang Sala bridge across the Pak Phanang River has opened in Nakhon Si Thammarat. Thailand’s Department of Rural Roads says it cuts journeys by more than 40 km and improves access to hospitals, public services and agricultural transport for about 4,000 residents.",
-      "th": "สะพานปากแพรก–บางศาลาข้ามแม่น้ำปากพนังในจังหวัดนครศรีธรรมราชเปิดใช้งานแล้ว กรมทางหลวงชนบทระบุว่าสะพานช่วยร่นระยะทางมากกว่า 40 กิโลเมตร และเพิ่มความสะดวกในการเดินทางไปโรงพยาบาล ติดต่อหน่วยงานรัฐ และขนส่งผลผลิตทางการเกษตรให้ประชาชนราว 4,000 คน",
+      "when": "20.12 · Таиланд",
+      "href": "https://www.thaipbs.or.th/news/content/574507",
+      "publishedAt": "2026-12-20",
+      "ru": "Департамент внутренней торговли Таиланда связал фермеров и 15 закупщиков для контрактов на 18 187 тонн шалота стоимостью 636 млн батов. Продукцию планируют распределять через магазины Blue Flag, розничные сети и предзаказ Thailand Post.",
+      "en": "Thailand’s Department of Internal Trade connected farmers with 15 buyers for contracts covering 18,187 tonnes of shallots worth 636 million baht. Distribution is planned through Blue Flag outlets, retail chains and Thailand Post pre-orders.",
+      "th": "กรมการค้าภายในเชื่อมโยงเกษตรกรกับผู้รับซื้อ 15 ราย ทำสัญญารับซื้อหอมแดง 18,187 ตัน มูลค่า 636 ล้านบาท โดยเตรียมกระจายสินค้าผ่านร้านธงฟ้า เครือข่ายค้าปลีก และระบบพรีออร์เดอร์ของไปรษณีย์ไทย",
       "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/bridge-across-the-pak-phanang-river-2/"
+        "https://www.thaipbs.or.th/news/content/574507"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-20T06:09:00+07:00",
-        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/bridge-across-the-pak-phanang-river-2/",
-        "summary": "The official verification page displayed the number 7 for the article but did not label the metric clearly. No comparable comment or share total was exposed, so no national popularity rank is claimed."
+        "observedAt": "2026-12-21T06:18:00+07:00",
+        "sourceUrl": "https://www.thaipbs.or.th/news/content/574507",
+        "summary": "Thai PBS displayed 336 views at observation time. No public comment or share total was shown; the metric is not comparable with other publishers, so no nationwide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "19.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/19/pattaya-city-council-reviews-fire-service-response-targets-underground-power-lines-and-major-city-development-issues/",
-      "publishedAt": "2026-12-19",
-      "ru": "Городской совет Паттайи обсудил предварительную цель: первый пожарный расчёт должен прибывать в течение восьми минут после вызова. Мэрия также планирует убрать неиспользуемые столбы и воздушные линии на Третьей улице ко второму кварталу 2027 года.",
-      "en": "Pattaya City Council discussed a preliminary target for the first fire crew to arrive within eight minutes of an emergency call. The city also plans to remove redundant poles and overhead lines along Third Road by the second quarter of 2027.",
-      "th": "สภาเมืองพัทยาหารือเป้าหมายเบื้องต้นให้ทีมดับเพลิงชุดแรกถึงจุดเกิดเหตุภายในแปดนาทีหลังรับแจ้ง พร้อมแผนรื้อถอนเสาและสายไฟฟ้าเหนือดินที่เลิกใช้งานบนถนนสายสามภายในไตรมาสสองของปี 2570",
+      "when": "20.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/",
+      "publishedAt": "2026-12-20",
+      "ru": "На Таппрайя-роуд в Паттайе BMW столкнулся с несколькими автомобилями и сонгтео с пассажирами; восемь человек получили травмы. Водитель заявил о технической неисправности, но полиция пока лишь проверяет эту версию по записям камер.",
+      "en": "A BMW struck several vehicles and a passenger-filled songthaew on Thapphraya Road in Pattaya, injuring eight people. The driver claimed a technical malfunction, while police are still reviewing CCTV to establish the cause.",
+      "th": "รถ BMW ชนยานพาหนะหลายคันและรถสองแถวที่มีผู้โดยสารบนถนนทัพพระยาในพัทยา ทำให้มีผู้บาดเจ็บแปดคน คนขับอ้างว่ารถขัดข้อง ส่วนตำรวจกำลังตรวจสอบภาพจากกล้องวงจรปิดเพื่อหาสาเหตุ",
       "sources": [
-        "https://thepattayanews.com/2026/12/19/pattaya-city-council-reviews-fire-service-response-targets-underground-power-lines-and-major-city-development-issues/"
+        "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-20T06:09:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/19/pattaya-city-council-reviews-fire-service-response-targets-underground-power-lines-and-major-city-development-issues/",
-        "summary": "The article exposed a Facebook-like control but no public numeric view, comment or share total. It was selected for direct city safety and infrastructure relevance; no Pattaya-wide popularity rank is claimed."
+        "observedAt": "2026-12-21T06:18:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/",
+        "summary": "The article exposed a Facebook-like control but no public numeric view, comment or share total. It was selected for immediate local traffic-safety relevance; no Pattaya-wide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "19.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/19/pattaya-officials-join-national-meeting-on-new-year-road-safety-pm2-5-and-illegal-waste/",
-      "publishedAt": "2026-12-19",
-      "ru": "Представители Паттайи подключились к совещанию МВД по подготовке к новогодним поездкам и сезонным рискам. В повестку вошли безопасность на дорогах, меры против PM2.5 и лесных пожаров, а также контроль незаконных электронных и химических отходов.",
-      "en": "Pattaya officials joined an Interior Ministry meeting on New Year travel preparations and seasonal risks. The agenda covered road safety, measures against PM2.5 and forest fires, and enforcement concerning illegal electronic and chemical waste.",
-      "th": "ผู้บริหารเมืองพัทยาเข้าร่วมการประชุมกระทรวงมหาดไทยเพื่อเตรียมรับการเดินทางช่วงปีใหม่และความเสี่ยงตามฤดูกาล โดยมีวาระด้านความปลอดภัยทางถนน การรับมือ PM2.5 และไฟป่า รวมถึงการควบคุมขยะอิเล็กทรอนิกส์และสารเคมีที่ผิดกฎหมาย",
+      "when": "20.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-walking-street-faces-urgent-fire-safety-checks-ahead-of-christmas-and-new-year-575338",
+      "publishedAt": "2026-12-20",
+      "ru": "На Walking Street прошла внеплановая проверка пожарной безопасности перед праздниками. Инспекторы обнаружили загромождённые аварийные выходы в части заведений, потребовали немедленно освободить пути эвакуации и вернутся с повторной проверкой в течение недели.",
+      "en": "Officials conducted an urgent fire-safety inspection of Walking Street venues before the holidays. Some emergency exits were obstructed, operators were ordered to clear evacuation routes immediately, and a follow-up inspection is planned within a week.",
+      "th": "เจ้าหน้าที่ตรวจความปลอดภัยด้านอัคคีภัยในสถานบันเทิงบนถนนวอล์กกิ้งสตรีทอย่างเร่งด่วนก่อนช่วงเทศกาล พบทางออกฉุกเฉินบางแห่งมีสิ่งของกีดขวาง จึงสั่งให้แก้ไขทันทีและจะกลับมาตรวจซ้ำภายในหนึ่งสัปดาห์",
       "sources": [
-        "https://thepattayanews.com/2026/12/19/pattaya-officials-join-national-meeting-on-new-year-road-safety-pm2-5-and-illegal-waste/"
+        "https://www.pattayamail.com/news/pattaya-walking-street-faces-urgent-fire-safety-checks-ahead-of-christmas-and-new-year-575338"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-20T06:09:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/19/pattaya-officials-join-national-meeting-on-new-year-road-safety-pm2-5-and-illegal-waste/",
-        "summary": "No comparable public numeric view, comment or share total was available. The item was selected for immediate holiday-road, air-quality and waste-control relevance; no Pattaya-wide popularity rank is claimed."
+        "observedAt": "2026-12-21T06:18:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-walking-street-faces-urgent-fire-safety-checks-ahead-of-christmas-and-new-year-575338",
+        "summary": "Pattaya Mail displayed 1,219 and 0 beside article controls, consistent with its view and comment counters, but the readable page did not label those numbers. The figures are therefore recorded with that limitation and do not establish a citywide popularity rank."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-krungthai-christmas-survey-thailand-2026-12",
+      "title": {
+        "ru": "Фальшивый опрос Krungthai с «подарком 2 000 батов»",
+        "en": "Fake Krungthai survey offering 2,000 baht",
+        "th": "แบบสอบถามปลอมแอบอ้างกรุงไทยแจก 2,000 บาท"
+      },
+      "text": {
+        "ru": "20 декабря Центр противодействия фейковым новостям и Krungthai Bank предупредили о сайте, который выдаёт себя за банк и обещает 2 000 батов за рождественский опрос. Банк подтвердил, что не проводит такую акцию, а сайт принадлежит мошенникам.",
+        "en": "On 20 December, Thailand’s Anti-Fake News Center and Krungthai Bank warned about a website impersonating the bank and promising 2,000 baht for completing a Christmas survey. The bank confirmed that it runs no such promotion and that the site is fraudulent.",
+        "th": "วันที่ 20 ธันวาคม ศูนย์ต่อต้านข่าวปลอมและธนาคารกรุงไทยเตือนเว็บไซต์ที่แอบอ้างชื่อธนาคารและสัญญาแจกเงิน 2,000 บาทเมื่อตอบแบบสอบถามคริสต์มาส ธนาคารยืนยันว่าไม่มีการจัดกิจกรรมดังกล่าวและเว็บไซต์เป็นของมิจฉาชีพ"
+      },
+      "do": {
+        "ru": "Не открывайте и не пересылайте ссылку, не вводите личные или банковские данные, пароли и OTP. Проверяйте акции через самостоятельно найденные официальные каналы Krungthai; если данные или деньги уже переданы, сохраните доказательства и обратитесь в AOC 1441.",
+        "en": "Do not open or share the link or enter personal or banking data, passwords or OTP codes. Verify promotions through independently reached official Krungthai channels; if data or money was already shared, preserve evidence and contact AOC 1441.",
+        "th": "อย่ากดหรือแชร์ลิงก์ และอย่ากรอกข้อมูลส่วนตัว ข้อมูลธนาคาร รหัสผ่าน หรือ OTP ตรวจสอบกิจกรรมผ่านช่องทางทางการของกรุงไทยที่ค้นหาเอง หากส่งข้อมูลหรือเงินไปแล้ว ให้เก็บหลักฐานและติดต่อ AOC 1441"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/giving-away-money-3/"
+      ],
+      "verifiedAt": "2026-12-20"
+    },
     {
       "id": "fake-baac-debt-relief-loan-page-thailand-2026-12",
       "title": {
@@ -341,30 +364,7 @@
         "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/01/six-chinese-men-arrested-in-scam-hub-raid-as-concerns-grow-that-pattaya-is-being-targeted-by-racketeers/"
       ],
       "verifiedAt": "2026-12-01"
-    },
-    {
-      "id": "banknote-distraction-theft-pattaya-2026-11",
-      "title": {
-        "ru": "Просьба показать банкноты — отвлекающая кража",
-        "en": "A request to see banknotes used as a distraction theft",
-        "th": "ขอดูธนบัตรเพื่อเบี่ยงเบนความสนใจและลักทรัพย์"
-      },
-      "text": {
-        "ru": "30 ноября Pattaya Mail со ссылкой на Tourist Police Hotline 1155 сообщил о расследовании серии случаев в Паттайе: незнакомцы заводят разговор, просят показать иностранные банкноты и, получив наличные или кошелёк в руки, могут незаметно забрать деньги. Двое подозреваемых задержаны; их виновность устанавливает суд.",
-        "en": "On 30 November, Pattaya Mail, citing Tourist Police Hotline 1155, reported an investigation into incidents in Pattaya where strangers start a conversation, ask to see foreign banknotes and may secretly remove cash after handling the money or wallet. Two suspects were arrested; guilt is for the court to determine.",
-        "th": "วันที่ 30 พฤศจิกายน Pattaya Mail รายงานโดยอ้างสายด่วนตำรวจท่องเที่ยว 1155 ถึงการสอบสวนเหตุในพัทยา ซึ่งคนแปลกหน้าชวนคุย ขอชมธนบัตรต่างประเทศ และอาจแอบหยิบเงินเมื่อได้ถือเงินสดหรือกระเป๋าสตางค์ มีการจับกุมผู้ต้องสงสัย 2 คน โดยศาลเป็นผู้วินิจฉัยความผิด"
-      },
-      "do": {
-        "ru": "Не передавайте незнакомцу наличные или кошелёк даже «на секунду». Отойдите, уберите деньги во внутренний карман и при подозрительном поведении обратитесь в туристическую полицию по номеру 1155.",
-        "en": "Do not hand cash or a wallet to a stranger, even “for a second.” Step away, secure money in an inside pocket and call Tourist Police on 1155 if the behaviour is suspicious.",
-        "th": "อย่าส่งเงินสดหรือกระเป๋าสตางค์ให้คนแปลกหน้า แม้จะขอเพียงชั่วครู่ ให้ถอยออกมา เก็บเงินไว้ในกระเป๋าด้านใน และโทรแจ้งตำรวจท่องเที่ยว 1155 หากพบพฤติกรรมน่าสงสัย"
-      },
-      "status": "reported-investigation",
-      "sources": [
-        "https://www.pattayamail.com/news/two-foreign-suspects-arrested-over-banknote-distraction-thefts-targeting-pattaya-tourists-573571"
-      ],
-      "verifiedAt": "2026-11-30"
     }
   ],
-  "selection": "Reviewed 2026-12-20 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 19 December. Public engagement metrics were not comparable: the official bridge verification page displayed an unlabeled article number of 7, while NASA and TMD exposed no public totals and the readable Pattaya article exposed only a Facebook-like control without a numeric count. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 19 December was added for a fake BAAC debt-relief loan page, and the oldest 28 November exposed-credentials card was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-21 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 20 December. Public engagement metrics were not comparable: Thai PBS displayed 336 views; Pattaya Mail displayed 1,219 and 0 beside article controls but did not label them in readable text; NASA and TMD exposed no public totals; and The Pattaya News exposed only a Facebook-like control without a numeric count. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 20 December was added for a fake Krungthai Christmas survey offering 2,000 baht, and the oldest 30 November distraction-theft card was removed to keep the 12-card active set. No Telegram sending."
 }
