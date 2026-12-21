@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-22",
   "news": [
     {
       "category": "world",
-      "when": "20.12 · Мир",
-      "href": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "publishedAt": "2026-12-20",
-      "ru": "NASA опубликовало серию закатов, снятых каждый месяц с декабря 2024-го по декабрь 2025 года в Санта-Монике. Снимки показывают, как точка захода Солнца смещается между декабрьским и июньским солнцестояниями.",
-      "en": "NASA published a sequence of sunsets photographed each month from December 2024 to December 2025 in Santa Monica. The images show how the sunset point shifts between the December and June solstices.",
-      "th": "NASA เผยแพร่ชุดภาพพระอาทิตย์ตกที่ถ่ายทุกเดือนตั้งแต่ธันวาคม 2024 ถึงธันวาคม 2025 ที่ซานตาโมนิกา ภาพแสดงให้เห็นว่าตำแหน่งดวงอาทิตย์ลับขอบฟ้าเคลื่อนระหว่างวันเหมายันและวันครีษมายันอย่างไร",
+      "when": "21.12 · Мир",
+      "href": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+      "publishedAt": "2026-12-21",
+      "ru": "NASA запустило первый научный аэростат антарктического сезона 2026–2027. На высоте около 127 000 футов он несёт инфракрасный телескоп EXCITE, предназначенный для изучения атмосфер экзопланет.",
+      "en": "NASA launched the first scientific balloon of its 2026–2027 Antarctic season. Flying at about 127,000 feet, it carries the EXCITE infrared telescope designed to study exoplanet atmospheres.",
+      "th": "NASA ปล่อยบอลลูนวิทยาศาสตร์ลูกแรกของฤดูกาลแอนตาร์กติกา 2026–2027 ที่ระดับความสูงราว 127,000 ฟุต โดยบรรทุกกล้องโทรทรรศน์อินฟราเรด EXCITE สำหรับศึกษาชั้นบรรยากาศของดาวเคราะห์นอกระบบ",
       "sources": [
-        "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+        "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-21T06:18:00+07:00",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-        "summary": "The official NASA page exposed no public view, comment or share total. It was selected as a dated, broadly accessible science feature; no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-22T06:50:00+07:00",
+        "sourceUrl": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/21/nasa-launches-first-balloon-of-2026-2027-antarctic-season/",
+        "summary": "The official NASA page exposed no public view, comment or share total. It was selected as a fresh official science report with broad relevance; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "20.12 · Таиланд",
-      "href": "https://www5.tmd.go.th/en/forecast/daily",
-      "publishedAt": "2026-12-20",
-      "ru": "Метеодепартамент Таиланда прогнозирует прохладную и ветреную погоду в верхней части страны: на северо-востоке температура может снизиться на 4–6 °C, в остальных районах — на 2–5 °C. В Сиамском заливе ожидаются волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
-      "en": "Thailand’s Meteorological Department forecasts cooler, windy weather across upper Thailand, with temperatures falling 4–6°C in the Northeast and 2–5°C elsewhere. Gulf waves may reach 2–3 metres and higher in thunderstorms, and small vessels are advised to remain ashore.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่าประเทศไทยตอนบนจะมีอากาศเย็นลงและลมแรง โดยภาคตะวันออกเฉียงเหนืออุณหภูมิลดลง 4–6 องศาเซลเซียส และพื้นที่อื่นลดลง 2–5 องศา คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
+      "when": "21.12 · Таиланд",
+      "href": "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-21-24-december-2026-no-11-357-2026",
+      "publishedAt": "2026-12-21",
+      "ru": "Метеодепартамент Таиланда выпустил обновлённое предупреждение о похолодании и сильном ветре 21–24 декабря: в верхней части страны температура может снизиться на 2–5 °C. В Сиамском заливе ожидаются волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department issued an updated warning for cooler, windy weather from 21–24 December, with temperatures in upper Thailand falling 2–5°C. Gulf waves may reach 2–3 metres and higher in thunderstorms, and small vessels are advised to remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาออกประกาศฉบับปรับปรุง เตือนอากาศเย็นลงและลมแรงช่วง 21–24 ธันวาคม โดยประเทศไทยตอนบนอุณหภูมิอาจลดลง 2–5 องศาเซลเซียส คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
       "sources": [
-        "https://www5.tmd.go.th/en/forecast/daily"
+        "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-21-24-december-2026-no-11-357-2026"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-21T06:18:00+07:00",
-        "sourceUrl": "https://www5.tmd.go.th/en/forecast/daily",
-        "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide and marine-safety relevance; no national popularity rank is claimed."
+        "observedAt": "2026-12-22T06:50:00+07:00",
+        "sourceUrl": "https://www.tmd.go.th/en/warning-and-events/warning-storm/cool-to-cold-in-thailand-and-strong-wind-waves-in-the-gulf-effect-until-21-24-december-2026-no-11-357-2026",
+        "summary": "The official TMD advisory exposed no public view, comment or share total. It was selected for nationwide and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "20.12 · Таиланд",
-      "href": "https://www.thaipbs.or.th/news/content/574507",
-      "publishedAt": "2026-12-20",
-      "ru": "Департамент внутренней торговли Таиланда связал фермеров и 15 закупщиков для контрактов на 18 187 тонн шалота стоимостью 636 млн батов. Продукцию планируют распределять через магазины Blue Flag, розничные сети и предзаказ Thailand Post.",
-      "en": "Thailand’s Department of Internal Trade connected farmers with 15 buyers for contracts covering 18,187 tonnes of shallots worth 636 million baht. Distribution is planned through Blue Flag outlets, retail chains and Thailand Post pre-orders.",
-      "th": "กรมการค้าภายในเชื่อมโยงเกษตรกรกับผู้รับซื้อ 15 ราย ทำสัญญารับซื้อหอมแดง 18,187 ตัน มูลค่า 636 ล้านบาท โดยเตรียมกระจายสินค้าผ่านร้านธงฟ้า เครือข่ายค้าปลีก และระบบพรีออร์เดอร์ของไปรษณีย์ไทย",
+      "when": "21.12 · Таиланд",
+      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/smart-soil-testing-kit/",
+      "publishedAt": "2026-12-21",
+      "ru": "Департамент сельского хозяйства Таиланда разработал умный набор для анализа почвы: бумажные сенсоры, Deep Learning и веб-приложение определяют органическое вещество, фосфор и калий за 2–3 минуты. Система также автоматически подбирает рекомендации по удобрениям.",
+      "en": "Thailand’s Department of Agriculture developed a smart soil-testing kit combining paper sensors, deep learning and a web app to measure organic matter, phosphorus and potassium in 2–3 minutes. The system also generates fertiliser recommendations automatically.",
+      "th": "กรมวิชาการเกษตรพัฒนาชุดตรวจดินอัจฉริยะที่ใช้เซนเซอร์กระดาษ ระบบ Deep Learning และเว็บแอป วิเคราะห์อินทรียวัตถุ ฟอสฟอรัส และโพแทสเซียมได้ใน 2–3 นาที พร้อมแนะนำการใช้ปุ๋ยโดยอัตโนมัติ",
       "sources": [
-        "https://www.thaipbs.or.th/news/content/574507"
+        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/smart-soil-testing-kit/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-21T06:18:00+07:00",
-        "sourceUrl": "https://www.thaipbs.or.th/news/content/574507",
-        "summary": "Thai PBS displayed 336 views at observation time. No public comment or share total was shown; the metric is not comparable with other publishers, so no nationwide popularity rank is claimed."
+        "observedAt": "2026-12-22T06:50:00+07:00",
+        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/smart-soil-testing-kit/",
+        "summary": "The official verification page displayed the number 20 for the article but did not label the metric clearly. No comparable comment or share total was exposed, so no national popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "20.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/",
-      "publishedAt": "2026-12-20",
-      "ru": "На Таппрайя-роуд в Паттайе BMW столкнулся с несколькими автомобилями и сонгтео с пассажирами; восемь человек получили травмы. Водитель заявил о технической неисправности, но полиция пока лишь проверяет эту версию по записям камер.",
-      "en": "A BMW struck several vehicles and a passenger-filled songthaew on Thapphraya Road in Pattaya, injuring eight people. The driver claimed a technical malfunction, while police are still reviewing CCTV to establish the cause.",
-      "th": "รถ BMW ชนยานพาหนะหลายคันและรถสองแถวที่มีผู้โดยสารบนถนนทัพพระยาในพัทยา ทำให้มีผู้บาดเจ็บแปดคน คนขับอ้างว่ารถขัดข้อง ส่วนตำรวจกำลังตรวจสอบภาพจากกล้องวงจรปิดเพื่อหาสาเหตุ",
+      "when": "21.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-checks-public-land-boundaries-along-soi-6-on-second-road-575460",
+      "publishedAt": "2026-12-21",
+      "ru": "Мэрия Паттайи проверяет границы частных и общественных участков вдоль Soi 6 у Второй улицы. Перед выводами чиновники сопоставят титулы собственности, старые планы раздела земли и результаты обследования на месте, чтобы защитить зоны общего пользования.",
+      "en": "Pattaya City is reviewing private and public land boundaries along Soi 6 off Second Road. Officials will compare title deeds, historical subdivision records and on-site surveys before deciding how to protect areas reserved for public use.",
+      "th": "เมืองพัทยากำลังตรวจสอบแนวเขตที่ดินเอกชนและพื้นที่สาธารณะบริเวณซอย 6 ถนนพัทยาสายสอง โดยจะตรวจโฉนด ประวัติการแบ่งแปลง และสำรวจพื้นที่จริงก่อนสรุปแนวทางคุ้มครองพื้นที่ใช้ประโยชน์สาธารณะ",
       "sources": [
-        "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/"
+        "https://www.pattayamail.com/news/pattaya-checks-public-land-boundaries-along-soi-6-on-second-road-575460"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-21T06:18:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/20/norwegian-driver-in-white-bmw-claims-car-malfunctioned-crashes-into-multiple-vehicles-on-thapphraya-road-in-pattaya-including-a-full-baht-bus-injuring-eight-people-including-russian-and-canadian-tou/",
-        "summary": "The article exposed a Facebook-like control but no public numeric view, comment or share total. It was selected for immediate local traffic-safety relevance; no Pattaya-wide popularity rank is claimed."
+        "observedAt": "2026-12-22T06:50:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-checks-public-land-boundaries-along-soi-6-on-second-road-575460",
+        "summary": "Pattaya Mail displayed 1,953 and 0 beside article controls, consistent with its view and comment counters, but the readable page did not label those numbers. This exceeded 1,061 and 0 on the selected tunnel-safety report; same-site figures do not establish a citywide popularity rank."
       }
     },
     {
       "category": "pattaya",
-      "when": "20.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-walking-street-faces-urgent-fire-safety-checks-ahead-of-christmas-and-new-year-575338",
-      "publishedAt": "2026-12-20",
-      "ru": "На Walking Street прошла внеплановая проверка пожарной безопасности перед праздниками. Инспекторы обнаружили загромождённые аварийные выходы в части заведений, потребовали немедленно освободить пути эвакуации и вернутся с повторной проверкой в течение недели.",
-      "en": "Officials conducted an urgent fire-safety inspection of Walking Street venues before the holidays. Some emergency exits were obstructed, operators were ordered to clear evacuation routes immediately, and a follow-up inspection is planned within a week.",
-      "th": "เจ้าหน้าที่ตรวจความปลอดภัยด้านอัคคีภัยในสถานบันเทิงบนถนนวอล์กกิ้งสตรีทอย่างเร่งด่วนก่อนช่วงเทศกาล พบทางออกฉุกเฉินบางแห่งมีสิ่งของกีดขวาง จึงสั่งให้แก้ไขทันทีและจะกลับมาตรวจซ้ำภายในหนึ่งสัปดาห์",
+      "when": "21.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/drivers-risk-collisions-by-cutting-across-traffic-at-pattayas-sukhumvit-tunnel-exit-575427",
+      "publishedAt": "2026-12-21",
+      "ru": "Водители сообщили об опасных перестроениях у выезда из тоннеля на Сукхумвит-роуд: некоторые автомобили сразу пересекают несколько полос ради поворота к Soi Khao Noi. Участники обсуждения предлагают направляющие конусы или ограждения; официального решения пока не объявлено.",
+      "en": "Drivers reported dangerous lane-crossing at the Sukhumvit Road underpass exit, where some vehicles cut across several lanes to reach Soi Khao Noi. Road users suggested cones or barriers, while no official remedy has yet been announced.",
+      "th": "ผู้ขับขี่รายงานความเสี่ยงจากรถที่ออกจากอุโมงค์ถนนสุขุมวิทแล้วตัดข้ามหลายช่องจราจรเพื่อเลี้ยวเข้าซอยเขาน้อย ผู้ใช้ถนนเสนอให้ติดตั้งกรวยหรือแนวกั้น แต่ยังไม่มีการประกาศมาตรการอย่างเป็นทางการ",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-walking-street-faces-urgent-fire-safety-checks-ahead-of-christmas-and-new-year-575338"
+        "https://www.pattayamail.com/news/drivers-risk-collisions-by-cutting-across-traffic-at-pattayas-sukhumvit-tunnel-exit-575427"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-21T06:18:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-walking-street-faces-urgent-fire-safety-checks-ahead-of-christmas-and-new-year-575338",
-        "summary": "Pattaya Mail displayed 1,219 and 0 beside article controls, consistent with its view and comment counters, but the readable page did not label those numbers. The figures are therefore recorded with that limitation and do not establish a citywide popularity rank."
+        "observedAt": "2026-12-22T06:50:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/drivers-risk-collisions-by-cutting-across-traffic-at-pattayas-sukhumvit-tunnel-exit-575427",
+        "summary": "Pattaya Mail displayed 1,061 and 0 beside article controls, consistent with its view and comment counters, but the readable page did not label those numbers. The figure was lower than 1,953 and 0 on the selected Soi 6 land-boundary report; no citywide popularity rank is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "fake-land-department-contact-thailand-2026-12",
+      "title": {
+        "ru": "Самозванцы от имени Земельного департамента",
+        "en": "Land Department impersonation scam",
+        "th": "มิจฉาชีพแอบอ้างกรมที่ดิน"
+      },
+      "text": {
+        "ru": "21 декабря Центр противодействия фейковым новостям и Земельный департамент Таиланда предупредили о звонках, сообщениях LINE и публикациях, где мошенники выдают себя за чиновников, просят персональные данные, присылают ссылки или требуют перевод. Департамент подтвердил, что не запрашивает данные таким способом и не собирает либо возвращает земельный налог.",
+        "en": "On 21 December, Thailand’s Anti-Fake News Center and Department of Lands warned about callers, LINE accounts and social-media contacts impersonating officials, requesting personal data, sending links or demanding transfers. The department confirmed that it does not request data this way or collect or refund land and building tax.",
+        "th": "วันที่ 21 ธันวาคม ศูนย์ต่อต้านข่าวปลอมและกรมที่ดินเตือนการโทร บัญชี LINE และโซเชียลมีเดียที่แอบอ้างเจ้าหน้าที่ ขอข้อมูลส่วนบุคคล ส่งลิงก์ หรือหลอกให้โอนเงิน กรมที่ดินยืนยันว่าไม่มีนโยบายขอข้อมูลผ่านช่องทางดังกล่าว และไม่มีหน้าที่เรียกเก็บหรือคืนภาษีที่ดินและสิ่งปลูกสร้าง"
+      },
+      "do": {
+        "ru": "Не переходите по присланной ссылке, не сообщайте данные и не переводите деньги. Завершите разговор и самостоятельно свяжитесь с местным земельным офисом либо Земельным департаментом по официальному номеру 0 2141 5555; при ущербе сохраните доказательства и обратитесь в AOC 1441.",
+        "en": "Do not open the supplied link, disclose information or transfer money. End the contact and independently call the local land office or the Department of Lands on its official 0 2141 5555 number; if harmed, preserve evidence and contact AOC 1441.",
+        "th": "อย่ากดลิงก์ อย่าให้ข้อมูล และอย่าโอนเงิน ให้ยุติการติดต่อแล้วสอบถามสำนักงานที่ดินในพื้นที่หรือกรมที่ดินผ่านหมายเลขทางการ 0 2141 5555 หากเกิดความเสียหายให้เก็บหลักฐานและติดต่อ AOC 1441"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89/department-of-lands/"
+      ],
+      "verifiedAt": "2026-12-21"
+    },
     {
       "id": "fake-krungthai-christmas-survey-thailand-2026-12",
       "title": {
@@ -341,30 +364,7 @@
         "https://www.pattayamail.com/news/vietnamese-gang-used-fake-female-profiles-to-lure-men-into-video-call-blackmail-in-thailand-574293"
       ],
       "verifiedAt": "2026-12-08"
-    },
-    {
-      "id": "suspected-crypto-processing-network-pattaya-2026-11",
-      "title": {
-        "ru": "Криптообмен для предполагаемых мошеннических переводов",
-        "en": "Crypto exchange suspected of processing scam proceeds",
-        "th": "เครือข่ายแลกคริปโตต้องสงสัยรับโอนเงินจากการหลอกลวง"
-      },
-      "text": {
-        "ru": "1 декабря Thai Examiner со ссылкой на полицию сообщил о расследовании предполагаемого криптообменного центра в Паттайе. Следствие проверяет, использовалась ли инфраструктура для обработки средств от международных онлайн-мошенничеств и нелегальных азартных игр. Задержаны подозреваемые; происхождение переводов и виновность ещё устанавливаются.",
-        "en": "On 1 December, Thai Examiner, citing police, reported an investigation into a suspected cryptocurrency exchange centre in Pattaya. Investigators are examining whether it processed funds from international online scams and illegal gambling. Suspects were detained; the origin of transfers and guilt remain under investigation.",
-        "th": "วันที่ 1 ธันวาคม Thai Examiner รายงานโดยอ้างตำรวจถึงการสอบสวนศูนย์แลกเปลี่ยนคริปโตต้องสงสัยในพัทยา เจ้าหน้าที่กำลังตรวจสอบว่าโครงสร้างดังกล่าวถูกใช้รับและโอนเงินจากการหลอกลวงออนไลน์ระหว่างประเทศและการพนันผิดกฎหมายหรือไม่ มีการควบคุมตัวผู้ต้องสงสัยแล้ว แต่ที่มาของเงินและความผิดยังอยู่ระหว่างการสอบสวน"
-      },
-      "do": {
-        "ru": "Не переводите деньги или криптовалюту на кошелёк, который прислал новый знакомый, «брокер» или неофициальный обменник. Проверяйте лицензию сервиса независимо, сверяйте домен и не передавайте seed-фразу, коды MFA или удалённый доступ к устройству.",
-        "en": "Do not send money or cryptocurrency to a wallet supplied by a new contact, “broker” or unofficial exchange. Verify the service licence independently, check the domain and never share a seed phrase, MFA codes or remote device access.",
-        "th": "อย่าโอนเงินหรือคริปโตไปยังกระเป๋าที่คนรู้จักใหม่ “โบรกเกอร์” หรือจุดแลกเงินที่ไม่เป็นทางการส่งมา ตรวจสอบใบอนุญาตและโดเมนด้วยตนเอง และอย่าให้ Seed Phrase รหัส MFA หรือสิทธิ์ควบคุมอุปกรณ์จากระยะไกล"
-      },
-      "status": "reported-investigation",
-      "sources": [
-        "https://www.thaiexaminer.com/thai-news-foreigners/2026/12/01/six-chinese-men-arrested-in-scam-hub-raid-as-concerns-grow-that-pattaya-is-being-targeted-by-racketeers/"
-      ],
-      "verifiedAt": "2026-12-01"
     }
   ],
-  "selection": "Reviewed 2026-12-21 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 20 December. Public engagement metrics were not comparable: Thai PBS displayed 336 views; Pattaya Mail displayed 1,219 and 0 beside article controls but did not label them in readable text; NASA and TMD exposed no public totals; and The Pattaya News exposed only a Facebook-like control without a numeric count. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 20 December was added for a fake Krungthai Christmas survey offering 2,000 baht, and the oldest 30 November distraction-theft card was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-22 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 21 December. Public engagement metrics were not comparable across publishers: Pattaya Mail displayed 1,953 and 0 on the Soi 6 report versus 1,061 and 0 on the tunnel-safety report, but the readable pages did not label the controls; the official soil-verification page displayed an unlabeled 20; NASA and TMD exposed no public totals. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 21 December was added for contacts impersonating Thailand’s Department of Lands, and the oldest 1 December investigation card was removed to keep the 12-card active set. No Telegram sending."
 }
