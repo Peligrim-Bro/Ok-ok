@@ -2712,6 +2712,129 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #66 · Фонарик-светлячок\n\nОки пошёл за маленьким живым фонариком и помог вернуть упавший цветок к краю дорожки. Свет есть, порядок тоже.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_firefly_lantern_066"
+},
+{
+  "id": "okok-packing-cube-icons-20261225",
+  "approved": true,
+  "publishAt": "2026-12-25T09:00:00+07:00",
+  "expiresAt": "2026-12-25T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-packing-cube-icons-20261225.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Каждому дорожному чехлу — своя роль\n\nРаздели одежду, кабели и уходовые средства по разным чехлам. Отличай их цветом или простым значком без имени и номера документа. Перед закрытием чемодана проверь, что жидкости изолированы, а нужный в дороге чехол лежит сверху.\n\nСюжетная иллюстрация создана с помощью ИИ; вещи и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=packing_cube_icons_20261225"
+},
+{
+  "id": "okok-weigh-bag-20261225",
+  "approved": true,
+  "publishAt": "2026-12-25T14:00:00+07:00",
+  "expiresAt": "2026-12-25T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-weigh-bag-20261225.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Если нужно взвесить сумку целиком\n\nCould you weigh this bag, please?\nВзвесьте, пожалуйста, эту сумку.\n\nПоложи на весы всю сумку, а не отдельные вещи, и дождись устойчивого показания. Затем самостоятельно сверь допустимый вес и правила именно своего перевозчика: цифра на весах не подтверждает условия билета.\n\nСюжетная иллюстрация создана с помощью ИИ; терминал и сумка вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=weigh_bag_20261225",
+  "copyButtons": [{"label": "Попросить взвесить сумку", "text": "Could you weigh this bag, please?"}]
+},
+{
+  "id": "okok-secure-loose-strap-20261225",
+  "approved": true,
+  "publishAt": "2026-12-25T19:30:00+07:00",
+  "expiresAt": "2026-12-25T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-secure-loose-strap-20261225.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Свободный ремень лучше укоротить до выхода\n\nПодтяни лямки рюкзака, сверни длинные свободные концы и закрепи их штатной резинкой или мягкой петлёй. Перед эскалатором, дверью и посадкой проверь, что ремни не волочатся и не задевают соседние вещи. Не затягивай крепление так, чтобы повредить ткань.\n\nСюжетная иллюстрация создана с помощью ИИ; рюкзак и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=secure_loose_strap_20261225"
+},
+{
+  "id": "okok-oki-comic-067-bubble-courier-20261225",
+  "approved": true,
+  "publishAt": "2026-12-25T20:30:00+07:00",
+  "expiresAt": "2026-12-25T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-067-bubble-courier-20261225.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #67 · Пузырь-почтальон\n\nОки помог пузырю с лепестком не сбиться с курса. Доставка получилась воздушной, а адрес — цветочным.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_bubble_courier_067"
+},
+{
+  "id": "okok-metal-items-tray-20261226",
+  "approved": true,
+  "publishAt": "2026-12-26T09:00:00+07:00",
+  "expiresAt": "2026-12-26T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-metal-items-tray-20261226.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Мелочь из карманов — в один лоток\n\nПеред выходом сложи ключи, монеты, часы и другие мелкие предметы в один лоток, затем перенеси их в закрывающийся карман сумки. Так проще увидеть, что ничего не осталось на столе. На досмотре следуй указаниям сотрудников: местные правила важнее домашней привычки.\n\nСюжетная иллюстрация создана с помощью ИИ; вещи и место вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=metal_items_tray_20261226"
+},
+{
+  "id": "okok-return-point-20261226",
+  "approved": true,
+  "publishAt": "2026-12-26T14:00:00+07:00",
+  "expiresAt": "2026-12-26T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-return-point-20261226.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Если непонятно, куда вернуть вещь\n\nCould you show me where to return this, please?\nПокажите, пожалуйста, куда это вернуть.\n\nПокажи саму вещь или её бирку и дождись, пока сотрудник укажет конкретную стойку или лоток. Если возврат должен быть отмечен, попроси подтверждение по правилам сервиса: направление рукой не заменяет квитанцию.\n\nСюжетная иллюстрация создана с помощью ИИ; стойка и сервис вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=return_point_20261226",
+  "copyButtons": [{"label": "Уточнить место возврата", "text": "Could you show me where to return this, please?"}]
+},
+{
+  "id": "okok-secure-zip-pulls-20261226",
+  "approved": true,
+  "publishAt": "2026-12-26T19:30:00+07:00",
+  "expiresAt": "2026-12-26T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-secure-zip-pulls-20261226.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Две молнии можно соединить, но сумку всё равно контролируй\n\nЕсли конструкция позволяет, соедини бегунки съёмным карабином и пропусти ремень вокруг устойчивой части стула. Не оставляй сумку без присмотра и не считай такое крепление защитой от кражи: оно лишь делает случайное открытие заметнее.\n\nСюжетная иллюстрация создана с помощью ИИ; кафе и сумка вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=secure_zip_pulls_20261226"
+},
+{
+  "id": "okok-oki-comic-068-castle-flag-20261226",
+  "approved": true,
+  "publishAt": "2026-12-26T20:30:00+07:00",
+  "expiresAt": "2026-12-26T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-068-castle-flag-20261226.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #68 · Флаг для замка\n\nМягкий песок не держал флаг, пока Оки не придумал опору. Теперь у маленького замка снова важный вид.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_castle_flag_068"
+},
+{
+  "id": "okok-two-script-address-note-20261227",
+  "approved": true,
+  "publishAt": "2026-12-27T09:00:00+07:00",
+  "expiresAt": "2026-12-27T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-two-script-address-note-20261227.jpg",
+  "topics": ["Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Сохрани адрес жилья в двух видах\n\nДержи офлайн название и адрес так, как они указаны в подтверждении брони: местное написание и вариант латиницей. Добавь точку на карте, но не публикуй номер комнаты или код доступа. Перед поездкой сверь запись с актуальным подтверждением — старая заметка может устареть.\n\nСюжетная иллюстрация создана с помощью ИИ; адрес и карта вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=two_script_address_note_20261227"
+},
+{
+  "id": "okok-write-local-name-20261227",
+  "approved": true,
+  "publishAt": "2026-12-27T14:00:00+07:00",
+  "expiresAt": "2026-12-27T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-write-local-name-20261227.jpg",
+  "topics": ["Фразы", "Английский", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Если название нужно записать по-тайски\n\nCould you write the place name in Thai, please?\nНапишите, пожалуйста, название места по-тайски.\n\nПокажи нужное место на карте или в подтверждении, чтобы сотрудник не выбирал его по догадке. После записи сравни метку и район: одинаково звучащие названия могут относиться к разным точкам.\n\nСюжетная иллюстрация создана с помощью ИИ; стойка, карта и надпись вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=write_local_name_20261227",
+  "copyButtons": [{"label": "Попросить написать по-тайски", "text": "Could you write the place name in Thai, please?"}]
+},
+{
+  "id": "okok-seat-pocket-scan-20261227",
+  "approved": true,
+  "publishAt": "2026-12-27T19:30:00+07:00",
+  "expiresAt": "2026-12-27T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-seat-pocket-scan-20261227.jpg",
+  "topics": ["Безопасность", "Советы"],
+  "brandCTA": "share",
+  "text": "Перед выходом проверь три зоны вокруг места\n\nПосмотри в карман сиденья, под само сиденье и на пол у ног, а затем закрой свою сумку. Делай проверку до открытия дверей, чтобы не задерживать выход и не возвращаться против потока. Чужие найденные вещи передай сотруднику транспорта.\n\nСюжетная иллюстрация создана с помощью ИИ; транспорт и вещи вымышлены.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=seat_pocket_scan_20261227"
+},
+{
+  "id": "okok-oki-comic-069-boat-bridge-20261227",
+  "approved": true,
+  "publishAt": "2026-12-27T20:30:00+07:00",
+  "expiresAt": "2026-12-27T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-069-boat-bridge-20261227.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #69 · Лодочка и мост\n\nКамешек перегородил ручей, а Оки собрал маленький мост-направляющую. Бумажная лодочка снова отправилась в путь.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_boat_bridge_069"
 }
 ];
 
