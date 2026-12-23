@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "news": [
     {
       "category": "world",
-      "when": "22.12 · Мир",
-      "href": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "publishedAt": "2026-12-22",
-      "ru": "NASA опубликовало визуализацию и озвучивание движения 8 000 звёзд по данным миссии Gaia. В ней собственное движение звёзд передано яркостью аккордов, а параллакс ста самых ярких объектов — медленными звуковыми импульсами.",
-      "en": "NASA published a visualisation and sonification of 8,000 stars moving across the sky using Gaia mission data. Chord loudness represents stellar proper motion, while slow audio pulses convey the parallax of the 100 brightest stars.",
-      "th": "NASA เผยแพร่ภาพและเสียงจำลองการเคลื่อนที่ของดาว 8,000 ดวงจากข้อมูลภารกิจ Gaia โดยความดังของคอร์ดแทนการเคลื่อนที่เฉพาะของดาว และจังหวะเสียงช้าแทนพารัลแลกซ์ของดาวที่สว่างที่สุด 100 ดวง",
+      "when": "23.12 · Мир",
+      "href": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+      "publishedAt": "2026-12-23",
+      "ru": "Марсоход NASA Curiosity стал самой долго работающей миссией на поверхности Марса: 23 декабря он достиг 5 112 марсианских суток, превысив результат Opportunity на один сол. Аппарат работает в кратере Гейла с 2012 года и продолжает научные наблюдения.",
+      "en": "NASA’s Curiosity rover became the longest-operating mission on the Martian surface on 23 December, reaching 5,112 Martian days and surpassing Opportunity by one sol. The rover has worked in Gale Crater since 2012 and continues its science operations.",
+      "th": "รถสำรวจ Curiosity ของ NASA กลายเป็นภารกิจที่ทำงานบนพื้นผิวดาวอังคารยาวนานที่สุดเมื่อวันที่ 23 ธันวาคม หลังปฏิบัติงานครบ 5,112 วันบนดาวอังคาร มากกว่า Opportunity หนึ่งวัน โดยยังคงสำรวจทางวิทยาศาสตร์ในหลุมอุกกาบาตเกลต่อไป",
       "sources": [
-        "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
+        "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-23T06:20:00+07:00",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-        "summary": "The official NASA page exposed no public view, comment or share total. It links to a public discussion page but showed no comparable count, so the selection is based on fresh official science relevance and no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-24T06:45:00+07:00",
+        "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+        "summary": "The official NASA page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on fresh official science significance; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "22.12 · Таиланд",
+      "when": "23.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/sevenday",
-      "publishedAt": "2026-12-22",
-      "ru": "Метеодепартамент Таиланда прогнозирует потепление на 2–4 °C и утренний туман в верхней части страны 22–25 декабря, затем новое похолодание и сильный ветер 26–28 декабря. В Сиамском заливе в отдельные дни ожидаются волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
-      "en": "Thailand’s Meteorological Department forecasts a 2–4°C rise and morning fog in upper Thailand from 22–25 December, followed by another temperature drop and strong winds from 26–28 December. Gulf waves may reach 2–3 metres and higher in thunderstorms on some days, with small boats advised to remain ashore.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่า ช่วง 22–25 ธันวาคม ประเทศไทยตอนบนจะอุ่นขึ้น 2–4 องศาเซลเซียสและมีหมอกตอนเช้า ก่อนอุณหภูมิจะลดลงอีกและมีลมแรงช่วง 26–28 ธันวาคม บางช่วงคลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
+      "publishedAt": "2026-12-23",
+      "ru": "Метеодепартамент Таиланда ожидает потепление на 2–4 °C и утренний туман в верхней части страны 23–25 декабря, затем новое похолодание и сильный ветер 26–29 декабря. В Сиамском заливе 23 и 26–29 декабря возможны волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department forecasts a 2–4°C rise and morning fog in upper Thailand from 23–25 December, followed by another temperature drop and strong winds from 26–29 December. Gulf waves may reach 2–3 metres and higher in thunderstorms on 23 and 26–29 December, with small boats advised to remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่า ช่วง 23–25 ธันวาคม ประเทศไทยตอนบนจะอุ่นขึ้น 2–4 องศาเซลเซียสและมีหมอกตอนเช้า ก่อนอุณหภูมิจะลดลงและมีลมแรงช่วง 26–29 ธันวาคม ส่วนวันที่ 23 และ 26–29 ธันวาคม คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
       "sources": [
         "https://www.tmd.go.th/en/forecast/sevenday"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-23T06:20:00+07:00",
+        "observedAt": "2026-12-24T06:45:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/sevenday",
         "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide transport and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "22.12 · Таиланд",
-      "href": "https://thailand.go.th/issue-focus-detail/thailand-promotes-its-global-filming-potential-through-amazing-location-from-scene-to-scenic",
-      "publishedAt": "2026-12-22",
-      "ru": "Туристическое управление Таиланда расширило кампанию по продвижению страны как площадки для международных съёмок. За первые девять месяцев 2026 года поступило 423 заявки на разрешения для зарубежных проектов, а их расходы, по прогнозу ведомства, превысят 7,51 млрд батов.",
-      "en": "The Tourism Authority of Thailand expanded its campaign promoting the country as an international filming location. Thailand received 423 foreign-production permit applications in the first nine months of 2026, while the agency expects their spending to exceed 7.51 billion baht.",
-      "th": "การท่องเที่ยวแห่งประเทศไทยขยายแคมเปญส่งเสริมไทยเป็นสถานที่ถ่ายทำระดับนานาชาติ โดยใน 9 เดือนแรกของปี 2569 มีคำขออนุญาตถ่ายทำจากต่างประเทศ 423 โครงการ และคาดว่าการใช้จ่ายจะเกิน 7.51 พันล้านบาท",
+      "when": "23.12 · Таиланд",
+      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/public-health/",
+      "publishedAt": "2026-12-23",
+      "ru": "Центр противодействия фейковым новостям Таиланда сообщил, что распространяемое утверждение о повышении выплаты сельским медицинским волонтёрам с 2 000 до 3 500 батов не соответствует действительности. Департамент поддержки здравоохранения уточнил, что такого решения правительства пока нет, и попросил не пересылать сообщение.",
+      "en": "Thailand’s Anti-Fake News Center said a circulating claim that village health volunteers’ allowance would rise from 2,000 to 3,500 baht is false. The Department of Health Service Support clarified that the government has no such policy at present and asked people not to share the claim.",
+      "th": "ศูนย์ต่อต้านข่าวปลอมระบุว่า ข่าวที่อ้างว่าจะเพิ่มค่าป่วยการ อสม. จาก 2,000 บาทเป็น 3,500 บาทไม่เป็นความจริง โดยกรมสนับสนุนบริการสุขภาพชี้แจงว่า ปัจจุบันรัฐบาลยังไม่มีนโยบายดังกล่าว และขอให้ประชาชนไม่ส่งต่อข้อมูลนี้",
       "sources": [
-        "https://thailand.go.th/issue-focus-detail/thailand-promotes-its-global-filming-potential-through-amazing-location-from-scene-to-scenic"
+        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/public-health/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-23T06:20:00+07:00",
-        "sourceUrl": "https://thailand.go.th/issue-focus-detail/thailand-promotes-its-global-filming-potential-through-amazing-location-from-scene-to-scenic",
-        "summary": "Thailand.go.th displayed 286 views and 0 likes at observation time, compared with 190 views and 0 reactions for the other fresh OTOP City item on the same official homepage. These early same-site figures do not establish a nationwide popularity rank."
+        "observedAt": "2026-12-24T06:45:00+07:00",
+        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/public-health/",
+        "summary": "The official page displayed 22 views at observation time and no public comment or share total. The figure is an early same-page count and does not establish a nationwide popularity rank."
       }
     },
     {
       "category": "pattaya",
-      "when": "22.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/22/pattaya-explores-smart-pier-technology-for-bali-hai-pier-and-koh-larn-ferry-services/",
-      "publishedAt": "2026-12-22",
-      "ru": "Мэрия Паттайи рассматривает автоматические билетные киоски и турникеты для пирса Бали Хай, откуда отправляются паромы на Ко Лан. Проект пока не утверждён: власти ещё оценят удобство для пассажиров, языковые барьеры, общественную пользу и соответствие правилам.",
-      "en": "Pattaya City is considering automated ticket kiosks and turnstiles at Bali Hai Pier for Koh Larn ferry services. The proposal has not been approved; officials will still assess passenger usability, language barriers, public benefits and regulatory compliance.",
-      "th": "เมืองพัทยากำลังพิจารณาตู้จำหน่ายตั๋วอัตโนมัติและประตูกั้นตรวจตั๋วที่ท่าเรือแหลมบาลีฮายสำหรับเรือไปเกาะล้าน โครงการยังไม่ได้รับอนุมัติ โดยต้องประเมินความสะดวกของผู้โดยสาร อุปสรรคด้านภาษา ประโยชน์สาธารณะ และข้อกำหนดที่เกี่ยวข้อง",
+      "when": "23.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/23/pattaya-traffic-police-continue-arrest-fine-change-crackdown-on-loud-modified-motorcycles-in-south-pattaya/",
+      "publishedAt": "2026-12-23",
+      "ru": "Дорожная полиция Паттайи продолжила проверки мотоциклов с громкими модифицированными выхлопами на South Pattaya Road. Три мотоцикла превысили допустимый уровень шума, отдельные замеры достигали 100 дБ; водителей оштрафовали и обязали установить стандартные выхлопные системы.",
+      "en": "Pattaya traffic police continued checks on motorcycles with loud modified exhausts on South Pattaya Road. Three motorcycles exceeded the permitted noise level, with some readings reaching 100 dB; the riders were fined and required to install standard exhaust systems.",
+      "th": "ตำรวจจราจรพัทยาตรวจรถจักรยานยนต์ที่ดัดแปลงท่อไอเสียเสียงดังต่อเนื่องบนถนนพัทยาใต้ พบ 3 คันมีระดับเสียงเกินกฎหมาย โดยบางคันวัดได้ถึง 100 เดซิเบล ผู้ขับขี่ถูกปรับและต้องเปลี่ยนกลับเป็นท่อมาตรฐาน",
       "sources": [
-        "https://thepattayanews.com/2026/12/22/pattaya-explores-smart-pier-technology-for-bali-hai-pier-and-koh-larn-ferry-services/"
+        "https://thepattayanews.com/2026/12/23/pattaya-traffic-police-continue-arrest-fine-change-crackdown-on-loud-modified-motorcycles-in-south-pattaya/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-23T06:20:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/22/pattaya-explores-smart-pier-technology-for-bali-hai-pier-and-koh-larn-ferry-services/",
-        "summary": "The publisher exposed share controls but no public view, comment or share totals. It was selected as a fresh local transport proposal with direct resident and visitor relevance; no Pattaya-wide popularity rank is claimed."
+        "observedAt": "2026-12-24T06:45:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/23/pattaya-traffic-police-continue-arrest-fine-change-crackdown-on-loud-modified-motorcycles-in-south-pattaya/",
+        "summary": "The publisher exposed a Facebook share control but no public view, comment or share total. Comparable local engagement metrics were unavailable, so selection rests on fresh resident-facing traffic and noise relevance; no citywide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "22.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/22/pattaya-officials-inspect-new-year-gift-baskets-at-north-and-central-pattaya-supermarkets/",
-      "publishedAt": "2026-12-22",
-      "ru": "Власти Бангламунга и провинциальные службы проверили новогодние подарочные корзины в двух крупных магазинах Паттайи. Инспекторы изучали маркировку, сроки годности, состояние товаров и корректность цен, а продавцам напомнили правила защиты покупателей.",
-      "en": "Banglamung and provincial officials inspected New Year gift baskets at two large Pattaya supermarkets. They checked labels, expiry dates, product condition and price displays, while reminding retailers of consumer-protection requirements.",
-      "th": "เจ้าหน้าที่อำเภอบางละมุงและหน่วยงานจังหวัดตรวจสอบกระเช้าของขวัญปีใหม่ในซูเปอร์มาร์เก็ตใหญ่สองแห่งในพัทยา โดยตรวจฉลาก วันหมดอายุ สภาพสินค้า และการแสดงราคา พร้อมย้ำมาตรฐานคุ้มครองผู้บริโภคแก่ผู้ค้า",
+      "when": "23.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/23/pattaya-mayor-attends-104th-anniversary-celebration-of-sattahip-naval-base/",
+      "publishedAt": "2026-12-23",
+      "ru": "Мэр Паттайи Порамет Нгампичет принял участие в церемонии к 104-летию военно-морской базы Саттахип. Публикация фиксирует официальное участие городской администрации в памятном мероприятии соседнего района.",
+      "en": "Pattaya Mayor Poramese Ngampichet attended a ceremony marking the 104th anniversary of Sattahip Naval Base. The report records the city administration’s official participation in the neighbouring district’s commemorative event.",
+      "th": "นายกเมืองพัทยา ปรเมศวร์ งามพิเชษฐ์ เข้าร่วมพิธีครบรอบ 104 ปีฐานทัพเรือสัตหีบ โดยเป็นการเข้าร่วมอย่างเป็นทางการของฝ่ายบริหารเมืองพัทยาในงานรำลึกของพื้นที่ใกล้เคียง",
       "sources": [
-        "https://thepattayanews.com/2026/12/22/pattaya-officials-inspect-new-year-gift-baskets-at-north-and-central-pattaya-supermarkets/"
+        "https://thepattayanews.com/2026/12/23/pattaya-mayor-attends-104th-anniversary-celebration-of-sattahip-naval-base/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-23T06:20:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/22/pattaya-officials-inspect-new-year-gift-baskets-at-north-and-central-pattaya-supermarkets/",
-        "summary": "The publisher exposed share controls but no public view, comment or share totals. Comparable engagement figures were unavailable, so selection rests on fresh seasonal consumer-safety relevance and no citywide popularity rank is claimed."
+        "observedAt": "2026-12-24T06:45:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/23/pattaya-mayor-attends-104th-anniversary-celebration-of-sattahip-naval-base/",
+        "summary": "The dated primary-source result was available, while the article page presented a Cloudflare verification screen and exposed no comparable public engagement totals. Selection is limited to the confirmed title, date and civic participation; no citywide popularity rank is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "online-store-order-topup-scam-thailand-2026-12",
+      "title": {
+        "ru": "«Работа» с заказами и бесконечными доплатами",
+        "en": "Fake order work with repeated top-ups",
+        "th": "งานรับออเดอร์ปลอมที่หลอกให้เติมเงินซ้ำ"
+      },
+      "text": {
+        "ru": "23 декабря Центр противодействия фейковым новостям Таиланда со ссылкой на Центральное следственное бюро предупредил о схеме «дополнительного заработка»: человека приглашают принимать заказы для онлайн-магазина, переводят общение из TikTok в LINE, просят авансировать покупки, а затем требуют всё новые пополнения якобы для вывода заработка. В итоге вывести деньги невозможно.",
+        "en": "On 23 December, Thailand’s Anti-Fake News Center, citing the Central Investigation Bureau, warned about a fake side-income scheme. Victims are invited to process online-store orders, moved from TikTok to LINE, asked to advance money for purchases and then pressured into repeated top-ups supposedly needed to withdraw earnings. The funds cannot ultimately be withdrawn.",
+        "th": "วันที่ 23 ธันวาคม ศูนย์ต่อต้านข่าวปลอมอ้างข้อมูลจากกองบัญชาการตำรวจสอบสวนกลาง เตือนกลโกงหารายได้เสริม โดยชวนรับออเดอร์ร้านค้าออนไลน์ พาไปคุยต่อใน LINE ให้สำรองเงินซื้อสินค้า และเรียกเติมเงินเพิ่มเรื่อย ๆ โดยอ้างว่าต้องทำเพื่อถอนรายได้ แต่สุดท้ายไม่สามารถถอนเงินได้"
+      },
+      "do": {
+        "ru": "Не переводите аванс и не пополняйте «рабочий баланс», чтобы получить оплату или вывести доход. Проверьте работодателя и условия через независимые официальные каналы, не переходите в мессенджер по сомнительной ссылке и прекращайте общение при требовании очередного платежа.",
+        "en": "Do not advance money or top up a “work balance” to receive payment or unlock earnings. Verify the employer and terms through independent official channels, avoid moving to a messenger through a suspicious link, and stop when another payment is demanded.",
+        "th": "อย่าโอนเงินสำรองหรือเติม “ยอดงาน” เพื่อรับค่าตอบแทนหรือปลดล็อกการถอนเงิน ตรวจสอบนายจ้างและเงื่อนไขผ่านช่องทางทางการที่เป็นอิสระ อย่าตามลิงก์น่าสงสัยไปยังแอปแชต และหยุดทันทีเมื่อถูกเรียกให้จ่ายเพิ่ม"
+      },
+      "status": "official-warning",
+      "sources": [
+        "https://www.antifakenewscenter.com/%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89/open-an-online-store/"
+      ],
+      "verifiedAt": "2026-12-23"
+    },
     {
       "id": "used-car-hidden-history-thailand-2026-12",
       "title": {
@@ -341,29 +364,6 @@
         "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/personal-loan-2/"
       ],
       "verifiedAt": "2026-12-11"
-    },
-    {
-      "id": "fake-cyber-police-tiktok-thailand-2026-12",
-      "title": {
-        "ru": "Поддельный TikTok-аккаунт киберполиции",
-        "en": "Fake cyber-police TikTok account",
-        "th": "บัญชี TikTok ปลอมแอบอ้างตำรวจไซเบอร์"
-      },
-      "text": {
-        "ru": "10 декабря Центр противодействия фейковым новостям сообщил о TikTok-аккаунте, который выдаёт себя за киберполицию. Королевская полиция Таиланда подтвердила, что Бюро расследования киберпреступлений не связано с этим каналом.",
-        "en": "On 10 December, Thailand’s Anti-Fake News Center warned about a TikTok account impersonating cyber police. The Royal Thai Police confirmed that the Cyber Crime Investigation Bureau is not connected with the channel.",
-        "th": "วันที่ 10 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนบัญชี TikTok ที่แอบอ้างเป็นตำรวจไซเบอร์ โดยสำนักงานตำรวจแห่งชาติยืนยันว่า กองบัญชาการตำรวจสืบสวนสอบสวนอาชญากรรมทางเทคโนโลยีไม่มีส่วนเกี่ยวข้องกับช่องดังกล่าว"
-      },
-      "do": {
-        "ru": "Не подписывайтесь и не выполняйте инструкции аккаунта до проверки через официальный сайт полиции. Не передавайте личные данные и коды, не переводите деньги; при ущербе обращайтесь в AOC 1441.",
-        "en": "Do not follow the account or act on its instructions before checking an official police website. Do not share personal data or codes or transfer money; if harmed, contact AOC 1441.",
-        "th": "อย่ากดติดตามหรือทำตามคำสั่งของบัญชีก่อนตรวจสอบผ่านเว็บไซต์ตำรวจทางการ อย่าให้ข้อมูลส่วนตัวหรือรหัส และอย่าโอนเงิน หากเสียหายให้ติดต่อ AOC 1441"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/tiktok-channel/"
-      ],
-      "verifiedAt": "2026-12-10"
     }
   ],
   "selection": "Reviewed 2026-12-22 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 21 December. Public engagement metrics were not comparable across publishers: Pattaya Mail displayed 1,953 and 0 on the Soi 6 report versus 1,061 and 0 on the tunnel-safety report, but the readable pages did not label the controls; the official soil-verification page displayed an unlabeled 20; NASA and TMD exposed no public totals. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 21 December was added for contacts impersonating Thailand’s Department of Lands, and the oldest 1 December investigation card was removed to keep the 12-card active set. No Telegram sending."
