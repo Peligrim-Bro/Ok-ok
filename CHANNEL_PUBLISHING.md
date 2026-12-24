@@ -351,3 +351,11 @@ source/final SHA-256 and visual review are in
 slot/image, collision or exact duplicate through 27 December before release.
 This checkpoint does not prove deployment, runtime enablement or Telegram
 delivery. No automation, website layout, advertising state or schedule is changed.
+
+## Buffer checkpoint — 24 December 2026
+
+The joint check found four complete Bangkok-time days, 24–27 December. The
+reviewed batch fills 28–30 December with nine ordinary posts at 09:00, 14:00
+and 19:30 and separate Oki pages #70–72 at 20:30. See
+`docs/CHANNEL_BUFFER_20261224.md` for image provenance and visual review.
+Delivery is verified separately from source readiness.
