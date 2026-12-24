@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-25",
   "news": [
     {
       "category": "world",
-      "when": "23.12 · Мир",
-      "href": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "publishedAt": "2026-12-23",
-      "ru": "Марсоход NASA Curiosity стал самой долго работающей миссией на поверхности Марса: 23 декабря он достиг 5 112 марсианских суток, превысив результат Opportunity на один сол. Аппарат работает в кратере Гейла с 2012 года и продолжает научные наблюдения.",
-      "en": "NASA’s Curiosity rover became the longest-operating mission on the Martian surface on 23 December, reaching 5,112 Martian days and surpassing Opportunity by one sol. The rover has worked in Gale Crater since 2012 and continues its science operations.",
-      "th": "รถสำรวจ Curiosity ของ NASA กลายเป็นภารกิจที่ทำงานบนพื้นผิวดาวอังคารยาวนานที่สุดเมื่อวันที่ 23 ธันวาคม หลังปฏิบัติงานครบ 5,112 วันบนดาวอังคาร มากกว่า Opportunity หนึ่งวัน โดยยังคงสำรวจทางวิทยาศาสตร์ในหลุมอุกกาบาตเกลต่อไป",
+      "when": "24.12 · Мир",
+      "href": "https://www.un.org/en/observances/international-day-against-cybercrime",
+      "publishedAt": "2026-12-24",
+      "ru": "24 декабря ООН отметила Международный день борьбы с киберпреступностью. Организация напомнила о Конвенции ООН против киберпреступности как общей основе для международного сотрудничества, обмена электронными доказательствами и защиты людей в цифровой среде.",
+      "en": "On 24 December, the UN marked the International Day against Cybercrime. It highlighted the UN Convention against Cybercrime as a shared framework for international cooperation, electronic evidence exchange and protecting people online.",
+      "th": "วันที่ 24 ธันวาคม สหประชาชาติจัดวันต่อต้านอาชญากรรมไซเบอร์สากล พร้อมย้ำบทบาทของอนุสัญญาสหประชาชาติว่าด้วยอาชญากรรมไซเบอร์ในฐานะกรอบร่วมสำหรับความร่วมมือระหว่างประเทศ การแลกเปลี่ยนพยานหลักฐานอิเล็กทรอนิกส์ และการคุ้มครองผู้คนในโลกดิจิทัล",
       "sources": [
-        "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+        "https://www.un.org/en/observances/international-day-against-cybercrime"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-24T06:45:00+07:00",
-        "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-        "summary": "The official NASA page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on fresh official science significance; no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-25T06:38:00+07:00",
+        "sourceUrl": "https://www.un.org/en/observances/international-day-against-cybercrime",
+        "summary": "The official UN observance page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on current global public-safety relevance; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "23.12 · Таиланд",
+      "when": "24.12 · Таиланд",
+      "href": "https://www.thailand.go.th/issue-focus-detail/thailand-clarifies-non-b-visas-do-not-replace-work-permits-for-foreign-influencers",
+      "publishedAt": "2026-12-24",
+      "ru": "Правительство Таиланда уточнило: виза Non-Immigrant B сама по себе не разрешает иностранцу работать. Оплачиваемые съёмки, эфиры и продвижение товаров могут считаться работой, поэтому иностранным инфлюенсерам нужно получить разрешение до начала такой деятельности.",
+      "en": "Thailand’s government clarified that a Non-Immigrant B visa alone does not authorize a foreign national to work. Paid filming, livestreaming and product promotion may count as employment, so foreign influencers need a work permit before starting such activity.",
+      "th": "รัฐบาลไทยชี้แจงว่า วีซ่า Non-Immigrant B เพียงอย่างเดียวไม่ได้อนุญาตให้ชาวต่างชาติทำงาน การถ่ายทำ ไลฟ์สด หรือโปรโมตสินค้าโดยได้รับค่าตอบแทนอาจเข้าข่ายการทำงาน ดังนั้นอินฟลูเอนเซอร์ต่างชาติต้องมีใบอนุญาตทำงานก่อนเริ่มกิจกรรมดังกล่าว",
+      "sources": [
+        "https://www.thailand.go.th/issue-focus-detail/thailand-clarifies-non-b-visas-do-not-replace-work-permits-for-foreign-influencers"
+      ],
+      "discussionEvidence": {
+        "observedAt": "2026-12-25T06:38:00+07:00",
+        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/thailand-clarifies-non-b-visas-do-not-replace-work-permits-for-foreign-influencers",
+        "summary": "The official article displayed 354 in its traffic row and 0 in the adjacent engagement field at observation time; the homepage showed 1.4K, 0 and 0 for the same item versus 240, 0 and 0 for another 24 December item. Labels and caching were not fully consistent, so these are same-site signals only and do not establish a national popularity rank."
+      }
+    },
+    {
+      "category": "thailand",
+      "when": "24.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/sevenday",
-      "publishedAt": "2026-12-23",
-      "ru": "Метеодепартамент Таиланда ожидает потепление на 2–4 °C и утренний туман в верхней части страны 23–25 декабря, затем новое похолодание и сильный ветер 26–29 декабря. В Сиамском заливе 23 и 26–29 декабря возможны волны 2–3 метра и выше при грозах; малым судам рекомендовано оставаться у берега.",
-      "en": "Thailand’s Meteorological Department forecasts a 2–4°C rise and morning fog in upper Thailand from 23–25 December, followed by another temperature drop and strong winds from 26–29 December. Gulf waves may reach 2–3 metres and higher in thunderstorms on 23 and 26–29 December, with small boats advised to remain ashore.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่า ช่วง 23–25 ธันวาคม ประเทศไทยตอนบนจะอุ่นขึ้น 2–4 องศาเซลเซียสและมีหมอกตอนเช้า ก่อนอุณหภูมิจะลดลงและมีลมแรงช่วง 26–29 ธันวาคม ส่วนวันที่ 23 และ 26–29 ธันวาคม คลื่นในอ่าวไทยสูง 2–3 เมตรและสูงกว่านั้นในบริเวณฝนฟ้าคะนอง เรือเล็กควรงดออกจากฝั่ง",
+      "publishedAt": "2026-12-24",
+      "ru": "Метеорологический департамент Таиланда прогнозирует потепление на 2–4 °C и утренний туман на севере страны 24–25 декабря, а с 26 декабря — новое похолодание и сильный ветер. Водителей просят учитывать плохую видимость; малым судам в Сиамском заливе рекомендуют оставаться у берега 26–30 декабря.",
+      "en": "Thailand’s Meteorological Department forecasts a 2–4°C rise and morning fog in the upper country on 24–25 December, followed by another temperature drop and strong winds from 26 December. Drivers should allow for poor visibility, while small boats in the Gulf should remain ashore from 26–30 December.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่า วันที่ 24–25 ธันวาคม ภาคเหนือของประเทศจะอุ่นขึ้น 2–4 องศาเซลเซียสและมีหมอกตอนเช้า ก่อนอุณหภูมิจะลดลงอีกครั้งพร้อมลมแรงตั้งแต่วันที่ 26 ธันวาคม ผู้ขับขี่ควรระวังทัศนวิสัยต่ำ และเรือเล็กในอ่าวไทยควรงดออกจากฝั่งช่วงวันที่ 26–30 ธันวาคม",
       "sources": [
         "https://www.tmd.go.th/en/forecast/sevenday"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-24T06:45:00+07:00",
+        "observedAt": "2026-12-25T06:38:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/sevenday",
         "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide transport and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
-      "category": "thailand",
-      "when": "23.12 · Таиланд",
-      "href": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/public-health/",
-      "publishedAt": "2026-12-23",
-      "ru": "Центр противодействия фейковым новостям Таиланда сообщил, что распространяемое утверждение о повышении выплаты сельским медицинским волонтёрам с 2 000 до 3 500 батов не соответствует действительности. Департамент поддержки здравоохранения уточнил, что такого решения правительства пока нет, и попросил не пересылать сообщение.",
-      "en": "Thailand’s Anti-Fake News Center said a circulating claim that village health volunteers’ allowance would rise from 2,000 to 3,500 baht is false. The Department of Health Service Support clarified that the government has no such policy at present and asked people not to share the claim.",
-      "th": "ศูนย์ต่อต้านข่าวปลอมระบุว่า ข่าวที่อ้างว่าจะเพิ่มค่าป่วยการ อสม. จาก 2,000 บาทเป็น 3,500 บาทไม่เป็นความจริง โดยกรมสนับสนุนบริการสุขภาพชี้แจงว่า ปัจจุบันรัฐบาลยังไม่มีนโยบายดังกล่าว และขอให้ประชาชนไม่ส่งต่อข้อมูลนี้",
+      "category": "pattaya",
+      "when": "24.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-reviews-parking-rules-and-street-vending-to-improve-public-order-575741",
+      "publishedAt": "2026-12-24",
+      "ru": "Мэрия Паттайи пересматривает правила парковки, уличной торговли и использования общественных пространств, включая Walking Street, Южную Паттайю и Наклуа. Среди обсуждаемых мер — парковка по чётным и нечётным дням, закреплённые торговые зоны и ограниченная ротация продавцов.",
+      "en": "Pattaya City is reviewing parking, street-vending and public-space rules covering Walking Street, South Pattaya and Naklua. Measures under discussion include alternate-day parking, designated vending areas and a capped rotation system for vendors.",
+      "th": "เมืองพัทยากำลังทบทวนกฎการจอดรถ การค้าบนทางสาธารณะ และการใช้พื้นที่สาธารณะในบริเวณวอล์กกิ้งสตรีท พัทยาใต้ และนาเกลือ มาตรการที่หารือรวมถึงการจอดรถสลับวัน จุดค้าขายที่กำหนด และระบบหมุนเวียนผู้ค้าโดยจำกัดจำนวน",
       "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/public-health/"
+        "https://www.pattayamail.com/news/pattaya-reviews-parking-rules-and-street-vending-to-improve-public-order-575741"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-24T06:45:00+07:00",
-        "sourceUrl": "https://www.antifakenewscenter.com/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B8%A3%E0%B8%B1%E0%B8%90%E0%B8%9A%E0%B8%B2%E0%B8%A5-%E0%B8%82%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%B2%E0%B8%A3/public-health/",
-        "summary": "The official page displayed 22 views at observation time and no public comment or share total. The figure is an early same-page count and does not establish a nationwide popularity rank."
+        "observedAt": "2026-12-25T06:38:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-reviews-parking-rules-and-street-vending-to-improve-public-order-575741",
+        "summary": "Pattaya Mail displayed 1,660 and a linked 0 beside the article at observation time, versus 1,065 and 0 on the selected traffic report. The readable page did not label both controls, so the comparison is a same-publisher signal only and no citywide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "23.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/23/pattaya-traffic-police-continue-arrest-fine-change-crackdown-on-loud-modified-motorcycles-in-south-pattaya/",
-      "publishedAt": "2026-12-23",
-      "ru": "Дорожная полиция Паттайи продолжила проверки мотоциклов с громкими модифицированными выхлопами на South Pattaya Road. Три мотоцикла превысили допустимый уровень шума, отдельные замеры достигали 100 дБ; водителей оштрафовали и обязали установить стандартные выхлопные системы.",
-      "en": "Pattaya traffic police continued checks on motorcycles with loud modified exhausts on South Pattaya Road. Three motorcycles exceeded the permitted noise level, with some readings reaching 100 dB; the riders were fined and required to install standard exhaust systems.",
-      "th": "ตำรวจจราจรพัทยาตรวจรถจักรยานยนต์ที่ดัดแปลงท่อไอเสียเสียงดังต่อเนื่องบนถนนพัทยาใต้ พบ 3 คันมีระดับเสียงเกินกฎหมาย โดยบางคันวัดได้ถึง 100 เดซิเบล ผู้ขับขี่ถูกปรับและต้องเปลี่ยนกลับเป็นท่อมาตรฐาน",
+      "when": "24.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/sea-sand-islands-and-countdown-send-holidaymakers-into-pattaya-traffic-gridlock-575738",
+      "publishedAt": "2026-12-24",
+      "ru": "Наплыв отдыхающих перед новогодними мероприятиями заметно замедлил движение в Паттайе: особенно загружены Beach Road и подъезды к набережной. Водителям советуют закладывать дополнительное время, заранее выбирать маршрут и парковку у популярных площадок.",
+      "en": "Holiday arrivals ahead of Pattaya’s New Year events have slowed traffic, especially on Beach Road and approaches to the waterfront. Drivers are advised to allow extra time and plan their routes and parking before reaching the busiest venues.",
+      "th": "นักท่องเที่ยวที่เดินทางเข้าพัทยาก่อนกิจกรรมปีใหม่ทำให้การจราจรชะลอตัว โดยเฉพาะถนนเลียบชายหาดและเส้นทางเข้าสู่พื้นที่ริมน้ำ ผู้ขับขี่ควรเผื่อเวลา วางแผนเส้นทาง และเลือกที่จอดรถล่วงหน้าก่อนเข้าพื้นที่จัดงานที่หนาแน่น",
       "sources": [
-        "https://thepattayanews.com/2026/12/23/pattaya-traffic-police-continue-arrest-fine-change-crackdown-on-loud-modified-motorcycles-in-south-pattaya/"
+        "https://www.pattayamail.com/news/sea-sand-islands-and-countdown-send-holidaymakers-into-pattaya-traffic-gridlock-575738"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-24T06:45:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/23/pattaya-traffic-police-continue-arrest-fine-change-crackdown-on-loud-modified-motorcycles-in-south-pattaya/",
-        "summary": "The publisher exposed a Facebook share control but no public view, comment or share total. Comparable local engagement metrics were unavailable, so selection rests on fresh resident-facing traffic and noise relevance; no citywide popularity rank is claimed."
-      }
-    },
-    {
-      "category": "pattaya",
-      "when": "23.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/23/pattaya-mayor-attends-104th-anniversary-celebration-of-sattahip-naval-base/",
-      "publishedAt": "2026-12-23",
-      "ru": "Мэр Паттайи Порамет Нгампичет принял участие в церемонии к 104-летию военно-морской базы Саттахип. Публикация фиксирует официальное участие городской администрации в памятном мероприятии соседнего района.",
-      "en": "Pattaya Mayor Poramese Ngampichet attended a ceremony marking the 104th anniversary of Sattahip Naval Base. The report records the city administration’s official participation in the neighbouring district’s commemorative event.",
-      "th": "นายกเมืองพัทยา ปรเมศวร์ งามพิเชษฐ์ เข้าร่วมพิธีครบรอบ 104 ปีฐานทัพเรือสัตหีบ โดยเป็นการเข้าร่วมอย่างเป็นทางการของฝ่ายบริหารเมืองพัทยาในงานรำลึกของพื้นที่ใกล้เคียง",
-      "sources": [
-        "https://thepattayanews.com/2026/12/23/pattaya-mayor-attends-104th-anniversary-celebration-of-sattahip-naval-base/"
-      ],
-      "discussionEvidence": {
-        "observedAt": "2026-12-24T06:45:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/23/pattaya-mayor-attends-104th-anniversary-celebration-of-sattahip-naval-base/",
-        "summary": "The dated primary-source result was available, while the article page presented a Cloudflare verification screen and exposed no comparable public engagement totals. Selection is limited to the confirmed title, date and civic participation; no citywide popularity rank is claimed."
+        "observedAt": "2026-12-25T06:38:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/sea-sand-islands-and-countdown-send-holidaymakers-into-pattaya-traffic-gridlock-575738",
+        "summary": "Pattaya Mail displayed 1,065 and a linked 0 beside the article at observation time, versus 1,660 and 0 on the selected parking and vending report. The readable page did not label both controls, so the comparison is a same-publisher signal only and no citywide popularity rank is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "parcel-romance-gift-fee-thailand-2026-12",
+      "title": {
+        "ru": "«Подарочная посылка» от фальшивого иностранного возлюбленного",
+        "en": "Fake foreign lover’s “gift parcel” fee",
+        "th": "มิจฉาชีพต่างชาติปลอมเรียกเก็บค่าพัสดุของขวัญ"
+      },
+      "text": {
+        "ru": "24 декабря Thai PBS Verify опубликовал предупреждение о схеме, в которой мошенник изображает состоятельного иностранного возлюбленного, обещает дорогой подарок, а затем требует оплатить вымышленные доставку, таможенный сбор или страховку. Материал опирается на обращения читателей и прежние предупреждения тайской таможни; личность собеседника и существование посылки нужно проверять независимо.",
+        "en": "On 24 December, Thai PBS Verify warned about scammers posing as wealthy foreign romantic partners, promising expensive gifts and then demanding bogus shipping, customs or insurance fees. The report draws on reader cases and earlier Thai Customs warnings; the sender’s identity and the parcel must be verified independently.",
+        "th": "วันที่ 24 ธันวาคม Thai PBS Verify เตือนกลโกงที่มิจฉาชีพแอบอ้างเป็นคนรักชาวต่างชาติฐานะดี สัญญาว่าจะส่งของขวัญราคาแพง แล้วเรียกเก็บค่าขนส่ง ภาษีศุลกากร หรือค่าประกันปลอม รายงานอ้างอิงกรณีจากผู้อ่านและคำเตือนเดิมของกรมศุลกากร จึงควรตรวจสอบตัวตนผู้ส่งและพัสดุอย่างอิสระ"
+      },
+      "do": {
+        "ru": "Не переводите деньги и не открывайте присланные ссылки. Введите адрес курьерской службы вручную и проверьте трек-номер на её официальном сайте; сведения о таможенном платеже уточняйте через официальный номер 1164. Если деньги уже отправлены, немедленно свяжитесь с банком, сохраните переписку и обратитесь в AOC 1441.",
+        "en": "Do not transfer money or open supplied links. Type the courier’s address yourself and check the tracking number on its official site; verify claimed customs charges through the official 1164 line. If you already paid, contact your bank immediately, preserve the messages and call AOC 1441.",
+        "th": "อย่าโอนเงินหรือกดลิงก์ที่ส่งมา ให้พิมพ์ที่อยู่เว็บไซต์บริษัทขนส่งด้วยตนเองและตรวจเลขพัสดุในเว็บทางการ หากอ้างเรื่องภาษีให้สอบถามกรมศุลกากรผ่านหมายเลขทางการ 1164 หากโอนเงินแล้ว ให้ติดต่อธนาคารทันที เก็บข้อความไว้เป็นหลักฐาน และโทร AOC 1441"
+      },
+      "status": "reported-investigation",
+      "sources": [
+        "https://www.thaipbs.or.th/verify/en/article/content/19723"
+      ],
+      "verifiedAt": "2026-12-24"
+    },
     {
       "id": "online-store-order-topup-scam-thailand-2026-12",
       "title": {
@@ -341,30 +364,7 @@
         "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/mea-document/"
       ],
       "verifiedAt": "2026-12-12"
-    },
-    {
-      "id": "fake-baac-personal-loan-page-thailand-2026-12",
-      "title": {
-        "ru": "Фальшивая страница с «кредитом» от BAAC",
-        "en": "Fake page offering a BAAC “personal loan”",
-        "th": "เพจปลอมเสนอ “สินเชื่อส่วนบุคคล” แอบอ้าง ธ.ก.ส."
-      },
-      "text": {
-        "ru": "11 декабря Центр противодействия фейковым новостям сообщил о странице «Атит», которая предлагает необеспеченный личный кредит от имени Банка сельского хозяйства и сельскохозяйственных кооперативов. BAAC подтвердил, что страница не относится к банку.",
-        "en": "On 11 December, Thailand’s Anti-Fake News Center warned about a page called “Athit” offering unsecured personal loans in the name of the Bank for Agriculture and Agricultural Cooperatives. BAAC confirmed that the page is not affiliated with the bank.",
-        "th": "วันที่ 11 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนเพจชื่อ “อาทิตย์” ที่เสนอสินเชื่อส่วนบุคคลแบบไม่ใช้หลักทรัพย์ค้ำประกันโดยแอบอ้าง ธ.ก.ส. ซึ่งธนาคารยืนยันว่าเพจดังกล่าวไม่มีความเกี่ยวข้องกับธนาคาร"
-      },
-      "do": {
-        "ru": "Не передавайте странице личные данные и не переводите деньги. Проверяйте кредитные предложения только через официальные каналы BAAC; если данные уже отправлены или возник ущерб, немедленно свяжитесь с AOC 1441.",
-        "en": "Do not share personal data with the page or transfer money. Verify loan offers only through official BAAC channels; if you already shared data or suffered harm, contact AOC 1441 immediately.",
-        "th": "อย่าให้ข้อมูลส่วนตัวหรือโอนเงินแก่เพจดังกล่าว ตรวจสอบข้อเสนอสินเชื่อผ่านช่องทางทางการของ ธ.ก.ส. เท่านั้น หากให้ข้อมูลไปแล้วหรือเกิดความเสียหาย ให้ติดต่อ AOC 1441 ทันที"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/personal-loan-2/"
-      ],
-      "verifiedAt": "2026-12-11"
     }
   ],
-  "selection": "Reviewed 2026-12-22 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all published on the previous Bangkok calendar date, 21 December. Public engagement metrics were not comparable across publishers: Pattaya Mail displayed 1,953 and 0 on the Soi 6 report versus 1,061 and 0 on the tunnel-safety report, but the readable pages did not label the controls; the official soil-verification page displayed an unlabeled 20; NASA and TMD exposed no public totals. Selection therefore relied on freshness, official or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new official anti-scam warning dated 21 December was added for contacts impersonating Thailand’s Department of Lands, and the oldest 1 December investigation card was removed to keep the 12-card active set. No Telegram sending."
+  "selection": "Reviewed 2026-12-25 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all sourced on the previous Bangkok calendar date, 24 December. Comparable cross-publisher engagement metrics were unavailable. Thailand.go.th showed same-site traffic and engagement rows, while Pattaya Mail displayed 1,660 and 0 on the parking report versus 1,065 and 0 on the traffic report; the readable pages did not consistently label all controls, and the UN and TMD pages exposed no public totals. Selection therefore relied on freshness, primary or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new Thai PBS Verify investigation dated 24 December was added about parcel-romance scammers demanding bogus delivery or customs fees, and the oldest active card was removed to keep the 12-card set. No Telegram sending."
 }
