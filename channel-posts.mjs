@@ -2835,6 +2835,144 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #69 · Лодочка и мост\n\nКамешек перегородил ручей, а Оки собрал маленький мост-направляющую. Бумажная лодочка снова отправилась в путь.\n\nВымышленная история с маскотом Оки; изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=oki_boat_bridge_069"
+},
+{
+  "id": "okok-glasses-case-20261228",
+  "approved": true,
+  "publishAt": "2026-12-28T09:00:00+07:00",
+  "expiresAt": "2026-12-28T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-glasses-case-20261228.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Куда убрать очки после пляжа\n\nПесчинку на линзе легко размазать футболкой и оставить царапину. Сначала смой песок пресной водой, затем убери капли чистой салфеткой для оптики. Для дороги пригодится жёсткий футляр, особенно если сумка забита под завязку.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=glasses_case_20261228"
+},
+{
+  "id": "okok-try-hat-20261228",
+  "approved": true,
+  "publishAt": "2026-12-28T14:00:00+07:00",
+  "expiresAt": "2026-12-28T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-try-hat-20261228.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Как попросить примерить шляпу\n\nCould I try this on, please?\nМожно это примерить?\n\nПокажи продавцу ту шляпу, которую хочешь примерить. Если рядом есть зеркало, посмотри, не закрывают ли поля обзор, когда поворачиваешь голову.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=try_hat_20261228",
+  "copyButtons": [
+    {
+      "label": "Попросить примерить",
+      "text": "Could I try this on, please?"
+    }
+  ]
+},
+{
+  "id": "okok-door-sound-20261228",
+  "approved": true,
+  "publishAt": "2026-12-28T19:30:00+07:00",
+  "expiresAt": "2026-12-28T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-door-sound-20261228.jpg",
+  "topics": ["Советы", "Безопасность"],
+  "brandCTA": "share",
+  "text": "Послушай номер с закрытой дверью\n\nЕсли тебе показывают номер перед заселением, закрой дверь и на минуту прислушайся у кровати. Лифт, лестница и разговоры в коридоре слышны по-разному. Если что-то мешает уже сейчас, спроси о другом номере, пока вещи ещё в чемодане.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=door_sound_20261228"
+},
+{
+  "id": "okok-oki-comic-070-perspective-20261228",
+  "approved": true,
+  "publishAt": "2026-12-28T20:30:00+07:00",
+  "expiresAt": "2026-12-28T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-070-perspective-20261228.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #70 · Огромная ложка\n\nОки снял обед, и ложка на снимке оказалась больше тарелки. Пришлось познакомить её с миской поближе.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=070_perspective_20261228"
+},
+{
+  "id": "okok-saved-shortlist-20261229",
+  "approved": true,
+  "publishAt": "2026-12-29T09:00:00+07:00",
+  "expiresAt": "2026-12-29T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-saved-shortlist-20261229.jpg",
+  "topics": ["Карты", "Маршруты", "Советы"],
+  "brandCTA": "share",
+  "text": "Две точки на прогулку\n\nВ карточках двух мест на карте OK-OK нажми «☆ Сохранить». На карте переключись на фильтр «★ Избранное» и посмотри, какие точки удобно совместить за одну прогулку. Список хранится в этом браузере.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=saved_shortlist_20261229"
+},
+{
+  "id": "okok-extra-bowl-20261229",
+  "approved": true,
+  "publishAt": "2026-12-29T14:00:00+07:00",
+  "expiresAt": "2026-12-29T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-extra-bowl-20261229.jpg",
+  "topics": ["Фразы", "Английский", "Ресторан"],
+  "brandCTA": "share",
+  "text": "Если к общему блюду нужна ещё одна миска\n\nCould we have an extra bowl, please?\nМожно нам ещё одну миску, пожалуйста?\n\nФраза пригодится, когда суп принесли в одной большой миске и вы хотите разлить его по порциям. Покажи жестом, что нужна пустая посуда.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=extra_bowl_20261229",
+  "copyButtons": [
+    {
+      "label": "Попросить ещё одну миску",
+      "text": "Could we have an extra bowl, please?"
+    }
+  ]
+},
+{
+  "id": "okok-gift-size-20261229",
+  "approved": true,
+  "publishAt": "2026-12-29T19:30:00+07:00",
+  "expiresAt": "2026-12-29T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-gift-size-20261229.jpg",
+  "topics": ["Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Корзинка, которая займёт полчемодана\n\nПеред покупкой объёмного сувенира измерь его в самом широком месте, вместе с ручкой и выступами. Сравни с местом, которое реально осталось в багаже. Если корзина вложится в другую вещь без усилия, пространство внутри тоже пригодится.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=gift_size_20261229"
+},
+{
+  "id": "okok-oki-comic-071-squeaky-wheel-20261229",
+  "approved": true,
+  "publishAt": "2026-12-29T20:30:00+07:00",
+  "expiresAt": "2026-12-29T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-071-squeaky-wheel-20261229.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #71 · Чемодан с голосом\n\nКолесо чемодана скрипнуло, и птица на набережной тут же ответила. Оки остановился послушать, чем кончится разговор.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=071_squeaky_wheel_20261229"
+},
+{
+  "id": "okok-photo-horizon-20261230",
+  "approved": true,
+  "publishAt": "2026-12-30T09:00:00+07:00",
+  "expiresAt": "2026-12-30T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-photo-horizon-20261230.jpg",
+  "topics": ["Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Море на фото чуть накренилось\n\nВключи сетку в камере и совмести линию моря с горизонтальной линией на экране. Выбери место, где можно спокойно остановиться, и оставь чуть больше пространства по краям кадра. Потом будет из чего обрезать.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=photo_horizon_20261230"
+},
+{
+  "id": "okok-seat-taken-20261230",
+  "approved": true,
+  "publishAt": "2026-12-30T14:00:00+07:00",
+  "expiresAt": "2026-12-30T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-seat-taken-20261230.jpg",
+  "topics": ["Фразы", "Английский", "Советы"],
+  "brandCTA": "share",
+  "text": "Свободно ли место рядом?\n\nIs this seat taken?\nЭто место занято?\n\nФраза подходит для зала ожидания или общего стола. В вагоне с нумерацией мест сначала сверь место с билетом.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=seat_taken_20261230",
+  "copyButtons": [
+    {
+      "label": "Спросить, занято ли место",
+      "text": "Is this seat taken?"
+    }
+  ]
+},
+{
+  "id": "okok-fold-shopping-bag-20261230",
+  "approved": true,
+  "publishAt": "2026-12-30T19:30:00+07:00",
+  "expiresAt": "2026-12-30T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-fold-shopping-bag-20261230.jpg",
+  "topics": ["Советы", "Маршруты"],
+  "brandCTA": "share",
+  "text": "Сумка на случай незапланированной покупки\n\nЕсли складную сумку приходится искать на дне рюкзака уже у кассы, переложи её во внешний карман. После прогулки сверни её и верни туда же. Перед тем как положить туда банку или бутылку, проверь швы у ручек.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=fold_shopping_bag_20261230"
+},
+{
+  "id": "okok-oki-comic-072-ice-water-20261230",
+  "approved": true,
+  "publishAt": "2026-12-30T20:30:00+07:00",
+  "expiresAt": "2026-12-30T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-072-ice-water-20261230.jpg",
+  "topics": ["Оки", "Комиксы"],
+  "brandCTA": "share",
+  "text": "Приключения Оки #72 · Ледяная башня\n\nОки построил изо льда башню над стаканом. Пока он решал, сколько будет этажей, башня сама пополнила напиток.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=072_ice_water_20261230"
 }
 ];
 

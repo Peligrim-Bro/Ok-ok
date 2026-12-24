@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-24",
   "decisions": [
     {
       "id": "hosting",
@@ -140,7 +140,7 @@
       "tags": [
         "channel"
       ],
-      "next": "21 Dec lightweight check found four complete days through 24 Dec. Twelve reviewed entries and distinct media now prepare only 25–27 Dec: nine ordinary posts and Oki comics #67–69. Require ready:true offline audit, unchanged 33 MB gate, queue/payment tests, full browser suite and three Lighthouse audits in one PR; merge only green and verify exact live commit. Runtime delivery remains unknown until the expected numeric chat_id and positive message_id are observed.",
+      "next": "24 Dec joint check found four complete days through 27 Dec. Nine ordinary entries and Oki #70–72 prepare the missing 28–30 Dec slots. Run offline audit and release gates, verify the live commit, and confirm delivery separately when receipts become available.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
@@ -162,7 +162,8 @@
         "docs/CHANNEL_BUFFER_20261212.md",
         "docs/CHANNEL_BUFFER_20261215.md",
         "docs/CHANNEL_BUFFER_20261218.md",
-        "docs/CHANNEL_BUFFER_20261221.md"
+        "docs/CHANNEL_BUFFER_20261221.md",
+        "docs/CHANNEL_BUFFER_20261224.md"
       ]
     },
     {
