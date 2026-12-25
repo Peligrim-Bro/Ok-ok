@@ -1,94 +1,117 @@
 {
-  "verifiedAt": "2026-12-25",
+  "verifiedAt": "2026-12-26",
   "news": [
     {
       "category": "world",
-      "when": "24.12 · Мир",
-      "href": "https://www.un.org/en/observances/international-day-against-cybercrime",
-      "publishedAt": "2026-12-24",
-      "ru": "24 декабря ООН отметила Международный день борьбы с киберпреступностью. Организация напомнила о Конвенции ООН против киберпреступности как общей основе для международного сотрудничества, обмена электронными доказательствами и защиты людей в цифровой среде.",
-      "en": "On 24 December, the UN marked the International Day against Cybercrime. It highlighted the UN Convention against Cybercrime as a shared framework for international cooperation, electronic evidence exchange and protecting people online.",
-      "th": "วันที่ 24 ธันวาคม สหประชาชาติจัดวันต่อต้านอาชญากรรมไซเบอร์สากล พร้อมย้ำบทบาทของอนุสัญญาสหประชาชาติว่าด้วยอาชญากรรมไซเบอร์ในฐานะกรอบร่วมสำหรับความร่วมมือระหว่างประเทศ การแลกเปลี่ยนพยานหลักฐานอิเล็กทรอนิกส์ และการคุ้มครองผู้คนในโลกดิจิทัล",
+      "when": "25.12 · Мир",
+      "href": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+      "publishedAt": "2026-12-25",
+      "ru": "NASA показало область звездообразования S106, напоминающую «снежного ангела». В центре находится молодая горячая звезда IRS4 примерно в 20 раз массивнее Солнца; её ультрафиолетовое излучение ионизирует окружающий газ и формирует видимые «крылья» туманности.",
+      "en": "NASA featured the S106 star-forming region, whose shape resembles a “celestial snow angel.” At its centre is the young hot star IRS4, about 20 times the Sun’s mass; its ultraviolet radiation ionizes surrounding gas and shapes the nebula’s visible “wings.”",
+      "th": "NASA เผยภาพบริเวณก่อกำเนิดดาว S106 ซึ่งมีรูปร่างคล้าย “นางฟ้าหิมะบนท้องฟ้า” ตรงกลางมีดาวฤกษ์อายุน้อยและร้อนชื่อ IRS4 ซึ่งมีมวลราว 20 เท่าของดวงอาทิตย์ รังสีอัลตราไวโอเลตจากดาวทำให้ก๊าซรอบข้างแตกตัวเป็นไอออนและก่อรูปเป็น “ปีก” ของเนบิวลา",
       "sources": [
-        "https://www.un.org/en/observances/international-day-against-cybercrime"
+        "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-25T06:38:00+07:00",
-        "sourceUrl": "https://www.un.org/en/observances/international-day-against-cybercrime",
-        "summary": "The official UN observance page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on current global public-safety relevance; no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-26T06:31:00+07:00",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+        "summary": "The official NASA page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on a current official science feature; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "24.12 · Таиланд",
-      "href": "https://www.thailand.go.th/issue-focus-detail/thailand-clarifies-non-b-visas-do-not-replace-work-permits-for-foreign-influencers",
-      "publishedAt": "2026-12-24",
-      "ru": "Правительство Таиланда уточнило: виза Non-Immigrant B сама по себе не разрешает иностранцу работать. Оплачиваемые съёмки, эфиры и продвижение товаров могут считаться работой, поэтому иностранным инфлюенсерам нужно получить разрешение до начала такой деятельности.",
-      "en": "Thailand’s government clarified that a Non-Immigrant B visa alone does not authorize a foreign national to work. Paid filming, livestreaming and product promotion may count as employment, so foreign influencers need a work permit before starting such activity.",
-      "th": "รัฐบาลไทยชี้แจงว่า วีซ่า Non-Immigrant B เพียงอย่างเดียวไม่ได้อนุญาตให้ชาวต่างชาติทำงาน การถ่ายทำ ไลฟ์สด หรือโปรโมตสินค้าโดยได้รับค่าตอบแทนอาจเข้าข่ายการทำงาน ดังนั้นอินฟลูเอนเซอร์ต่างชาติต้องมีใบอนุญาตทำงานก่อนเริ่มกิจกรรมดังกล่าว",
+      "when": "25.12 · Таиланд",
+      "href": "https://www.thailand.go.th/issue-focus-detail/suvarnabhumi-airport-welcomes-festive-travelers-with-2000-teddy-bears",
+      "publishedAt": "2026-12-25",
+      "ru": "Аэропорт Суварнабхуми провёл 24–25 декабря праздничную встречу международных пассажиров: детям и семьям на прибывающих рейсах случайным образом раздали 2 000 плюшевых медведей. Для вылетающих пассажиров организовали парады и праздничную зону у 14-метровой ёлки.",
+      "en": "Suvarnabhumi Airport held a festive welcome for international travellers on 24–25 December, randomly distributing 2,000 teddy bears to arriving passengers, especially children and families. Departing travellers were offered parades and a festive area around a 14-metre Christmas tree.",
+      "th": "ท่าอากาศยานสุวรรณภูมิจัดกิจกรรมต้อนรับผู้โดยสารระหว่างประเทศช่วงวันที่ 24–25 ธันวาคม โดยสุ่มมอบตุ๊กตาหมี 2,000 ตัวแก่ผู้โดยสารขาเข้า โดยเฉพาะเด็กและครอบครัว ส่วนผู้โดยสารขาออกมีขบวนพาเหรดและพื้นที่เทศกาลรอบต้นคริสต์มาสสูง 14 เมตร",
       "sources": [
-        "https://www.thailand.go.th/issue-focus-detail/thailand-clarifies-non-b-visas-do-not-replace-work-permits-for-foreign-influencers"
+        "https://www.thailand.go.th/issue-focus-detail/suvarnabhumi-airport-welcomes-festive-travelers-with-2000-teddy-bears"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-25T06:38:00+07:00",
-        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/thailand-clarifies-non-b-visas-do-not-replace-work-permits-for-foreign-influencers",
-        "summary": "The official article displayed 354 in its traffic row and 0 in the adjacent engagement field at observation time; the homepage showed 1.4K, 0 and 0 for the same item versus 240, 0 and 0 for another 24 December item. Labels and caching were not fully consistent, so these are same-site signals only and do not establish a national popularity rank."
+        "observedAt": "2026-12-26T06:31:00+07:00",
+        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/suvarnabhumi-airport-welcomes-festive-travelers-with-2000-teddy-bears",
+        "summary": "The official government item exposed no reliably readable public view, comment or share totals during observation. It was selected for current nationwide gateway and holiday-travel relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "24.12 · Таиланд",
+      "when": "25.12 · Таиланд",
       "href": "https://www.tmd.go.th/en/forecast/sevenday",
-      "publishedAt": "2026-12-24",
-      "ru": "Метеорологический департамент Таиланда прогнозирует потепление на 2–4 °C и утренний туман на севере страны 24–25 декабря, а с 26 декабря — новое похолодание и сильный ветер. Водителей просят учитывать плохую видимость; малым судам в Сиамском заливе рекомендуют оставаться у берега 26–30 декабря.",
-      "en": "Thailand’s Meteorological Department forecasts a 2–4°C rise and morning fog in the upper country on 24–25 December, followed by another temperature drop and strong winds from 26 December. Drivers should allow for poor visibility, while small boats in the Gulf should remain ashore from 26–30 December.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่า วันที่ 24–25 ธันวาคม ภาคเหนือของประเทศจะอุ่นขึ้น 2–4 องศาเซลเซียสและมีหมอกตอนเช้า ก่อนอุณหภูมิจะลดลงอีกครั้งพร้อมลมแรงตั้งแต่วันที่ 26 ธันวาคม ผู้ขับขี่ควรระวังทัศนวิสัยต่ำ และเรือเล็กในอ่าวไทยควรงดออกจากฝั่งช่วงวันที่ 26–30 ธันวาคม",
+      "publishedAt": "2026-12-25",
+      "ru": "Метеодепартамент Таиланда предупреждает о похолодании и сильном ветре 26–29 декабря: на северо-востоке температура может снизиться на 4–8 °C, в остальных верхних регионах — на 3–6 °C. В Сиамском заливе ожидаются волны 2–4 метра, малым судам рекомендовано оставаться у берега.",
+      "en": "Thailand’s Meteorological Department warns of cooler weather and strong winds from 26–29 December, with temperatures forecast to fall by 4–8°C in the Northeast and 3–6°C across the rest of upper Thailand. Gulf waves may reach 2–4 metres, and small boats should remain ashore.",
+      "th": "กรมอุตุนิยมวิทยาเตือนว่า ช่วงวันที่ 26–29 ธันวาคม อากาศจะเย็นลงและมีลมแรง โดยภาคตะวันออกเฉียงเหนืออุณหภูมิอาจลดลง 4–8 องศาเซลเซียส ส่วนพื้นที่อื่นของประเทศไทยตอนบนลดลง 3–6 องศา คลื่นในอ่าวไทยสูง 2–4 เมตร และเรือเล็กควรงดออกจากฝั่ง",
       "sources": [
         "https://www.tmd.go.th/en/forecast/sevenday"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-25T06:38:00+07:00",
+        "observedAt": "2026-12-26T06:31:00+07:00",
         "sourceUrl": "https://www.tmd.go.th/en/forecast/sevenday",
-        "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide transport and marine-safety relevance; no national popularity rank is claimed."
+        "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide transport, coastal and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "24.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-reviews-parking-rules-and-street-vending-to-improve-public-order-575741",
-      "publishedAt": "2026-12-24",
-      "ru": "Мэрия Паттайи пересматривает правила парковки, уличной торговли и использования общественных пространств, включая Walking Street, Южную Паттайю и Наклуа. Среди обсуждаемых мер — парковка по чётным и нечётным дням, закреплённые торговые зоны и ограниченная ротация продавцов.",
-      "en": "Pattaya City is reviewing parking, street-vending and public-space rules covering Walking Street, South Pattaya and Naklua. Measures under discussion include alternate-day parking, designated vending areas and a capped rotation system for vendors.",
-      "th": "เมืองพัทยากำลังทบทวนกฎการจอดรถ การค้าบนทางสาธารณะ และการใช้พื้นที่สาธารณะในบริเวณวอล์กกิ้งสตรีท พัทยาใต้ และนาเกลือ มาตรการที่หารือรวมถึงการจอดรถสลับวัน จุดค้าขายที่กำหนด และระบบหมุนเวียนผู้ค้าโดยจำกัดจำนวน",
+      "when": "25.12 · Паттайя",
+      "href": "https://thepattayanews.com/2026/12/25/pattayas-walking-street-comes-alive-on-christmas-eve-as-tourists-celebrate/",
+      "publishedAt": "2026-12-25",
+      "ru": "Вечером 24 декабря Walking Street и соседние районы Южной Паттайи были заполнены туристами: особенно оживлённо работали рестораны и развлекательные заведения. Для поддержания порядка и безопасности жителей и гостей в районе дежурили полицейские.",
+      "en": "On the evening of 24 December, Walking Street and nearby areas of South Pattaya drew large numbers of visitors, with restaurants and entertainment venues particularly busy. Police were deployed to support public order and the safety of residents and tourists.",
+      "th": "ช่วงค่ำวันที่ 24 ธันวาคม วอล์กกิ้งสตรีทและพื้นที่ใกล้เคียงในพัทยาใต้มีนักท่องเที่ยวจำนวนมาก ร้านอาหารและสถานบันเทิงคึกคักเป็นพิเศษ ขณะที่ตำรวจเข้าประจำพื้นที่เพื่อดูแลความสงบและความปลอดภัยของประชาชนกับผู้มาเยือน",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-reviews-parking-rules-and-street-vending-to-improve-public-order-575741"
+        "https://thepattayanews.com/2026/12/25/pattayas-walking-street-comes-alive-on-christmas-eve-as-tourists-celebrate/"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-25T06:38:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-reviews-parking-rules-and-street-vending-to-improve-public-order-575741",
-        "summary": "Pattaya Mail displayed 1,660 and a linked 0 beside the article at observation time, versus 1,065 and 0 on the selected traffic report. The readable page did not label both controls, so the comparison is a same-publisher signal only and no citywide popularity rank is claimed."
+        "observedAt": "2026-12-26T06:31:00+07:00",
+        "sourceUrl": "https://thepattayanews.com/2026/12/25/pattayas-walking-street-comes-alive-on-christmas-eve-as-tourists-celebrate/",
+        "summary": "The dated local report exposed no accessible public view, comment or share totals during observation. Selection rests on fresh direct reporting about a major Pattaya visitor district; no citywide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "24.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/sea-sand-islands-and-countdown-send-holidaymakers-into-pattaya-traffic-gridlock-575738",
-      "publishedAt": "2026-12-24",
-      "ru": "Наплыв отдыхающих перед новогодними мероприятиями заметно замедлил движение в Паттайе: особенно загружены Beach Road и подъезды к набережной. Водителям советуют закладывать дополнительное время, заранее выбирать маршрут и парковку у популярных площадок.",
-      "en": "Holiday arrivals ahead of Pattaya’s New Year events have slowed traffic, especially on Beach Road and approaches to the waterfront. Drivers are advised to allow extra time and plan their routes and parking before reaching the busiest venues.",
-      "th": "นักท่องเที่ยวที่เดินทางเข้าพัทยาก่อนกิจกรรมปีใหม่ทำให้การจราจรชะลอตัว โดยเฉพาะถนนเลียบชายหาดและเส้นทางเข้าสู่พื้นที่ริมน้ำ ผู้ขับขี่ควรเผื่อเวลา วางแผนเส้นทาง และเลือกที่จอดรถล่วงหน้าก่อนเข้าพื้นที่จัดงานที่หนาแน่น",
+      "when": "25.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/thailands-proposed-450-baht-tourist-fee-compared-with-global-charges-575958",
+      "publishedAt": "2026-12-25",
+      "ru": "Для туристического рынка Паттайи важен проект въездного сбора 450 батов с иностранных гостей, прибывающих самолётом. Сухопутный и морской въезд на первом этапе планируют освободить; сбор ещё не взимается и должен вступить в силу только после публикации правил и переходного периода.",
+      "en": "A proposed 450-baht entry fee for foreign visitors arriving by air is relevant to Pattaya’s tourism market. Land and sea arrivals would initially be exempt; the fee is not yet being collected and would take effect only after the rules are published and the transition period ends.",
+      "th": "ข้อเสนอเก็บค่าธรรมเนียมเข้าเมือง 450 บาทจากนักท่องเที่ยวต่างชาติที่เดินทางเข้าทางอากาศมีผลโดยตรงต่อตลาดท่องเที่ยวพัทยา ระยะแรกผู้เดินทางทางบกและทางทะเลจะได้รับการยกเว้น ปัจจุบันยังไม่มีการจัดเก็บ และจะมีผลหลังประกาศกฎพร้อมพ้นช่วงเปลี่ยนผ่านเท่านั้น",
       "sources": [
-        "https://www.pattayamail.com/news/sea-sand-islands-and-countdown-send-holidaymakers-into-pattaya-traffic-gridlock-575738"
+        "https://www.pattayamail.com/latestnews/news/thailands-proposed-450-baht-tourist-fee-compared-with-global-charges-575958"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-25T06:38:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/sea-sand-islands-and-countdown-send-holidaymakers-into-pattaya-traffic-gridlock-575738",
-        "summary": "Pattaya Mail displayed 1,065 and a linked 0 beside the article at observation time, versus 1,660 and 0 on the selected parking and vending report. The readable page did not label both controls, so the comparison is a same-publisher signal only and no citywide popularity rank is claimed."
+        "observedAt": "2026-12-26T06:31:00+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/thailands-proposed-450-baht-tourist-fee-compared-with-global-charges-575958",
+        "summary": "Pattaya Mail displayed 3,349 and a linked 0 beside the report at observation time. The readable page did not label both controls, so the figures are treated only as same-page audience signals; no citywide popularity rank is claimed."
       }
     }
   ],
   "scams": [
+    {
+      "id": "romance-fake-gold-trading-site-thailand-2026-12",
+      "title": {
+        "ru": "Онлайн-роман и фальшивая торговля золотом",
+        "en": "Romance scam linked to a fake gold-trading site",
+        "th": "โรแมนซ์สแกมพาเข้เว็บซื้อขายทองปลอม"
+      },
+      "text": {
+        "ru": "25 декабря Thai PBS Verify описал гибридную схему: онлайн-знакомый предлагает «помочь» торговать золотом через сайт, похожий на банковский, сначала показывает прибыль на своём счёте, а затем убеждает открыть собственный и внести деньги. Признаки подделки — неофициальный домен, переводы на счёт физлица, несоответствия в платёжных документах и давление по времени.",
+        "en": "On 25 December, Thai PBS Verify described a hybrid scam in which an online romantic contact asks the target to “help” trade gold through a bank-like website, first displays profits on their own account, and then pushes the target to open an account and deposit money. Warning signs include an unofficial domain, transfers to an individual, inconsistent payment documents and time pressure.",
+        "th": "วันที่ 25 ธันวาคม Thai PBS Verify รายงานกลโกงแบบผสมที่คนรู้จักเชิงชู้สาวออนไลน์ชวน “ช่วย” ซื้อขายทองผ่านเว็บไซต์เลียนแบบธนาคาร โดยให้เห็นกำไรในบัญชีของเขาก่อน แล้วจึงกดดันให้เปิดบัญชีและฝากเงินเอง สัญญาณเตือนคือโดเมนไม่เป็นทางการ การโอนเข้าบัญชีบุคคล เอกสารชำระเงินไม่ตรงกัน และการเร่งรัดเวลา"
+      },
+      "do": {
+        "ru": "Не регистрируйтесь по присланной ссылке и не переводите деньги. Найдите официальный номер банка самостоятельно, проверьте услугу и домен, а инвестиционного оператора — через SEC Thailand. Если перевод уже сделан, немедленно свяжитесь с банком и AOC 1441, сохраните переписку и не платите «комиссию за разблокировку вывода».",
+        "en": "Do not register through the supplied link or transfer money. Find the bank’s official number independently, verify the service and domain, and check the investment operator through Thailand’s SEC. If you already paid, contact your bank and AOC 1441 immediately, preserve the conversation and never pay an “unlock withdrawal” fee.",
+        "th": "อย่าลงทะเบียนผ่านลิงก์ที่ส่งมาและอย่าโอนเงิน ให้ค้นหาหมายเลขทางการของธนาคารด้วยตนเอง ตรวจสอบบริการกับโดเมน และตรวจผู้ให้บริการลงทุนผ่าน ก.ล.ต. หากโอนเงินแล้ว ให้ติดต่อธนาคารและ AOC 1441 ทันที เก็บบทสนทนาไว้ และอย่าจ่าย “ค่าปลดล็อกถอนเงิน”"
+      },
+      "status": "reported-investigation",
+      "sources": [
+        "https://www.thaipbs.or.th/verify/en/article/content/19839"
+      ],
+      "verifiedAt": "2026-12-25"
+    },
     {
       "id": "parcel-romance-gift-fee-thailand-2026-12",
       "title": {
@@ -341,30 +364,7 @@
         "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/fake-glo-lottery-page/"
       ],
       "verifiedAt": "2026-12-13"
-    },
-    {
-      "id": "fake-mea-meter-letter-thailand-2026-12",
-      "title": {
-        "ru": "Поддельное письмо MEA о замене счётчика",
-        "en": "Fake MEA meter-replacement letter",
-        "th": "หนังสือปลอมแอบอ้าง กฟน. เรื่องเปลี่ยนมิเตอร์"
-      },
-      "text": {
-        "ru": "12 декабря Центр противодействия фейковым новостям сообщил о поддельном письме, которое обещает замену электросчётчика и права по несуществующей программе. Metropolitan Electricity Authority подтвердила, что не рассылает такие уведомления или сертификаты.",
-        "en": "On 12 December, Thailand’s Anti-Fake News Center warned about a fake letter promising an electricity-meter replacement and rights under a nonexistent programme. The Metropolitan Electricity Authority confirmed that it does not send such notices or certificates.",
-        "th": "วันที่ 12 ธันวาคม ศูนย์ต่อต้านข่าวปลอมเตือนหนังสือปลอมที่อ้างการเปลี่ยนมิเตอร์ไฟฟ้าและสิทธิประกันโครงการ โดยการไฟฟ้านครหลวงยืนยันว่าไม่มีนโยบายส่งหนังสือแจ้งหรือเอกสารรับรองลักษณะดังกล่าว"
-      },
-      "do": {
-        "ru": "Не переходите по ссылкам и не сканируйте QR-коды из такого письма, не раскрывайте личные или финансовые данные. Проверяйте уведомления напрямую через официальный сайт MEA или круглосуточный контактный центр 1130.",
-        "en": "Do not open links or scan QR codes in such a letter, and do not disclose personal or financial data. Verify notices directly through MEA’s official website or its 24-hour contact centre at 1130.",
-        "th": "อย่ากดลิงก์หรือสแกน QR Code ในหนังสือลักษณะนี้ และอย่าเปิดเผยข้อมูลส่วนบุคคลหรือข้อมูลทางการเงิน ให้ตรวจสอบผ่านเว็บไซต์ทางการของ MEA หรือ MEA Call Center 1130 ตลอด 24 ชั่วโมง"
-      },
-      "status": "official-warning",
-      "sources": [
-        "https://www.antifakenewscenter.com/%E0%B8%AD%E0%B8%B2%E0%B8%8A%E0%B8%8D%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%AD%E0%B8%99%E0%B9%84%E0%B8%A5%E0%B8%99%E0%B9%8C/mea-document/"
-      ],
-      "verifiedAt": "2026-12-12"
     }
   ],
-  "selection": "Reviewed 2026-12-25 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all sourced on the previous Bangkok calendar date, 24 December. Comparable cross-publisher engagement metrics were unavailable. Thailand.go.th showed same-site traffic and engagement rows, while Pattaya Mail displayed 1,660 and 0 on the parking report versus 1,065 and 0 on the traffic report; the readable pages did not consistently label all controls, and the UN and TMD pages exposed no public totals. Selection therefore relied on freshness, primary or direct local sourcing and public relevance; no global, national or citywide popularity rank is claimed. One new Thai PBS Verify investigation dated 24 December was added about parcel-romance scammers demanding bogus delivery or customs fees, and the oldest active card was removed to keep the 12-card set. No Telegram sending."
+  "selection": "Reviewed 2026-12-26 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya-relevant stories, all sourced on the previous Bangkok calendar date, 25 December. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 3,349 and a linked 0 on the tourist-fee report, but the readable page did not label both controls; NASA, TMD, Thailand.go.th and The Pattaya News exposed no reliable comparable totals. Selection therefore relied on freshness, official or direct local sourcing and practical relevance; no global, national or citywide popularity rank is claimed. One new Thai PBS Verify investigation dated 25 December was added about a romance contact directing targets to a fake gold-trading site, and the oldest active card was removed to keep the 12-card set. No Telegram sending."
 }
