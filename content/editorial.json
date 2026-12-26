@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-27",
   "news": [
     {
       "category": "world",
-      "when": "25.12 · Мир",
-      "href": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "publishedAt": "2026-12-25",
-      "ru": "NASA показало область звездообразования S106, напоминающую «снежного ангела». В центре находится молодая горячая звезда IRS4 примерно в 20 раз массивнее Солнца; её ультрафиолетовое излучение ионизирует окружающий газ и формирует видимые «крылья» туманности.",
-      "en": "NASA featured the S106 star-forming region, whose shape resembles a “celestial snow angel.” At its centre is the young hot star IRS4, about 20 times the Sun’s mass; its ultraviolet radiation ionizes surrounding gas and shapes the nebula’s visible “wings.”",
-      "th": "NASA เผยภาพบริเวณก่อกำเนิดดาว S106 ซึ่งมีรูปร่างคล้าย “นางฟ้าหิมะบนท้องฟ้า” ตรงกลางมีดาวฤกษ์อายุน้อยและร้อนชื่อ IRS4 ซึ่งมีมวลราว 20 เท่าของดวงอาทิตย์ รังสีอัลตราไวโอเลตจากดาวทำให้ก๊าซรอบข้างแตกตัวเป็นไอออนและก่อรูปเป็น “ปีก” ของเนบิวลา",
+      "when": "26.12 · Мир",
+      "href": "https://apod.nasa.gov/apod/ap261226.html",
+      "publishedAt": "2026-12-26",
+      "ru": "NASA посвятило астрономический снимок дня картине Жана-Франсуа Милле «Звёздная ночь». На пейзаже около 1850 года видны метеоры, Сириус и созвездие Ориона; работа появилась вдали от городского освещения Парижа.",
+      "en": "NASA’s Astronomy Picture of the Day featured Jean-François Millet’s “Starry Night.” The circa-1850 landscape shows meteors, Sirius and Orion, painted far from the urban glow of Paris.",
+      "th": "ภาพดาราศาสตร์ประจำวันของ NASA นำเสนอภาพวาด “Starry Night” ของฌ็อง-ฟร็องซัว มีแล ซึ่งสร้างราวปี 1850 ภายในภาพมีดาวตก ดาวซิริอุส และกลุ่มดาวนายพราน โดยวาดขึ้นไกลจากแสงสว่างของกรุงปารีส",
       "sources": [
-        "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+        "https://apod.nasa.gov/apod/ap261226.html"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-26T06:31:00+07:00",
-        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-        "summary": "The official NASA page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on a current official science feature; no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-27T06:39:06+07:00",
+        "sourceUrl": "https://science.nasa.gov/apod/",
+        "summary": "The official NASA APOD page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on a fresh official daily science feature; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "25.12 · Таиланд",
-      "href": "https://www.thailand.go.th/issue-focus-detail/suvarnabhumi-airport-welcomes-festive-travelers-with-2000-teddy-bears",
-      "publishedAt": "2026-12-25",
-      "ru": "Аэропорт Суварнабхуми провёл 24–25 декабря праздничную встречу международных пассажиров: детям и семьям на прибывающих рейсах случайным образом раздали 2 000 плюшевых медведей. Для вылетающих пассажиров организовали парады и праздничную зону у 14-метровой ёлки.",
-      "en": "Suvarnabhumi Airport held a festive welcome for international travellers on 24–25 December, randomly distributing 2,000 teddy bears to arriving passengers, especially children and families. Departing travellers were offered parades and a festive area around a 14-metre Christmas tree.",
-      "th": "ท่าอากาศยานสุวรรณภูมิจัดกิจกรรมต้อนรับผู้โดยสารระหว่างประเทศช่วงวันที่ 24–25 ธันวาคม โดยสุ่มมอบตุ๊กตาหมี 2,000 ตัวแก่ผู้โดยสารขาเข้า โดยเฉพาะเด็กและครอบครัว ส่วนผู้โดยสารขาออกมีขบวนพาเหรดและพื้นที่เทศกาลรอบต้นคริสต์มาสสูง 14 เมตร",
+      "when": "26.12 · Таиланд",
+      "href": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-26_12_eng_1.pdf",
+      "publishedAt": "2026-12-26",
+      "ru": "Метеодепартамент Таиланда сообщил о сильном похолодании и ветре: на северо-востоке температура снизится на 3–5 °C, в других верхних регионах — на 2–4 °C. В Сиамском заливе ожидаются волны 2–4 метра, малым судам рекомендовано оставаться у берега до 29 декабря.",
+      "en": "Thailand’s Meteorological Department forecast strong winds and a temperature drop of 3–5°C in the Northeast and 2–4°C across the rest of upper Thailand. Gulf waves may reach 2–4 metres, and small boats should remain ashore through 29 December.",
+      "th": "กรมอุตุนิยมวิทยาคาดว่าอากาศจะเย็นลงและมีลมแรง โดยภาคตะวันออกเฉียงเหนืออุณหภูมิจะลดลง 3–5 องศาเซลเซียส ส่วนพื้นที่อื่นของไทยตอนบนลดลง 2–4 องศา คลื่นในอ่าวไทยสูง 2–4 เมตร และเรือเล็กควรงดออกจากฝั่งถึงวันที่ 29 ธันวาคม",
       "sources": [
-        "https://www.thailand.go.th/issue-focus-detail/suvarnabhumi-airport-welcomes-festive-travelers-with-2000-teddy-bears"
+        "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-26_12_eng_1.pdf"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-26T06:31:00+07:00",
-        "sourceUrl": "https://www.thailand.go.th/issue-focus-detail/suvarnabhumi-airport-welcomes-festive-travelers-with-2000-teddy-bears",
-        "summary": "The official government item exposed no reliably readable public view, comment or share totals during observation. It was selected for current nationwide gateway and holiday-travel relevance; no national popularity rank is claimed."
+        "observedAt": "2026-12-27T06:39:06+07:00",
+        "sourceUrl": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-26_12_eng_1.pdf",
+        "summary": "The official TMD bulletin exposed no public view, comment or share total. It was selected for nationwide weather, fire and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "25.12 · Таиланд",
-      "href": "https://www.tmd.go.th/en/forecast/sevenday",
-      "publishedAt": "2026-12-25",
-      "ru": "Метеодепартамент Таиланда предупреждает о похолодании и сильном ветре 26–29 декабря: на северо-востоке температура может снизиться на 4–8 °C, в остальных верхних регионах — на 3–6 °C. В Сиамском заливе ожидаются волны 2–4 метра, малым судам рекомендовано оставаться у берега.",
-      "en": "Thailand’s Meteorological Department warns of cooler weather and strong winds from 26–29 December, with temperatures forecast to fall by 4–8°C in the Northeast and 3–6°C across the rest of upper Thailand. Gulf waves may reach 2–4 metres, and small boats should remain ashore.",
-      "th": "กรมอุตุนิยมวิทยาเตือนว่า ช่วงวันที่ 26–29 ธันวาคม อากาศจะเย็นลงและมีลมแรง โดยภาคตะวันออกเฉียงเหนืออุณหภูมิอาจลดลง 4–8 องศาเซลเซียส ส่วนพื้นที่อื่นของประเทศไทยตอนบนลดลง 3–6 องศา คลื่นในอ่าวไทยสูง 2–4 เมตร และเรือเล็กควรงดออกจากฝั่ง",
+      "when": "26.12 · Таиланд",
+      "href": "https://www.pattayamail.com/thailandnews/thailand-sends-12-endangered-sarus-cranes-to-vietnam-for-conservation-program-576075",
+      "publishedAt": "2026-12-26",
+      "ru": "Таиланд передал Вьетнаму 12 редких восточных журавлей — шесть самцов и шесть самок — для программы разведения и восстановления популяции. Птицы доставлены из зоопарка Накхонратчасимы и находятся под ветеринарным наблюдением в национальном парке Чамчим.",
+      "en": "Thailand transferred 12 endangered Eastern Sarus Cranes, six males and six females, to Vietnam for conservation breeding and population recovery. The birds came from Nakhon Ratchasima Zoo and are under veterinary care at Tram Chim National Park.",
+      "th": "ไทยส่งมอบนกกระเรียนพันธุ์ไทยที่ใกล้สูญพันธุ์ 12 ตัว แบ่งเป็นเพศผู้ 6 ตัวและเพศเมีย 6 ตัว ให้เวียดนามเพื่อการเพาะขยายพันธุ์และฟื้นฟูประชากร นกมาจากสวนสัตว์นครราชสีมาและอยู่ภายใต้การดูแลของสัตวแพทย์ที่อุทยานแห่งชาติจ่ามจิม",
       "sources": [
-        "https://www.tmd.go.th/en/forecast/sevenday"
+        "https://www.pattayamail.com/thailandnews/thailand-sends-12-endangered-sarus-cranes-to-vietnam-for-conservation-program-576075"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-26T06:31:00+07:00",
-        "sourceUrl": "https://www.tmd.go.th/en/forecast/sevenday",
-        "summary": "The official TMD forecast exposed no public view, comment or share total. It was selected for nationwide transport, coastal and marine-safety relevance; no national popularity rank is claimed."
+        "observedAt": "2026-12-27T06:39:06+07:00",
+        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-sends-12-endangered-sarus-cranes-to-vietnam-for-conservation-program-576075",
+        "summary": "Pattaya Mail displayed 709 and a linked 0. On the readable page these controls were not both labelled, so they are treated only as same-site audience signals. The selected local pages displayed 1,827 and 1,505 respectively; no national popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "25.12 · Паттайя",
-      "href": "https://thepattayanews.com/2026/12/25/pattayas-walking-street-comes-alive-on-christmas-eve-as-tourists-celebrate/",
-      "publishedAt": "2026-12-25",
-      "ru": "Вечером 24 декабря Walking Street и соседние районы Южной Паттайи были заполнены туристами: особенно оживлённо работали рестораны и развлекательные заведения. Для поддержания порядка и безопасности жителей и гостей в районе дежурили полицейские.",
-      "en": "On the evening of 24 December, Walking Street and nearby areas of South Pattaya drew large numbers of visitors, with restaurants and entertainment venues particularly busy. Police were deployed to support public order and the safety of residents and tourists.",
-      "th": "ช่วงค่ำวันที่ 24 ธันวาคม วอล์กกิ้งสตรีทและพื้นที่ใกล้เคียงในพัทยาใต้มีนักท่องเที่ยวจำนวนมาก ร้านอาหารและสถานบันเทิงคึกคักเป็นพิเศษ ขณะที่ตำรวจเข้าประจำพื้นที่เพื่อดูแลความสงบและความปลอดภัยของประชาชนกับผู้มาเยือน",
+      "when": "26.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-mayor-inspects-free-public-toilets-at-busy-bali-hai-pier-576087",
+      "publishedAt": "2026-12-26",
+      "ru": "На пирсе Бали Хай открылись бесплатные общественные туалеты, работающие ежедневно с 06:00 до 20:00. Город также подготовил мобильные санитарные модули для мероприятий и дней с большим потоком посетителей.",
+      "en": "Free public toilets have opened at Bali Hai Pier and operate daily from 6am to 8pm. Pattaya City has also prepared mobile toilet units for events and periods of heavier visitor demand.",
+      "th": "เมืองพัทยาเปิดห้องน้ำสาธารณะฟรีที่ท่าเรือแหลมบาลีฮาย ให้บริการทุกวันเวลา 06.00–20.00 น. พร้อมเตรียมห้องน้ำเคลื่อนที่สำหรับงานกิจกรรมและช่วงที่มีผู้ใช้บริการจำนวนมาก",
       "sources": [
-        "https://thepattayanews.com/2026/12/25/pattayas-walking-street-comes-alive-on-christmas-eve-as-tourists-celebrate/"
+        "https://www.pattayamail.com/news/pattaya-mayor-inspects-free-public-toilets-at-busy-bali-hai-pier-576087"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-26T06:31:00+07:00",
-        "sourceUrl": "https://thepattayanews.com/2026/12/25/pattayas-walking-street-comes-alive-on-christmas-eve-as-tourists-celebrate/",
-        "summary": "The dated local report exposed no accessible public view, comment or share totals during observation. Selection rests on fresh direct reporting about a major Pattaya visitor district; no citywide popularity rank is claimed."
+        "observedAt": "2026-12-27T06:39:06+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-mayor-inspects-free-public-toilets-at-busy-bali-hai-pier-576087",
+        "summary": "Pattaya Mail displayed 1,827 and a linked 0, compared with 1,505 and a linked 0 on the selected Khao Talo report. The readable pages did not label both controls, so the figures are used only as same-site audience signals and do not establish a citywide popularity rank."
       }
     },
     {
       "category": "pattaya",
-      "when": "25.12 · Паттайя",
-      "href": "https://www.pattayamail.com/latestnews/news/thailands-proposed-450-baht-tourist-fee-compared-with-global-charges-575958",
-      "publishedAt": "2026-12-25",
-      "ru": "Для туристического рынка Паттайи важен проект въездного сбора 450 батов с иностранных гостей, прибывающих самолётом. Сухопутный и морской въезд на первом этапе планируют освободить; сбор ещё не взимается и должен вступить в силу только после публикации правил и переходного периода.",
-      "en": "A proposed 450-baht entry fee for foreign visitors arriving by air is relevant to Pattaya’s tourism market. Land and sea arrivals would initially be exempt; the fee is not yet being collected and would take effect only after the rules are published and the transition period ends.",
-      "th": "ข้อเสนอเก็บค่าธรรมเนียมเข้าเมือง 450 บาทจากนักท่องเที่ยวต่างชาติที่เดินทางเข้าทางอากาศมีผลโดยตรงต่อตลาดท่องเที่ยวพัทยา ระยะแรกผู้เดินทางทางบกและทางทะเลจะได้รับการยกเว้น ปัจจุบันยังไม่มีการจัดเก็บ และจะมีผลหลังประกาศกฎพร้อมพ้นช่วงเปลี่ยนผ่านเท่านั้น",
+      "when": "26.12 · Паттайя",
+      "href": "https://www.pattayamail.com/news/pattaya-reopens-khao-talo-railway-road-to-traffic-on-december-27-576017",
+      "publishedAt": "2026-12-26",
+      "ru": "Участок железнодорожной дороги у Кхао Тало открывается для движения 27 декабря после временного перекрытия ради монтажа крупных водоотводных труб. Работы продолжатся до конца января, поэтому водителей просят соблюдать знаки и осторожность.",
+      "en": "The railway road section near Khao Talo reopens to traffic on 27 December after a temporary closure for large drainage-pipe installation. Work will continue through January, so drivers are asked to follow signs and use caution.",
+      "th": "ถนนเลียบทางรถไฟบริเวณเขาตาโลเปิดให้สัญจรอีกครั้งวันที่ 27 ธันวาคม หลังปิดชั่วคราวเพื่อติดตั้งท่อระบายน้ำขนาดใหญ่ งานจะดำเนินต่อถึงสิ้นเดือนมกราคม ผู้ขับขี่จึงควรปฏิบัติตามป้ายและใช้ความระมัดระวัง",
       "sources": [
-        "https://www.pattayamail.com/latestnews/news/thailands-proposed-450-baht-tourist-fee-compared-with-global-charges-575958"
+        "https://www.pattayamail.com/news/pattaya-reopens-khao-talo-railway-road-to-traffic-on-december-27-576017"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-26T06:31:00+07:00",
-        "sourceUrl": "https://www.pattayamail.com/latestnews/news/thailands-proposed-450-baht-tourist-fee-compared-with-global-charges-575958",
-        "summary": "Pattaya Mail displayed 3,349 and a linked 0 beside the report at observation time. The readable page did not label both controls, so the figures are treated only as same-page audience signals; no citywide popularity rank is claimed."
+        "observedAt": "2026-12-27T06:39:06+07:00",
+        "sourceUrl": "https://www.pattayamail.com/news/pattaya-reopens-khao-talo-railway-road-to-traffic-on-december-27-576017",
+        "summary": "Pattaya Mail displayed 1,505 and a linked 0, compared with 1,827 and a linked 0 on the selected Bali Hai report. The readable pages did not label both controls, so the figures are used only as same-site audience signals and do not establish a citywide popularity rank."
       }
     }
   ],
@@ -366,5 +366,5 @@
       "verifiedAt": "2026-12-13"
     }
   ],
-  "selection": "Reviewed 2026-12-26 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya-relevant stories, all sourced on the previous Bangkok calendar date, 25 December. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 3,349 and a linked 0 on the tourist-fee report, but the readable page did not label both controls; NASA, TMD, Thailand.go.th and The Pattaya News exposed no reliable comparable totals. Selection therefore relied on freshness, official or direct local sourcing and practical relevance; no global, national or citywide popularity rank is claimed. One new Thai PBS Verify investigation dated 25 December was added about a romance contact directing targets to a fake gold-trading site, and the oldest active card was removed to keep the 12-card set. No Telegram sending."
+  "selection": "Reviewed 2026-12-27 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all sourced on the previous Bangkok calendar date, 26 December. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 1,827 and a linked 0 for the Bali Hai report, 1,505 and a linked 0 for Khao Talo, and 709 and a linked 0 for the crane report; the readable pages did not label both controls, so these are only same-site audience signals. NASA APOD and TMD exposed no reliable public totals. Selection therefore relied on freshness, official or directly attributed reporting and practical relevance; no global, national or citywide popularity rank is claimed. No new official or reliably corroborated Thailand/Pattaya scam warning dated 26–27 December was found in the single review batch, so all 12 active cards were retained without changing their dates. No Telegram sending."
 }
