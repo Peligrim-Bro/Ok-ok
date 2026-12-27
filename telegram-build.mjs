@@ -61,6 +61,13 @@ execFileSync(process.execPath,['--test','tests/ads-payments.test.mjs'],{stdio:'i
 await import('./scripts/apply-weather-server.mjs');
 await import('./scripts/apply-channel-server.mjs');
 execFileSync(process.execPath,['--test','tests/channel-publisher.test.mjs','tests/channel-presentation.test.mjs','tests/shared-content.test.mjs'],{stdio:'inherit'});
+// Owner-requested seasonal accent; inline to work with the existing offline page.
+{
+ const path='site/public/index.html';
+ const seasonal=readFileSync('assets/new-year-2027.js','utf8');
+ const html=readFileSync(path,'utf8');
+ if(!html.includes('id="new-year-2027"'))writeFileSync(path,html.replace('</body>','<script id="new-year-2027">'+seasonal+'</script></body>'));
+}
 // Validate the final output in native Workers Builds as well as GitHub Actions.
 await import('./scripts/verify-project.mjs');
 await import('./scripts/verify-quality.mjs');
