@@ -2973,6 +2973,184 @@ export const POSTS = [{
   "topics": ["Оки", "Комиксы"],
   "brandCTA": "share",
   "text": "Приключения Оки #72 · Ледяная башня\n\nОки построил изо льда башню над стаканом. Пока он решал, сколько будет этажей, башня сама пополнила напиток.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=072_ice_water_20261230"
+},
+{
+  "id": "okok-pin-20261231",
+  "approved": true,
+  "publishAt": "2026-12-31T09:00:00+07:00",
+  "expiresAt": "2026-12-31T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-pin-20261231.jpg",
+  "topics": [
+    "Карты",
+    "Маршруты",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Ссылка на место встречи\n\nОткрой карточку нужного места на карте OK‑OK и нажми «Поделиться точкой». В чате рядом со ссылкой напиши время и короткий ориентир: например, «у навеса справа». Особенно выручает, если вы пойдёте к одной точке с разных сторон.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=pin_20261231"
+},
+{
+  "id": "okok-small-cup-20261231",
+  "approved": true,
+  "publishAt": "2026-12-31T14:00:00+07:00",
+  "expiresAt": "2026-12-31T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-small-cup-20261231.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Как попросить чашку поменьше\n\nDo you have a smaller one?\nУ вас есть такая поменьше?\n\nПокажи чашку, которую держишь, или укажи на неё. Так продавцу сразу понятно, о какой форме или расцветке речь.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=small_cup_20261231",
+  "copyButtons": [
+    {
+      "label": "Уточнить размер",
+      "text": "Do you have a smaller one?"
+    }
+  ]
+},
+{
+  "id": "okok-keys-20261231",
+  "approved": true,
+  "publishAt": "2026-12-31T19:30:00+07:00",
+  "expiresAt": "2026-12-31T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-keys-20261231.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Оставь ключ на виду перед выездом\n\nЕсли ключ нужно вернуть на стойку, вечером положи его туда, мимо чего точно пройдёшь утром. Например, в блюдце у двери рядом с очками. Утром ключ окажется перед глазами, пока весь багаж ещё в номере.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=keys_20261231"
+},
+{
+  "id": "okok-oki-comic-073-sunbeam-20261231",
+  "approved": true,
+  "publishAt": "2026-12-31T20:30:00+07:00",
+  "expiresAt": "2026-12-31T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-073-sunbeam-20261231.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #73 · Солнечный зайчик\n\nОтражение выскочило на доску, и кот тут же взял след. Когда Оки отвёл блик к цветочному горшку, кот решил, что на доске и без зайчика неплохо.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=073_sunbeam_20261231"
+},
+{
+  "id": "okok-light-20270101",
+  "approved": true,
+  "publishAt": "2027-01-01T09:00:00+07:00",
+  "expiresAt": "2027-01-01T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-light-20270101.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Если крышки перепутались\n\nКогда у двух контейнеров почти одинаковые крышки, сфотографируй их попарно, пока всё сходится. В дороге один кадр подскажет, какую крышку защёлкнуть, особенно если под ней будет что-то жидкое.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=light_20270101"
+},
+{
+  "id": "okok-water-20270101",
+  "approved": true,
+  "publishAt": "2027-01-01T14:00:00+07:00",
+  "expiresAt": "2027-01-01T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-water-20270101.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Ресторан"
+  ],
+  "brandCTA": "share",
+  "text": "Как попросить стакан воды\n\nCould I have a glass of water, please?\nМожно мне стакан воды, пожалуйста?\n\nЭту фразу можно сказать за столом. Если тебе важно, входит ли вода в заказ, уточни это отдельно: сама просьба ничего не говорит о цене.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=water_20270101",
+  "copyButtons": [
+    {
+      "label": "Попросить стакан воды",
+      "text": "Could I have a glass of water, please?"
+    }
+  ]
+},
+{
+  "id": "okok-sleeve-20270101",
+  "approved": true,
+  "publishAt": "2027-01-01T19:30:00+07:00",
+  "expiresAt": "2027-01-01T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-sleeve-20270101.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Рубашка на дорогу домой\n\nОтложи один лёгкий комплект до дня отъезда. Если в последний вечер решишь ещё раз сходить на пляж, не придётся утром вытряхивать песок из одежды, в которой предстоит ехать.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=sleeve_20270101"
+},
+{
+  "id": "okok-oki-comic-074-dragonfruit-20270101",
+  "approved": true,
+  "publishAt": "2027-01-01T20:30:00+07:00",
+  "expiresAt": "2027-01-01T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-074-dragonfruit-20270101.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #74 · Дракон в тарелке\n\nНа прилавке Оки заметил чешуйки и заподозрил дракона. Когда фрукт разрезали, Оки всё равно поздоровался. На всякий случай.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=074_dragonfruit_20270101"
+},
+{
+  "id": "okok-notes-20270102",
+  "approved": true,
+  "publishAt": "2027-01-02T09:00:00+07:00",
+  "expiresAt": "2027-01-02T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-notes-20270102.jpg",
+  "topics": [
+    "Прогулки",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Одна деталь, чтобы вспомнить поездку\n\nПод вечер зарисуй что-нибудь одно: форму лодки, узор на чашке или вид с лавочки. Рядом подпиши место и пару слов о том, что тебя зацепило. Через неделю такая запись напомнит, зачем вообще стоило замедлиться.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=notes_20270102"
+},
+{
+  "id": "okok-bus-20270102",
+  "approved": true,
+  "publishAt": "2027-01-02T14:00:00+07:00",
+  "expiresAt": "2027-01-02T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-bus-20270102.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Как уточнить остановку у причала\n\nDoes this bus stop at the pier?\nЭтот автобус останавливается у причала?\n\nЕсли рядом несколько причалов, покажи название нужного или метку на карте. Слово «pier» само по себе не уточняет, к какому причалу ты едешь.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=bus_20270102",
+  "copyButtons": [
+    {
+      "label": "Уточнить остановку",
+      "text": "Does this bus stop at the pier?"
+    }
+  ]
+},
+{
+  "id": "okok-zip-20270102",
+  "approved": true,
+  "publishAt": "2027-01-02T19:30:00+07:00",
+  "expiresAt": "2027-01-02T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-zip-20270102.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Как уложить обувь после пляжа\n\nСначала стряхни песок там, где это никому не помешает. Сложи сухие сандалии подошвами друг к другу и убери в отдельный чехол: остатки песка останутся в нём, а не среди одежды.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=zip_20270102"
+},
+{
+  "id": "okok-oki-comic-075-mat-game-20270102",
+  "approved": true,
+  "publishAt": "2027-01-02T20:30:00+07:00",
+  "expiresAt": "2027-01-02T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-075-mat-game-20270102.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #75 · Пляжный матч\n\nОки разложил на клетчатой циновке камешек и цветок. Собака легла поперёк поля, и партия закончилась убедительной победой собаки.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=075_mat_game_20270102"
 }
 ];
 

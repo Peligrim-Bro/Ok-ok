@@ -359,3 +359,10 @@ reviewed batch fills 28–30 December with nine ordinary posts at 09:00, 14:00
 and 19:30 and separate Oki pages #70–72 at 20:30. See
 `docs/CHANNEL_BUFFER_20261224.md` for image provenance and visual review.
 Delivery is verified separately from source readiness.
+
+## Buffer checkpoint — 27 December 2026
+
+The joint check found four Bangkok-time days, 27–30 December. The batch fills
+31 December–2 January with ordinary posts at 09:00, 14:00 and 19:30 and
+Oki pages #73–75 at 20:30. Image provenance and visual review are in
+`docs/CHANNEL_BUFFER_20261227.md`.
