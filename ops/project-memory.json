@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
   "decisions": [
     {
       "id": "hosting",
@@ -140,7 +140,7 @@
       "tags": [
         "channel"
       ],
-      "next": "24 Dec joint check found four complete days through 27 Dec. Nine ordinary entries and Oki #70–72 prepare the missing 28–30 Dec slots. Run offline audit and release gates, verify the live commit, and confirm delivery separately when receipts become available.",
+      "next": "27 Dec joint check found four complete days through 30 Dec. Nine ordinary entries and Oki #73–75 fill the 31 Dec–2 Jan gap. Run offline audit and release gates, verify the live commit, and confirm delivery separately when receipts are available.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
@@ -163,7 +163,8 @@
         "docs/CHANNEL_BUFFER_20261215.md",
         "docs/CHANNEL_BUFFER_20261218.md",
         "docs/CHANNEL_BUFFER_20261221.md",
-        "docs/CHANNEL_BUFFER_20261224.md"
+        "docs/CHANNEL_BUFFER_20261224.md",
+        "docs/CHANNEL_BUFFER_20261227.md"
       ]
     },
     {
