@@ -1,90 +1,90 @@
 {
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-28",
   "news": [
     {
       "category": "world",
-      "when": "26.12 · Мир",
-      "href": "https://apod.nasa.gov/apod/ap261226.html",
-      "publishedAt": "2026-12-26",
-      "ru": "NASA посвятило астрономический снимок дня картине Жана-Франсуа Милле «Звёздная ночь». На пейзаже около 1850 года видны метеоры, Сириус и созвездие Ориона; работа появилась вдали от городского освещения Парижа.",
-      "en": "NASA’s Astronomy Picture of the Day featured Jean-François Millet’s “Starry Night.” The circa-1850 landscape shows meteors, Sirius and Orion, painted far from the urban glow of Paris.",
-      "th": "ภาพดาราศาสตร์ประจำวันของ NASA นำเสนอภาพวาด “Starry Night” ของฌ็อง-ฟร็องซัว มีแล ซึ่งสร้างราวปี 1850 ภายในภาพมีดาวตก ดาวซิริอุส และกลุ่มดาวนายพราน โดยวาดขึ้นไกลจากแสงสว่างของกรุงปารีส",
+      "when": "27.12 · Мир",
+      "href": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "publishedAt": "2026-12-27",
+      "ru": "NASA показало составной снимок метеорного потока Геминиды над водопадом Мангью в китайской провинции Юньнань. Более ста метеоров, снятых в ночь 14–15 декабря, сходятся к радианту у звёзд Кастор и Поллукс; источником частиц считается астероид Фаэтон.",
+      "en": "NASA featured a composite view of the Geminid meteor shower above Mangyu Waterfall in China’s Yunnan province. More than 100 meteors captured on 14–15 December trace back toward the radiant near Castor and Pollux; the particles originate from asteroid Phaethon.",
+      "th": "NASA เผยภาพประกอบฝนดาวตกเจมินิดเหนือ น้ำตกหมางอวี่ ในมณฑลยูนนานของจีน โดยบันทึกดาวตกมากกว่า 100 ดวงในคืนวันที่ 14–15 ธันวาคม เส้นทางของดาวตกย้อนกลับไปยังจุดกระจายใกล้ดาวคาสเตอร์และพอลลักซ์ ส่วนอนุภาคมาจากดาวเคราะห์น้อยฟีทอน",
       "sources": [
-        "https://apod.nasa.gov/apod/ap261226.html"
+        "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-27T06:39:06+07:00",
-        "sourceUrl": "https://science.nasa.gov/apod/",
-        "summary": "The official NASA APOD page exposed no public view, comment or share total. Comparable engagement metrics were unavailable, so selection rests on a fresh official daily science feature; no worldwide popularity rank is claimed."
+        "observedAt": "2026-12-28T06:19:09+07:00",
+        "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+        "summary": "The official NASA page exposed no public view, comment or share total. Comparable cross-publisher engagement metrics were unavailable, so selection rests on a fresh official daily science feature; no worldwide popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "26.12 · Таиланд",
-      "href": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-26_12_eng_1.pdf",
-      "publishedAt": "2026-12-26",
-      "ru": "Метеодепартамент Таиланда сообщил о сильном похолодании и ветре: на северо-востоке температура снизится на 3–5 °C, в других верхних регионах — на 2–4 °C. В Сиамском заливе ожидаются волны 2–4 метра, малым судам рекомендовано оставаться у берега до 29 декабря.",
-      "en": "Thailand’s Meteorological Department forecast strong winds and a temperature drop of 3–5°C in the Northeast and 2–4°C across the rest of upper Thailand. Gulf waves may reach 2–4 metres, and small boats should remain ashore through 29 December.",
-      "th": "กรมอุตุนิยมวิทยาคาดว่าอากาศจะเย็นลงและมีลมแรง โดยภาคตะวันออกเฉียงเหนืออุณหภูมิจะลดลง 3–5 องศาเซลเซียส ส่วนพื้นที่อื่นของไทยตอนบนลดลง 2–4 องศา คลื่นในอ่าวไทยสูง 2–4 เมตร และเรือเล็กควรงดออกจากฝั่งถึงวันที่ 29 ธันวาคม",
+      "when": "27.12 · Таиланд",
+      "href": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-27_17_eng_1.pdf",
+      "publishedAt": "2026-12-27",
+      "ru": "Метеодепартамент Таиланда предупредил о новом снижении температуры и сильном ветре: на севере, северо-востоке и в верхней части юга ожидается падение на 1–3 °C. На нижнем юге возможны сильные дожди, в Сиамском заливе — волны 2–4 метра; малым судам рекомендовано оставаться у берега до 29 декабря.",
+      "en": "Thailand’s Meteorological Department warned of another 1–3°C temperature drop and strong winds across the North, Northeast and upper South. Heavy rain is possible in the lower South, while Gulf waves may reach 2–4 metres; small boats should remain ashore through 29 December.",
+      "th": "กรมอุตุนิยมวิทยาเตือนว่า ภาคเหนือ ภาคตะวันออกเฉียงเหนือ และภาคใต้ตอนบนจะมีอุณหภูมิลดลงอีก 1–3 องศาเซลเซียสพร้อมลมแรง ภาคใต้ตอนล่างอาจมีฝนตกหนัก ส่วนคลื่นในอ่าวไทยสูง 2–4 เมตร และเรือเล็กควรงดออกจากฝั่งถึงวันที่ 29 ธันวาคม",
       "sources": [
-        "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-26_12_eng_1.pdf"
+        "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-27_17_eng_1.pdf"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-27T06:39:06+07:00",
-        "sourceUrl": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-26_12_eng_1.pdf",
+        "observedAt": "2026-12-28T06:19:09+07:00",
+        "sourceUrl": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-27_17_eng_1.pdf",
         "summary": "The official TMD bulletin exposed no public view, comment or share total. It was selected for nationwide weather, fire and marine-safety relevance; no national popularity rank is claimed."
       }
     },
     {
       "category": "thailand",
-      "when": "26.12 · Таиланд",
-      "href": "https://www.pattayamail.com/thailandnews/thailand-sends-12-endangered-sarus-cranes-to-vietnam-for-conservation-program-576075",
-      "publishedAt": "2026-12-26",
-      "ru": "Таиланд передал Вьетнаму 12 редких восточных журавлей — шесть самцов и шесть самок — для программы разведения и восстановления популяции. Птицы доставлены из зоопарка Накхонратчасимы и находятся под ветеринарным наблюдением в национальном парке Чамчим.",
-      "en": "Thailand transferred 12 endangered Eastern Sarus Cranes, six males and six females, to Vietnam for conservation breeding and population recovery. The birds came from Nakhon Ratchasima Zoo and are under veterinary care at Tram Chim National Park.",
-      "th": "ไทยส่งมอบนกกระเรียนพันธุ์ไทยที่ใกล้สูญพันธุ์ 12 ตัว แบ่งเป็นเพศผู้ 6 ตัวและเพศเมีย 6 ตัว ให้เวียดนามเพื่อการเพาะขยายพันธุ์และฟื้นฟูประชากร นกมาจากสวนสัตว์นครราชสีมาและอยู่ภายใต้การดูแลของสัตวแพทย์ที่อุทยานแห่งชาติจ่ามจิม",
+      "when": "27.12 · Таиланд",
+      "href": "https://www.thaigov.go.th/th/news/172646",
+      "publishedAt": "2026-12-27",
+      "ru": "Правительство Таиланда объявило две новогодние программы у исторических достопримечательностей. В Аюттхае мероприятия идут 27–31 декабря, у храма Ват-Арун в Бангкоке — 29 декабря–1 января; в программе световые проекции, шоу тысячи дронов и семиминутный фейерверк в новогоднюю ночь.",
+      "en": "Thailand’s government announced two New Year programmes at major heritage landmarks. Events run in Ayutthaya from 27–31 December and at Bangkok’s Wat Arun from 29 December–1 January, including projection mapping, a 1,000-drone show and a seven-minute New Year’s Eve fireworks display.",
+      "th": "รัฐบาลประกาศกิจกรรมปีใหม่ที่แหล่งมรดกสำคัญสองแห่ง โดยอยุธยาจัดงานระหว่างวันที่ 27–31 ธันวาคม และวัดอรุณฯ ระหว่างวันที่ 29 ธันวาคม–1 มกราคม มีกิจกรรม Mapping การแสดงโดรน 1,000 ลำ และพลุยาว 7 นาทีในคืนส่งท้ายปี",
       "sources": [
-        "https://www.pattayamail.com/thailandnews/thailand-sends-12-endangered-sarus-cranes-to-vietnam-for-conservation-program-576075"
+        "https://www.thaigov.go.th/th/news/172646"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-27T06:39:06+07:00",
-        "sourceUrl": "https://www.pattayamail.com/thailandnews/thailand-sends-12-endangered-sarus-cranes-to-vietnam-for-conservation-program-576075",
-        "summary": "Pattaya Mail displayed 709 and a linked 0. On the readable page these controls were not both labelled, so they are treated only as same-site audience signals. The selected local pages displayed 1,827 and 1,505 respectively; no national popularity rank is claimed."
+        "observedAt": "2026-12-28T06:19:09+07:00",
+        "sourceUrl": "https://www.thaigov.go.th/th/news/172646",
+        "summary": "The official government page exposed no public view, comment or share total. Comparable engagement metrics were unavailable; selection rests on current national travel relevance and an official programme, with no national popularity rank claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "26.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-mayor-inspects-free-public-toilets-at-busy-bali-hai-pier-576087",
-      "publishedAt": "2026-12-26",
-      "ru": "На пирсе Бали Хай открылись бесплатные общественные туалеты, работающие ежедневно с 06:00 до 20:00. Город также подготовил мобильные санитарные модули для мероприятий и дней с большим потоком посетителей.",
-      "en": "Free public toilets have opened at Bali Hai Pier and operate daily from 6am to 8pm. Pattaya City has also prepared mobile toilet units for events and periods of heavier visitor demand.",
-      "th": "เมืองพัทยาเปิดห้องน้ำสาธารณะฟรีที่ท่าเรือแหลมบาลีฮาย ให้บริการทุกวันเวลา 06.00–20.00 น. พร้อมเตรียมห้องน้ำเคลื่อนที่สำหรับงานกิจกรรมและช่วงที่มีผู้ใช้บริการจำนวนมาก",
+      "when": "28.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/high-tides-delay-pattaya-passenger-ferries-at-koh-larn-pier-576241",
+      "publishedAt": "2026-12-28",
+      "ru": "Высокий уровень воды задержал пассажирские паромы между Паттайей и Ко Ланом: утром 27 декабря судам было сложнее безопасно причаливать, из-за чего на пирсах скапливались пассажиры. Путешественникам рекомендовано закладывать дополнительное время и выполнять указания экипажей.",
+      "en": "High water delayed passenger ferries between Pattaya and Koh Larn after boats had difficulty docking safely on the morning of 27 December, leaving passengers waiting at the piers. Travellers are advised to allow extra time and follow crew instructions.",
+      "th": "ระดับน้ำสูงทำให้เรือโดยสารระหว่างพัทยากับเกาะล้านล่าช้า หลังเรือเข้าเทียบท่าได้ยากในช่วงเช้าวันที่ 27 ธันวาคม จนมีผู้โดยสารรอสะสมที่ท่าเรือ ผู้เดินทางควรเผื่อเวลาและปฏิบัติตามคำแนะนำของเจ้าหน้าที่",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-mayor-inspects-free-public-toilets-at-busy-bali-hai-pier-576087"
+        "https://www.pattayamail.com/latestnews/news/high-tides-delay-pattaya-passenger-ferries-at-koh-larn-pier-576241"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-27T06:39:06+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-mayor-inspects-free-public-toilets-at-busy-bali-hai-pier-576087",
-        "summary": "Pattaya Mail displayed 1,827 and a linked 0, compared with 1,505 and a linked 0 on the selected Khao Talo report. The readable pages did not label both controls, so the figures are used only as same-site audience signals and do not establish a citywide popularity rank."
+        "observedAt": "2026-12-28T06:19:09+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/high-tides-delay-pattaya-passenger-ferries-at-koh-larn-pier-576241",
+        "summary": "Pattaya Mail displayed 288 and a linked 0 on the readable page. The controls were not both labelled, so the figures are treated only as same-page audience signals. No citywide popularity rank is claimed."
       }
     },
     {
       "category": "pattaya",
-      "when": "26.12 · Паттайя",
-      "href": "https://www.pattayamail.com/news/pattaya-reopens-khao-talo-railway-road-to-traffic-on-december-27-576017",
-      "publishedAt": "2026-12-26",
-      "ru": "Участок железнодорожной дороги у Кхао Тало открывается для движения 27 декабря после временного перекрытия ради монтажа крупных водоотводных труб. Работы продолжатся до конца января, поэтому водителей просят соблюдать знаки и осторожность.",
-      "en": "The railway road section near Khao Talo reopens to traffic on 27 December after a temporary closure for large drainage-pipe installation. Work will continue through January, so drivers are asked to follow signs and use caution.",
-      "th": "ถนนเลียบทางรถไฟบริเวณเขาตาโลเปิดให้สัญจรอีกครั้งวันที่ 27 ธันวาคม หลังปิดชั่วคราวเพื่อติดตั้งท่อระบายน้ำขนาดใหญ่ งานจะดำเนินต่อถึงสิ้นเดือนมกราคม ผู้ขับขี่จึงควรปฏิบัติตามป้ายและใช้ความระมัดระวัง",
+      "when": "27.12 · Паттайя",
+      "href": "https://www.pattayamail.com/latestnews/news/pattaya-braces-for-three-nights-of-countdown-concerts-packed-baht-buses-and-traffic-jams-576181",
+      "publishedAt": "2026-12-27",
+      "ru": "Паттайя готовится к трём вечерам новогодних концертов и фейерверков 29–31 декабря. На Beach Road и соседних улицах ожидаются пробки, сонгтео могут быстро заполняться, а после концертов время ожидания транспорта увеличится — поездки лучше планировать заранее.",
+      "en": "Pattaya is preparing for three evenings of New Year concerts and fireworks from 29–31 December. Beach Road and nearby streets are expected to be congested, songthaews may fill quickly and post-concert waits could be long, so visitors should plan transport in advance.",
+      "th": "พัทยาเตรียมจัดคอนเสิร์ตและพลุฉลองปีใหม่สามคืนระหว่างวันที่ 29–31 ธันวาคม โดยคาดว่าถนนเลียบชายหาดและถนนใกล้เคียงจะมีการจราจรหนาแน่น รถสองแถวอาจเต็มเร็ว และต้องรอนานหลังจบคอนเสิร์ต จึงควรวางแผนการเดินทางล่วงหน้า",
       "sources": [
-        "https://www.pattayamail.com/news/pattaya-reopens-khao-talo-railway-road-to-traffic-on-december-27-576017"
+        "https://www.pattayamail.com/latestnews/news/pattaya-braces-for-three-nights-of-countdown-concerts-packed-baht-buses-and-traffic-jams-576181"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-27T06:39:06+07:00",
-        "sourceUrl": "https://www.pattayamail.com/news/pattaya-reopens-khao-talo-railway-road-to-traffic-on-december-27-576017",
-        "summary": "Pattaya Mail displayed 1,505 and a linked 0, compared with 1,827 and a linked 0 on the selected Bali Hai report. The readable pages did not label both controls, so the figures are used only as same-site audience signals and do not establish a citywide popularity rank."
+        "observedAt": "2026-12-28T06:19:09+07:00",
+        "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-braces-for-three-nights-of-countdown-concerts-packed-baht-buses-and-traffic-jams-576181",
+        "summary": "The primary report was indexed with a 27 December publication date, but its readable article page did not expose accessible public engagement totals during observation. Selection rests on direct local reporting and practical citywide transport relevance; no citywide popularity rank is claimed."
       }
     }
   ],
@@ -366,5 +366,5 @@
       "verifiedAt": "2026-12-13"
     }
   ],
-  "selection": "Reviewed 2026-12-27 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories, all sourced on the previous Bangkok calendar date, 26 December. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 1,827 and a linked 0 for the Bali Hai report, 1,505 and a linked 0 for Khao Talo, and 709 and a linked 0 for the crane report; the readable pages did not label both controls, so these are only same-site audience signals. NASA APOD and TMD exposed no reliable public totals. Selection therefore relied on freshness, official or directly attributed reporting and practical relevance; no global, national or citywide popularity rank is claimed. No new official or reliably corroborated Thailand/Pattaya scam warning dated 26–27 December was found in the single review batch, so all 12 active cards were retained without changing their dates. No Telegram sending."
+  "selection": "Reviewed 2026-12-28 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories. Four sources were published on 27 December and the Koh Larn ferry report on 28 December, all within the current or previous Bangkok calendar date. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 288 and a linked 0 on the readable Koh Larn ferry page; the controls were not both labelled. The second Pattaya article page did not expose accessible totals, while NASA, TMD and the Thai Government page exposed no reliable public totals. Selection therefore relied on freshness, official or direct local sourcing and practical relevance; no global, national or citywide popularity rank is claimed. No new official or reliably corroborated Thailand/Pattaya scam warning dated 27–28 December was found in the single review batch, so all 12 active cards were retained without changing their dates. No Telegram sending."
 }
