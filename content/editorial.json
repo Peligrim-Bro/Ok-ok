@@ -1,5 +1,5 @@
 {
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-29",
   "news": [
     {
       "category": "world",
@@ -14,7 +14,7 @@
       ],
       "nonWar": true,
       "discussionEvidence": {
-        "observedAt": "2026-12-28T06:19:09+07:00",
+        "observedAt": "2026-12-29T06:24:07+07:00",
         "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
         "summary": "The official NASA page exposed no public view, comment or share total. Comparable cross-publisher engagement metrics were unavailable, so selection rests on a fresh official daily science feature; no worldwide popularity rank is claimed."
       }
@@ -31,7 +31,7 @@
         "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-27_17_eng_1.pdf"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-28T06:19:09+07:00",
+        "observedAt": "2026-12-29T06:24:07+07:00",
         "sourceUrl": "https://www.tmd.go.th/media/forecast/daily-forecast/2026-12-27_17_eng_1.pdf",
         "summary": "The official TMD bulletin exposed no public view, comment or share total. It was selected for nationwide weather, fire and marine-safety relevance; no national popularity rank is claimed."
       }
@@ -48,7 +48,7 @@
         "https://www.thaigov.go.th/th/news/172646"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-28T06:19:09+07:00",
+        "observedAt": "2026-12-29T06:24:07+07:00",
         "sourceUrl": "https://www.thaigov.go.th/th/news/172646",
         "summary": "The official government page exposed no public view, comment or share total. Comparable engagement metrics were unavailable; selection rests on current national travel relevance and an official programme, with no national popularity rank claimed."
       }
@@ -65,7 +65,7 @@
         "https://www.pattayamail.com/latestnews/news/high-tides-delay-pattaya-passenger-ferries-at-koh-larn-pier-576241"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-28T06:19:09+07:00",
+        "observedAt": "2026-12-29T06:24:07+07:00",
         "sourceUrl": "https://www.pattayamail.com/latestnews/news/high-tides-delay-pattaya-passenger-ferries-at-koh-larn-pier-576241",
         "summary": "Pattaya Mail displayed 288 and a linked 0 on the readable page. The controls were not both labelled, so the figures are treated only as same-page audience signals. No citywide popularity rank is claimed."
       }
@@ -82,7 +82,7 @@
         "https://www.pattayamail.com/latestnews/news/pattaya-braces-for-three-nights-of-countdown-concerts-packed-baht-buses-and-traffic-jams-576181"
       ],
       "discussionEvidence": {
-        "observedAt": "2026-12-28T06:19:09+07:00",
+        "observedAt": "2026-12-29T06:24:07+07:00",
         "sourceUrl": "https://www.pattayamail.com/latestnews/news/pattaya-braces-for-three-nights-of-countdown-concerts-packed-baht-buses-and-traffic-jams-576181",
         "summary": "The primary report was indexed with a 27 December publication date, but its readable article page did not expose accessible public engagement totals during observation. Selection rests on direct local reporting and practical citywide transport relevance; no citywide popularity rank is claimed."
       }
@@ -366,5 +366,5 @@
       "verifiedAt": "2026-12-13"
     }
   ],
-  "selection": "Reviewed 2026-12-28 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories. Four sources were published on 27 December and the Koh Larn ferry report on 28 December, all within the current or previous Bangkok calendar date. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 288 and a linked 0 on the readable Koh Larn ferry page; the controls were not both labelled. The second Pattaya article page did not expose accessible totals, while NASA, TMD and the Thai Government page exposed no reliable public totals. Selection therefore relied on freshness, official or direct local sourcing and practical relevance; no global, national or citywide popularity rank is claimed. No new official or reliably corroborated Thailand/Pattaya scam warning dated 27–28 December was found in the single review batch, so all 12 active cards were retained without changing their dates. No Telegram sending."
+  "selection": "Reviewed 2026-12-29 Asia/Bangkok: exactly one non-war world story, two Thailand stories and two Pattaya stories. Four sources were published on 27 December and the Koh Larn ferry report on 28 December, all within the current or previous Bangkok calendar date. Comparable cross-publisher engagement metrics were unavailable. Pattaya Mail displayed 288 and a linked 0 on the readable Koh Larn ferry page; the controls were not both labelled. The second Pattaya article page did not expose accessible totals, while NASA, TMD and the Thai Government page exposed no reliable public totals. Selection therefore relied on freshness, official or direct local sourcing and practical relevance; no global, national or citywide popularity rank is claimed. No new official or reliably corroborated Thailand/Pattaya scam warning dated 27–28 December was found in the single review batch, so all 12 active cards were retained without changing their dates. No Telegram sending."
 }
