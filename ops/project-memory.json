@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "project": "OK-OK.click",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2027-01-01",
   "decisions": [
     {
       "id": "hosting",
@@ -140,7 +140,7 @@
       "tags": [
         "channel"
       ],
-      "next": "27 Dec joint check found four complete days through 30 Dec. Nine ordinary entries and Oki #73–75 fill the 31 Dec–2 Jan gap. Run offline audit and release gates, verify the live commit, and confirm delivery separately when receipts are available.",
+      "next": "1 Jan: active source ends2 Jan, less than48h; owner warned. Resume30 Dec draft, preserve four originals, complete only3–7 Jan:15 ordinary posts and Oki76–80.55 focused tests pass; media, audit and release checks pending. See current checkpoint; do not claim delivery.",
       "sources": [
         "CHANNEL_PUBLISHING.md",
         "scripts/audit-channel-queue.mjs",
@@ -164,7 +164,8 @@
         "docs/CHANNEL_BUFFER_20261218.md",
         "docs/CHANNEL_BUFFER_20261221.md",
         "docs/CHANNEL_BUFFER_20261224.md",
-        "docs/CHANNEL_BUFFER_20261227.md"
+        "docs/CHANNEL_BUFFER_20261227.md",
+        "docs/CHANNEL_BUFFER_20270101.md"
       ]
     },
     {
