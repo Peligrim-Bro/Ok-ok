@@ -3152,6 +3152,303 @@ export const POSTS = [{
   "brandCTA": "share",
   "text": "Приключения Оки #75 · Пляжный матч\n\nОки разложил на клетчатой циновке камешек и цветок. Собака легла поперёк поля, и партия закончилась убедительной победой собаки.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=075_mat_game_20270102"
 }
+,
+{
+  "id": "okok-laundry-label-20270103",
+  "approved": true,
+  "publishAt": "2027-01-03T09:00:00+07:00",
+  "expiresAt": "2027-01-03T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-laundry-label-20270103.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Бирка перед первой стиркой\n\nПока рубашка сухая, найди бирку с условиями ухода. Если отдаёшь вещи в прачечную, покажи её сотруднику и отдельно уточни режим сушки. Так разговор будет о конкретной вещи, а не о том, что «всё обычно стирают вместе».\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=laundry_label_20270103"
+},
+{
+  "id": "okok-photo-permission-20270103",
+  "approved": true,
+  "publishAt": "2027-01-03T14:00:00+07:00",
+  "expiresAt": "2027-01-03T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-photo-permission-20270103.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Прогулки"
+  ],
+  "brandCTA": "share",
+  "text": "Сначала спросить, потом снять\n\nMay I take a photo?\nМожно я сделаю фото?\n\nЕсли хочешь снять мастера за работой, обратись к нему и покажи камеру. Дождись понятного согласия. Если человек отказывается, поблагодари и убери телефон.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=photo_permission_20270103",
+  "copyButtons": [
+    {
+      "label": "Спросить разрешение на фото",
+      "text": "May I take a photo?"
+    }
+  ]
+},
+{
+  "id": "okok-rain-plan-20270103",
+  "approved": true,
+  "publishAt": "2027-01-03T19:30:00+07:00",
+  "expiresAt": "2027-01-03T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-rain-plan-20270103.jpg",
+  "topics": [
+    "Прогулки",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "План на случай дождя\n\nВыбери одно занятие под крышей рядом с прогулочным маршрутом: посидеть с книгой, порисовать или написать друзьям. Если дождь всё-таки начнётся, не придётся на ходу искать замену всему дню. А если нет — книга спокойно доедет до вечера.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=rain_plan_20270103"
+},
+{
+  "id": "okok-oki-comic-076-watercolour-20270103",
+  "approved": true,
+  "publishAt": "2027-01-03T20:30:00+07:00",
+  "expiresAt": "2027-01-03T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-076-watercolour-20270103.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #76 · Море помогло\n\nОки хотел нарисовать волну, но вода убежала из стакана прямо на рисунок. Пришлось дать ей работу.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=076_watercolour_20270103"
+},
+{
+  "id": "okok-colour-walk-20270104",
+  "approved": true,
+  "publishAt": "2027-01-04T09:00:00+07:00",
+  "expiresAt": "2027-01-04T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-colour-walk-20270104.jpg",
+  "topics": [
+    "Прогулки",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Один цвет на прогулку\n\nВыбери цвет и попробуй заметить по дороге пять деталей: ставню, цветок, велосипедный звонок. Не надо специально сворачивать или всё фотографировать. Иногда такая маленькая игра помогает увидеть улицу, по которой уже ходил вчера.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=colour_walk_20270104"
+},
+{
+  "id": "okok-cafe-floor-20270104",
+  "approved": true,
+  "publishAt": "2027-01-04T14:00:00+07:00",
+  "expiresAt": "2027-01-04T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-cafe-floor-20270104.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Ресторан"
+  ],
+  "brandCTA": "share",
+  "text": "Кафе есть, а входа не видно\n\nWhich floor is the café on?\nНа каком этаже кафе?\n\nПокажи название или фотографию нужного кафе. Получив ответ, уточни, где лестница или лифт: вход в здание и путь наверх могут оказаться с разных сторон.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=cafe_floor_20270104",
+  "copyButtons": [
+    {
+      "label": "Уточнить этаж кафе",
+      "text": "Which floor is the café on?"
+    }
+  ]
+},
+{
+  "id": "okok-towel-air-20270104",
+  "approved": true,
+  "publishAt": "2027-01-04T19:30:00+07:00",
+  "expiresAt": "2027-01-04T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-towel-air-20270104.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Полотенце не высохнет в комке\n\nПосле душа расправь полотенце на перекладине так, чтобы складки не лежали одна на другой. Перед укладкой проверь середину и плотный край — снаружи ткань уже может казаться сухой. Сырое полотенце пока оставь отдельно от чистой одежды.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=towel_air_20270104"
+},
+{
+  "id": "okok-oki-comic-077-fan-20270104",
+  "approved": true,
+  "publishAt": "2027-01-04T20:30:00+07:00",
+  "expiresAt": "2027-01-04T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-077-fan-20270104.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #77 · Веер с сюрпризом\n\nБумажный дворец пережил стройку, но не первый взмах веера. Оки быстро пересмотрел проект.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=077_fan_20270104"
+},
+{
+  "id": "okok-dish-note-20270105",
+  "approved": true,
+  "publishAt": "2027-01-05T09:00:00+07:00",
+  "expiresAt": "2027-01-05T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-dish-note-20270105.jpg",
+  "topics": [
+    "Еда",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Название блюда рядом с фотографией\n\nЕсли блюдо понравилось, запиши его название, пока меню ещё на столе. Можно сфотографировать соответствующую строку и поставить кадры рядом в отдельном альбоме. Через пару дней будет проще найти нужный заказ среди десятка похожих тарелок.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=dish_note_20270105"
+},
+{
+  "id": "okok-outside-table-20270105",
+  "approved": true,
+  "publishAt": "2027-01-05T14:00:00+07:00",
+  "expiresAt": "2027-01-05T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-outside-table-20270105.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Ресторан"
+  ],
+  "brandCTA": "share",
+  "text": "Как попросить столик снаружи\n\nCould we sit outside, please?\nМожно нам сесть снаружи, пожалуйста?\n\nПокажи на террасу или дворик и дождись ответа сотрудника, прежде чем занимать стол. Фраза — просьба о месте, она сама по себе не означает, что стол свободен.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=outside_table_20270105",
+  "copyButtons": [
+    {
+      "label": "Попросить столик снаружи",
+      "text": "Could we sit outside, please?"
+    }
+  ]
+},
+{
+  "id": "okok-gift-sort-20270105",
+  "approved": true,
+  "publishAt": "2027-01-05T19:30:00+07:00",
+  "expiresAt": "2027-01-05T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-gift-sort-20270105.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Три подарка, три получателя\n\nРазложи небольшие подарки по отдельным пакетам и прикрепи бирки с именами. Это проще сделать вечером за столом, пока помнишь, кому выбирал каждую вещь. Для хрупкого подарка оставь защитную упаковку до вручения.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=gift_sort_20270105"
+},
+{
+  "id": "okok-oki-comic-078-puddle-20270105",
+  "approved": true,
+  "publishAt": "2027-01-05T20:30:00+07:00",
+  "expiresAt": "2027-01-05T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-078-puddle-20270105.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #78 · Длинные ноги\n\nВ луже Оки оказался гораздо выше обычного. Один лист вернул рубашке привычный размер.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=078_puddle_20270105"
+}
+,
+{
+  "id": "okok-bookmark-20270106",
+  "approved": true,
+  "publishAt": "2027-01-06T09:00:00+07:00",
+  "expiresAt": "2027-01-06T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-bookmark-20270106.jpg",
+  "topics": [
+    "Прогулки",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Закладка на минуту ожидания\n\nЕсли берёшь книгу в дорогу, положи в неё простую бумажную закладку. Когда объявят посадку, не придётся загибать угол страницы или искать номер главы. А билет лучше держать отдельно — его ещё могут попросить показать.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=bookmark_20270106"
+},
+{
+  "id": "okok-cutlery-20270106",
+  "approved": true,
+  "publishAt": "2027-01-06T14:00:00+07:00",
+  "expiresAt": "2027-01-06T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-cutlery-20270106.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Ресторан"
+  ],
+  "brandCTA": "share",
+  "text": "Когда к блюду нужна вилка\n\nCould I have a fork, please?\nМожно мне вилку, пожалуйста?\n\nПокажи на свою тарелку и дождись ответа. Такая короткая просьба пригодится, если приборов на столе нет или привычной ложкой есть неудобно.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=cutlery_20270106",
+  "copyButtons": [
+    {
+      "label": "Попросить вилку",
+      "text": "Could I have a fork, please?"
+    }
+  ]
+},
+{
+  "id": "okok-stair-pause-20270106",
+  "approved": true,
+  "publishAt": "2027-01-06T19:30:00+07:00",
+  "expiresAt": "2027-01-06T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-stair-pause-20270106.jpg",
+  "topics": [
+    "Советы",
+    "Маршруты"
+  ],
+  "brandCTA": "share",
+  "text": "Чемодан перед лестницей\n\nОстановись на ровном месте и убери выдвижную ручку. Для подъёма возьмись за предназначенную для переноски ручку, а второй рукой оставь возможность держаться за перила. Если багаж тяжёлый, попроси помочь до первого пролёта.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=stair_pause_20270106"
+},
+{
+  "id": "okok-oki-comic-079-bell-20270106",
+  "approved": true,
+  "publishAt": "2027-01-06T20:30:00+07:00",
+  "expiresAt": "2027-01-06T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-079-bell-20270106.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #79 · Тихий звонок\n\nОки купил звонкий сувенир, но рядом спал котёнок. Первый концерт пришлось упаковать до лучших времён.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=079_bell_20270106"
+},
+{
+  "id": "okok-lens-20270107",
+  "approved": true,
+  "publishAt": "2027-01-07T09:00:00+07:00",
+  "expiresAt": "2027-01-07T12:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-lens-20270107.jpg",
+  "topics": [
+    "Прогулки",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Блик на фото может быть отпечатком\n\nПеред съёмкой посмотри на объектив телефона. Чистая салфетка для оптики помогает убрать отпечаток, который превращает каждый фонарь в светящуюся полосу. Протри камеру, пока стоишь на месте, и сделай один пробный кадр.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=lens_20270107"
+},
+{
+  "id": "okok-less-ice-20270107",
+  "approved": true,
+  "publishAt": "2027-01-07T14:00:00+07:00",
+  "expiresAt": "2027-01-07T17:00:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-less-ice-20270107.jpg",
+  "topics": [
+    "Фразы",
+    "Английский",
+    "Ресторан"
+  ],
+  "brandCTA": "share",
+  "text": "Как попросить меньше льда\n\nLess ice, please.\nПоменьше льда, пожалуйста.\n\nСкажи это во время заказа, до приготовления напитка. Это просьба уменьшить количество льда, а не убрать его совсем; объём самого напитка лучше уточнить отдельно.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=less_ice_20270107",
+  "copyButtons": [
+    {
+      "label": "Попросить меньше льда",
+      "text": "Less ice, please."
+    }
+  ]
+},
+{
+  "id": "okok-souvenir-photo-20270107",
+  "approved": true,
+  "publishAt": "2027-01-07T19:30:00+07:00",
+  "expiresAt": "2027-01-07T22:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/okok-souvenir-photo-20270107.jpg",
+  "topics": [
+    "Прогулки",
+    "Советы"
+  ],
+  "brandCTA": "share",
+  "text": "Сувенир без витринного света\n\nПоставь покупку на спокойный фон и сделай один снимок без упаковки. Рядом в заметке подпиши место и то, почему выбрал именно её. Когда чашка уже будет стоять дома, останется маленькая история, а не только ценник.\n\nСюжетная иллюстрация создана с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=channel&utm_campaign=souvenir_photo_20270107"
+},
+{
+  "id": "okok-oki-comic-080-pineapple-drawing-20270107",
+  "approved": true,
+  "publishAt": "2027-01-07T20:30:00+07:00",
+  "expiresAt": "2027-01-07T23:30:00+07:00",
+  "photo": "https://www.ok-ok.click/assets/channel/oki-comic-080-pineapple-drawing-20270107.jpg",
+  "topics": [
+    "Оки",
+    "Комиксы"
+  ],
+  "brandCTA": "share",
+  "text": "Приключения Оки #80 · Причёска для фрукта\n\nОки начал рисовать ананас с макушки и неожиданно нашёл родственную душу. По завитку.\n\nВымышленная история с маскотом Оки. Изображение создано с помощью ИИ.\n\nhttps://ok-ok.click/?utm_source=telegram&utm_medium=comic&utm_campaign=080_pineapple_drawing_20270107"
+}
 ];
 
 // Required editorial metadata. Never infer a meal or service from one keyword.

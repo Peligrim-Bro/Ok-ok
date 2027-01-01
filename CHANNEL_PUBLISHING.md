@@ -366,3 +366,11 @@ The joint check found four Bangkok-time days, 27–30 December. The batch fills
 31 December–2 January with ordinary posts at 09:00, 14:00 and 19:30 and
 Oki pages #73–75 at 20:30. Image provenance and visual review are in
 `docs/CHANNEL_BUFFER_20261227.md`.
+
+## Buffer checkpoint — 1 January 2027
+
+The joint check found only two Bangkok-time days through 2 January. The batch
+fills only 3–7 January: 15 ordinary entries at 09:00, 14:00 and 19:30 and
+five distinct Oki pages #76–80 at 20:30. Previous posts and the two approved
+New Year greetings are preserved. Image provenance, review and release evidence:
+`docs/CHANNEL_BUFFER_20270101.md`. Source readiness is separate from delivery.
